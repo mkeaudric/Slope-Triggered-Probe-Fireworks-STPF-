@@ -1,0 +1,19 @@
+1 / 18 L01 anisotropic quadratic 5000 0.6
+2 / 18 L01 anisotropic quadratic 5000 0.7
+3 / 18 L02 curved valley 5000 0.9
+4 / 18 L01 anisotropic quadratic 20000 1.3
+5 / 18 L02 curved valley 5000 1.3
+6 / 18 L02 curved valley 20000 1.9
+7 / 18 L01 anisotropic quadratic 20000 2.0
+8 / 18 L03 rotated Rastrigin 5000 2.6
+9 / 18 L02 curved valley 20000 3.0
+10 / 18 L03 rotated Rastrigin 5000 3.2
+11 / 18 L02 curved valley 50000 4.4
+12 / 18 L01 anisotropic quadratic 50000 4.6
+13 / 18 L01 anisotropic quadratic 50000 4.6
+14 / 18 L02 curved valley 50000 4.7
+15 / 18 L03 rotated Rastrigin 20000 5.3
+16 / 18 L03 rotated Rastrigin 20000 5.4
+17 / 18 L03 rotated Rastrigin 50000 8.3
+18 / 18 L03 rotated Rastrigin 50000 8.7
+All 18 long paired trajectories identical.

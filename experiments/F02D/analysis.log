@@ -1,0 +1,106 @@
+        method  budget    p_opt    p_top  normalized_mean_regret               suite  landscapes
+   CMA-ES grid     500 0.750977 0.999023                0.032043         prospective           8
+            DE     500 0.722656 1.000000                0.021495         prospective           8
+          F02C     500 0.836914 0.999023                0.017908         prospective           8
+F02D consensus     500 0.834961 0.999023                0.017908         prospective           8
+   F02D hybrid     500 0.838867 0.999023                0.017877         prospective           8
+    F02D relay     500 0.824219 1.000000                0.023992         prospective           8
+F02D transport     500 0.851562 1.000000                0.017730         prospective           8
+  Random exact     500 0.050000 0.994233                0.031546         prospective           8
+   CMA-ES grid     500 0.781250 0.989955                0.009793      structured old          35
+            DE     500 0.734152 0.999554                0.004472      structured old          35
+          F02C     500 0.785937 0.998214                0.003501      structured old          35
+F02D consensus     500 0.804464 0.998214                0.003487      structured old          35
+   F02D hybrid     500 0.825223 0.997991                0.003611      structured old          35
+    F02D relay     500 0.833482 0.999107                0.004022      structured old          35
+F02D transport     500 0.816518 0.998884                0.003416      structured old          35
+  Random exact     500 0.053872 0.994418                0.020068      structured old          35
+   CMA-ES grid     500 0.775618 0.991642                0.013933 structured combined          43
+            DE     500 0.732013 0.999637                0.007639 structured combined          43
+          F02C     500 0.795422 0.998365                0.006181 structured combined          43
+F02D consensus     500 0.810138 0.998365                0.006170 structured combined          43
+   F02D hybrid     500 0.827762 0.998183                0.006265 structured combined          43
+    F02D relay     500 0.831759 0.999273                0.007737 structured combined          43
+F02D transport     500 0.823038 0.999092                0.006079 structured combined          43
+  Random exact     500 0.053152 0.994384                0.022203 structured combined          43
+   CMA-ES grid     500 0.551562 0.978125                0.042687       stress unique           5
+            DE     500 0.493750 0.996875                0.041314       stress unique           5
+          F02C     500 0.556250 0.996875                0.036284       stress unique           5
+F02D consensus     500 0.607812 0.996875                0.035342       stress unique           5
+   F02D hybrid     500 0.576562 0.993750                0.037928       stress unique           5
+    F02D relay     500 0.578125 1.000000                0.040239       stress unique           5
+F02D transport     500 0.540625 0.996875                0.039822       stress unique           5
+  Random exact     500 0.050000 0.994233                0.046340       stress unique           5
+   CMA-ES grid     500 0.062500 0.998047                0.001387   controls combined           8
+            DE     500 0.065430 0.995117                0.001671   controls combined           8
+          F02C     500 0.064453 0.993164                0.001464   controls combined           8
+F02D consensus     500 0.064453 0.993164                0.001464   controls combined           8
+   F02D hybrid     500 0.065430 0.997070                0.001457   controls combined           8
+    F02D relay     500 0.063477 0.998047                0.001445   controls combined           8
+F02D transport     500 0.069336 0.994141                0.001441   controls combined           8
+  Random exact     500 0.050000 0.994233                0.001494   controls combined           8
+
+PAIRED BOOTSTRAP (exact hit, 500)
+               suite  budget metric         method   reference  landscapes     delta        lo       hi  positive  tie  negative
+        prospective     500  p_opt     F02D relay        F02C           8 -0.012695 -0.091797 0.055664         3    2         3
+        prospective     500  p_opt     F02D relay CMA-ES grid           8  0.073242 -0.011719 0.167969         4    0         4
+        prospective     500  p_opt     F02D relay          DE           8  0.101562  0.015625 0.201196         6    0         2
+        prospective     500  p_opt F02D transport        F02C           8  0.014648 -0.013672 0.048828         3    3         2
+        prospective     500  p_opt F02D transport CMA-ES grid           8  0.100586 -0.032251 0.249023         3    0         5
+        prospective     500  p_opt F02D transport          DE           8  0.128906  0.005835 0.267603         4    0         4
+        prospective     500  p_opt F02D consensus        F02C           8 -0.001953 -0.008789 0.002930         1    6         1
+        prospective     500  p_opt F02D consensus CMA-ES grid           8  0.083984 -0.060571 0.242188         3    1         4
+        prospective     500  p_opt F02D consensus          DE           8  0.112305 -0.013672 0.266626         4    2         2
+        prospective     500  p_opt    F02D hybrid        F02C           8  0.001953 -0.028320 0.042969         2    1         5
+        prospective     500  p_opt    F02D hybrid CMA-ES grid           8  0.087891 -0.033203 0.220703         3    1         4
+        prospective     500  p_opt    F02D hybrid          DE           8  0.116211 -0.003931 0.252930         4    2         2
+structured combined     500  p_opt     F02D relay        F02C          43  0.036337  0.006722 0.065952        23   11         9
+structured combined     500  p_opt     F02D relay CMA-ES grid          43  0.056141  0.009993 0.107199        21    7        15
+structured combined     500  p_opt     F02D relay          DE          43  0.099746  0.051049 0.152253        29    3        11
+structured combined     500  p_opt F02D transport        F02C          43  0.027616  0.013990 0.041969        25   11         7
+structured combined     500  p_opt F02D transport CMA-ES grid          43  0.047420 -0.009993 0.108657        17    8        18
+structured combined     500  p_opt F02D transport          DE          43  0.091025  0.039966 0.143895        24    6        13
+structured combined     500  p_opt F02D consensus        F02C          43  0.014717  0.002362 0.030523         8   33         2
+structured combined     500  p_opt F02D consensus CMA-ES grid          43  0.034520 -0.027616 0.097565        22    8        13
+structured combined     500  p_opt F02D consensus          DE          43  0.078125  0.022892 0.135361        25    7        11
+structured combined     500  p_opt    F02D hybrid        F02C          43  0.032340  0.012173 0.054324        22   10        11
+structured combined     500  p_opt    F02D hybrid CMA-ES grid          43  0.052144 -0.001635 0.107376        22    8        13
+structured combined     500  p_opt    F02D hybrid          DE          43  0.095749  0.044876 0.149164        27    9         7
+
+MECHANISM
+         method    cpu_ms  share_attempt  share_paid  share_fallback  share_anchor_rate  share_best_rate  random_best_rate  relay_accept_rate  transport_accept_rate  consensus_accept_rate
+          F02C 28.197939       0.000000    0.000000        0.000000                NaN              NaN               NaN                NaN                    NaN                    NaN
+F02D consensus 37.800432      32.224746    2.355741       29.869004           0.079901         0.079901          0.002010                NaN                    NaN               0.073103
+   F02D hybrid 34.750158      32.157885   21.549419       10.608467           0.168235         0.010649          0.002034           0.997681               0.892819               0.120930
+    F02D relay 32.146552      32.158794   32.017624        0.141170           0.138369         0.007235          0.002034           0.995610                    NaN                    NaN
+F02D transport 32.920856      32.149528   28.560138        3.589390           0.204345         0.003982          0.002645                NaN               0.888353                    NaN
+
+INDIVIDUAL
+ method                           CMA-ES grid        DE      F02C  F02D consensus  F02D hybrid  F02D relay  F02D transport  Random exact
+instance                                                                                                                               
+H01 rotated ill-conditioned         0.976562  0.976562  0.953125        1.000000     1.000000    1.000000        0.976562          0.05
+H02 rotated banana                  0.851562  0.539062  0.421875        0.421875     0.617188    0.640625        0.492188          0.05
+H03 rotated Rastrigin               0.335938  0.179688  0.460938        0.460938     0.578125    0.664062        0.554688          0.05
+H04 shifted Ackley                  1.000000  0.968750  0.960938        0.960938     1.000000    0.992188        0.968750          0.05
+H05 rotated Griewank                0.820312  0.507812  0.828125        0.953125     0.906250    0.796875        0.820312          0.05
+H06 rotated Levy                    1.000000  0.984375  0.976562        0.976562     0.992188    0.976562        0.992188          0.05
+H07 Beale                           1.000000  0.960938  0.914062        0.914062     0.960938    0.929688        0.921875          0.05
+H08 Booth                           0.992188  1.000000  0.976562        1.000000     1.000000    0.992188        0.984375          0.05
+H09 Schaffer pair                   0.234375  0.093750  0.289062        0.289062     0.375000    0.453125        0.398438          0.05
+H10 Branin                          0.609375  0.601562  0.781250        0.781250     0.781250    0.703125        0.804688          0.05
+J01 rotated quadratic k100          1.000000  1.000000  0.960938        1.000000     1.000000    0.992188        0.976562          0.05
+J02 rotated quadratic k10000        0.921875  0.921875  0.960938        0.960938     0.968750    0.984375        0.929688          0.05
+J03 rotated shallow ridge           0.953125  0.890625  0.773438        1.000000     1.000000    1.000000        0.890625          0.05
+J04 rotated curved valley           0.937500  0.687500  0.812500        0.804688     0.781250    0.859375        0.843750          0.05
+J05 sinusoidal valley               0.601562  0.406250  0.429688        0.429688     0.453125    0.546875        0.546875          0.05
+J06 rotated multimodal ridge        0.875000  0.820312  0.820312        1.000000     0.992188    0.960938        0.867188          0.05
+J07 unequal Gaussian basins         0.187500  0.507812  0.664062        0.664062     0.664062    0.601562        0.679688          0.05
+J08 nonsmooth tilted valley         0.960938  0.906250  0.546875        0.562500     0.679688    0.828125        0.664062          0.05
+K01 warped anisotropic bowl         1.000000  1.000000  0.992188        1.000000     1.000000    0.992188        0.992188          0.05
+K02 boundary quadratic              1.000000  1.000000  0.906250        0.906250     0.898438    0.945312        0.929688          0.05
+K03 separated asymmetric basins     0.148438  0.164062  0.617188        0.617188     0.554688    0.375000        0.601562          0.05
+K04 disconnected ridges             0.718750  0.812500  0.929688        0.906250     0.929688    0.898438        0.968750          0.05
+K05 spiral ribbon                   0.992188  0.953125  0.968750        0.968750     0.953125    0.968750        0.921875          0.05
+K06 multi-funnel                    0.320312  0.234375  0.679688        0.679688     0.664062    0.625000        0.679688          0.05
+K07 terraced saddle valley          0.945312  0.945312  0.929688        0.929688     0.906250    0.960938        0.929688          0.05
+K08 rough correlated landscape      0.882812  0.671875  0.671875        0.671875     0.804688    0.828125        0.789062          0.05

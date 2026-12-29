@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stpf-research"
+version = "0.1.0"
+description = "Slope-Triggered Probe Fireworks for deterministic 2D discrete black-box optimization"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Michael Audric"}]
+dependencies = ["numpy>=2.3.5,<3"]
+keywords = ["optimization", "derivative-free", "fireworks", "black-box", "discrete"]
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,5171 @@
+{
+  "landscape": "Ackley",
+  "seed": 103000,
+  "events": [
+    {
+      "t": 1,
+      "event": "query",
+      "point": 3358,
+      "fitness": -6.385001232175,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 2,
+      "event": "query",
+      "point": 4085,
+      "fitness": -9.765658657473,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 3,
+      "event": "query",
+      "point": 2316,
+      "fitness": -11.322910110506,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 4,
+      "event": "query",
+      "point": 6211,
+      "fitness": -9.73840869721,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 5,
+      "event": "query",
+      "point": 8431,
+      "fitness": -10.188715750504,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 6,
+      "event": "query",
+      "point": 3341,
+      "fitness": -6.197619308723,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 7,
+      "event": "query",
+      "point": 6037,
+      "fitness": -5.445854873288,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 8,
+      "event": "query",
+      "point": 9663,
+      "fitness": -11.973741194155,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 9,
+      "event": "query",
+      "point": 5786,
+      "fitness": -10.240062126595,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 10,
+      "event": "query",
+      "point": 181,
+      "fitness": -11.663949372137,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 11,
+      "event": "query",
+      "point": 1835,
+      "fitness": -9.877369436721,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 12,
+      "event": "query",
+      "point": 4912,
+      "fitness": -9.286209329813,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 13,
+      "event": "query",
+      "point": 9176,
+      "fitness": -11.65245184731,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 14,
+      "event": "query",
+      "point": 9210,
+      "fitness": -11.987600067194,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 15,
+      "event": "query",
+      "point": 6759,
+      "fitness": -6.197619308723,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 16,
+      "event": "query",
+      "point": 350,
+      "fitness": -11.016839161055,
+      "kind": "initial",
+      "origin": null
+    },
+    {
+      "t": 17,
+      "event": "query",
+      "point": 6837,
+      "fitness": -7.107994323779,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 17,
+      "event": "fork",
+      "origin": 6037,
+      "point": 6837,
+      "slope": -0.20776743131137498,
+      "scale": 0.054522305491403036
+    },
+    {
+      "t": 18,
+      "event": "query",
+      "point": 7637,
+      "fitness": -8.888046499064,
+      "kind": "momentum",
+      "origin": 6837
+    },
+    {
+      "t": 19,
+      "event": "query",
+      "point": 5237,
+      "fitness": -5.112988476161,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 20,
+      "event": "query",
+      "point": 4437,
+      "fitness": -5.812529259575,
+      "kind": "continuation",
+      "origin": 5237
+    },
+    {
+      "t": 21,
+      "event": "query",
+      "point": 4837,
+      "fitness": -5.112988476161,
+      "kind": "refine",
+      "origin": 5237
+    },
+    {
+      "t": 22,
+      "event": "query",
+      "point": 5637,
+      "fitness": -5.812529259575,
+      "kind": "refine",
+      "origin": 5237
+    },
+    {
+      "t": 22,
+      "event": "fork",
+      "origin": 5237,
+      "point": 5637,
+      "slope": -0.17488519585350004,
+      "scale": 0.07439814413341125
+    },
+    {
+      "t": 22,
+      "event": "gradient_unidentified",
+      "point": 5637
+    },
+    {
+      "t": 23,
+      "event": "query",
+      "point": 5037,
+      "fitness": -4.664348445429,
+      "kind": "refine",
+      "origin": 5237
+    },
+    {
+      "t": 23,
+      "event": "fork",
+      "origin": 5237,
+      "point": 5037,
+      "slope": 0.2243200153660001,
+      "scale": 0.08939033125667013
+    },
+    {
+      "t": 23,
+      "event": "gradient_unidentified",
+      "point": 5037
+    },
+    {
+      "t": 24,
+      "event": "query",
+      "point": 5437,
+      "fitness": -5.646213125622,
+      "kind": "refine",
+      "origin": 5237
+    },
+    {
+      "t": 24,
+      "event": "fork",
+      "origin": 5237,
+      "point": 5437,
+      "slope": -0.2666123247305001,
+      "scale": 0.10711253060405312
+    },
+    {
+      "t": 24,
+      "event": "gradient_unidentified",
+      "point": 5437
+    },
+    {
+      "t": 25,
+      "event": "query",
+      "point": 5337,
+      "fitness": -5.423078470536,
+      "kind": "refine",
+      "origin": 5237
+    },
+    {
+      "t": 25,
+      "event": "fork",
+      "origin": 5237,
+      "point": 5337,
+      "slope": -0.31008999437499973,
+      "scale": 0.1274102769811478
+    },
+    {
+      "t": 25,
+      "event": "gradient_unidentified",
+      "point": 5337
+    },
+    {
+      "t": 26,
+      "event": "query",
+      "point": 5137,
+      "fitness": -4.802042957768,
+      "kind": "confirm",
+      "origin": 5237
+    },
+    {
+      "t": 26,
+      "event": "fork",
+      "origin": 5237,
+      "point": 5137,
+      "slope": 0.3109455183929999,
+      "scale": 0.145763801122333
+    },
+    {
+      "t": 26,
+      "event": "gradient_unidentified",
+      "point": 5137
+    },
+    {
+      "t": 27,
+      "event": "query",
+      "point": 5245,
+      "fitness": -3.477008874026,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 28,
+      "event": "query",
+      "point": 4453,
+      "fitness": -3.956657393556,
+      "kind": "continuation",
+      "origin": 5245
+    },
+    {
+      "t": 29,
+      "event": "query",
+      "point": 4849,
+      "fitness": -1.591889516716,
+      "kind": "refine",
+      "origin": 5245
+    },
+    {
+      "t": 29,
+      "event": "fork",
+      "origin": 5245,
+      "point": 4849,
+      "slope": 0.3332451702249818,
+      "scale": 0.15749777526561906
+    },
+    {
+      "t": 29,
+      "event": "uphill",
+      "point": 4849,
+      "direction": 1,
+      "gradient": [
+        0.2230527949330787,
+        0.24609466076028583
+      ]
+    },
+    {
+      "t": 30,
+      "event": "query",
+      "point": 5253,
+      "fitness": -2.712522069833,
+      "kind": "uphill",
+      "origin": 4849
+    },
+    {
+      "t": 31,
+      "event": "query",
+      "point": 5051,
+      "fitness": -0.52841667569,
+      "kind": "refine",
+      "origin": 4849
+    },
+    {
+      "t": 31,
+      "event": "fork",
+      "origin": 4849,
+      "point": 5051,
+      "slope": 0.37599442874860395,
+      "scale": 0.1830017955843789
+    },
+    {
+      "t": 31,
+      "event": "gradient_unidentified",
+      "point": 5051
+    },
+    {
+      "t": 32,
+      "event": "query",
+      "point": 5641,
+      "fitness": -4.55518255409,
+      "kind": "refine",
+      "origin": 5245
+    },
+    {
+      "t": 33,
+      "event": "query",
+      "point": 5443,
+      "fitness": -4.301664915304,
+      "kind": "refine",
+      "origin": 5245
+    },
+    {
+      "t": 33,
+      "event": "fork",
+      "origin": 5245,
+      "point": 5443,
+      "slope": -0.29155993946706366,
+      "scale": 0.19454108658063074
+    },
+    {
+      "t": 33,
+      "event": "uphill",
+      "point": 5443,
+      "direction": 0,
+      "gradient": [
+        0.20246966835088853,
+        -0.05832500144792303
+      ]
+    },
+    {
+      "t": 34,
+      "event": "query",
+      "point": 5445,
+      "fitness": -4.045038193596,
+      "kind": "uphill",
+      "origin": 5443
+    },
+    {
+      "t": 35,
+      "event": "query",
+      "point": 5344,
+      "fitness": -3.956657393556,
+      "kind": "refine",
+      "origin": 5245
+    },
+    {
+      "t": 35,
+      "event": "fork",
+      "origin": 5245,
+      "point": 5344,
+      "slope": -0.33916272074575116,
+      "scale": 0.20304275468174607
+    },
+    {
+      "t": 36,
+      "event": "query",
+      "point": 5146,
+      "fitness": -2.85112352657,
+      "kind": "confirm",
+      "origin": 5245
+    },
+    {
+      "t": 36,
+      "event": "fork",
+      "origin": 5245,
+      "point": 5146,
+      "slope": 0.44256777343143616,
+      "scale": 0.2269952565567151
+    },
+    {
+      "t": 37,
+      "event": "query",
+      "point": 5047,
+      "fitness": -2.13637775981,
+      "kind": "momentum",
+      "origin": 5146
+    },
+    {
+      "t": 38,
+      "event": "query",
+      "point": 4948,
+      "fitness": -1.591889516716,
+      "kind": "continuation",
+      "origin": 5047
+    },
+    {
+      "t": 39,
+      "event": "query",
+      "point": 5447,
+      "fitness": -3.511882518349,
+      "kind": "continuation",
+      "origin": 5445
+    },
+    {
+      "t": 40,
+      "event": "query",
+      "point": 5449,
+      "fitness": -2.85112352657,
+      "kind": "continuation",
+      "origin": 5447
+    },
+    {
+      "t": 41,
+      "event": "query",
+      "point": 5451,
+      "fitness": -2.85112352657,
+      "kind": "continuation",
+      "origin": 5449
+    },
+    {
+      "t": 42,
+      "event": "query",
+      "point": 5450,
+      "fitness": -2.718048165058,
+      "kind": "refine",
+      "origin": 5449
+    },
+    {
+      "t": 43,
+      "event": "query",
+      "point": 5448,
+      "fitness": -3.165222217057,
+      "kind": "refine",
+      "origin": 5449
+    },
+    {
+      "t": 44,
+      "event": "query",
+      "point": 5229,
+      "fitness": -6.128181366227,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 45,
+      "event": "query",
+      "point": 6829,
+      "fitness": -7.443784274044,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 46,
+      "event": "query",
+      "point": 6045,
+      "fitness": -4.643230857993,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 47,
+      "event": "query",
+      "point": 6053,
+      "fitness": -4.050906837566,
+      "kind": "continuation",
+      "origin": 6045
+    },
+    {
+      "t": 48,
+      "event": "query",
+      "point": 6061,
+      "fitness": -4.039736929295,
+      "kind": "continuation",
+      "origin": 6053
+    },
+    {
+      "t": 49,
+      "event": "query",
+      "point": 6069,
+      "fitness": -5.485100544286,
+      "kind": "continuation",
+      "origin": 6061
+    },
+    {
+      "t": 50,
+      "event": "query",
+      "point": 102,
+      "fitness": -13.388059428251,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 51,
+      "event": "query",
+      "point": 6065,
+      "fitness": -6.21919205552,
+      "kind": "refine",
+      "origin": 6061
+    },
+    {
+      "t": 51,
+      "event": "fork",
+      "origin": 6061,
+      "point": 6065,
+      "slope": -0.54486378155625,
+      "scale": 0.21275920998943446
+    },
+    {
+      "t": 51,
+      "event": "uphill",
+      "point": 6065,
+      "direction": 5,
+      "gradient": [
+        -0.16391921081618546,
+        -0.10202420646516348
+      ]
+    },
+    {
+      "t": 52,
+      "event": "query",
+      "point": 5661,
+      "fitness": -4.966044485127,
+      "kind": "uphill",
+      "origin": 6065
+    },
+    {
+      "t": 53,
+      "event": "query",
+      "point": 6057,
+      "fitness": -4.476565432737,
+      "kind": "refine",
+      "origin": 6061
+    },
+    {
+      "t": 54,
+      "event": "query",
+      "point": 6063,
+      "fitness": -5.445854873288,
+      "kind": "refine",
+      "origin": 6061
+    },
+    {
+      "t": 54,
+      "event": "fork",
+      "origin": 6061,
+      "point": 6063,
+      "slope": -0.7030589719965001,
+      "scale": 0.25317971279265256
+    },
+    {
+      "t": 55,
+      "event": "query",
+      "point": 6059,
+      "fitness": -3.712730724176,
+      "kind": "refine",
+      "origin": 6061
+    },
+    {
+      "t": 56,
+      "event": "query",
+      "point": 6062,
+      "fitness": -4.758263956771,
+      "kind": "refine",
+      "origin": 6061
+    },
+    {
+      "t": 56,
+      "event": "fork",
+      "origin": 6061,
+      "point": 6062,
+      "slope": -0.7185270274760001,
+      "scale": 0.2916435493400036
+    },
+    {
+      "t": 56,
+      "event": "gradient_unidentified",
+      "point": 6062
+    },
+    {
+      "t": 57,
+      "event": "query",
+      "point": 6060,
+      "fitness": -3.62538493844,
+      "kind": "confirm",
+      "origin": 6061
+    },
+    {
+      "t": 58,
+      "event": "query",
+      "point": 5257,
+      "fitness": -3.674953908065,
+      "kind": "continuation",
+      "origin": 5661
+    },
+    {
+      "t": 59,
+      "event": "query",
+      "point": 4853,
+      "fitness": -2.712522069833,
+      "kind": "continuation",
+      "origin": 5257
+    },
+    {
+      "t": 60,
+      "event": "query",
+      "point": 4449,
+      "fitness": -3.36682392942,
+      "kind": "continuation",
+      "origin": 4853
+    },
+    {
+      "t": 61,
+      "event": "query",
+      "point": 1891,
+      "fitness": -11.384273090336,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 62,
+      "event": "query",
+      "point": 4651,
+      "fitness": -2.85112352657,
+      "kind": "refine",
+      "origin": 4853
+    },
+    {
+      "t": 63,
+      "event": "query",
+      "point": 5055,
+      "fitness": -3.083653359991,
+      "kind": "refine",
+      "origin": 4853
+    },
+    {
+      "t": 64,
+      "event": "query",
+      "point": 4752,
+      "fitness": -2.712522069833,
+      "kind": "refine",
+      "origin": 4853
+    },
+    {
+      "t": 65,
+      "event": "query",
+      "point": 4954,
+      "fitness": -2.85112352657,
+      "kind": "refine",
+      "origin": 4853
+    },
+    {
+      "t": 65,
+      "event": "peak",
+      "point": 4853,
+      "direction": 1
+    },
+    {
+      "t": 65,
+      "event": "burst",
+      "point": 4853,
+      "fitness": -2.712522069833,
+      "multi": true
+    },
+    {
+      "t": 66,
+      "event": "query",
+      "point": 4952,
+      "fitness": -1.591889516716,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 66,
+      "event": "fork",
+      "origin": 4853,
+      "point": 4952,
+      "slope": 0.7924068775274246,
+      "scale": 0.2584550695858689
+    },
+    {
+      "t": 67,
+      "event": "query",
+      "point": 4953,
+      "fitness": -2.308978441428,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 67,
+      "event": "fork",
+      "origin": 4853,
+      "point": 4953,
+      "slope": 0.403543628405,
+      "scale": 0.27296392546778203
+    },
+    {
+      "t": 67,
+      "event": "uphill",
+      "point": 4953,
+      "direction": 3,
+      "gradient": [
+        -0.5234658131771269,
+        0.2813685151651283
+      ]
+    },
+    {
+      "t": 68,
+      "event": "query",
+      "point": 5053,
+      "fitness": -2.13637775981,
+      "kind": "momentum",
+      "origin": 4953
+    },
+    {
+      "t": 69,
+      "event": "query",
+      "point": 5052,
+      "fitness": -1.351845610891,
+      "kind": "uphill",
+      "origin": 4953
+    },
+    {
+      "t": 70,
+      "event": "query",
+      "point": 5151,
+      "fitness": -0.868608996122,
+      "kind": "continuation",
+      "origin": 5052
+    },
+    {
+      "t": 71,
+      "event": "query",
+      "point": 5250,
+      "fitness": -1.351845610891,
+      "kind": "continuation",
+      "origin": 5151
+    },
+    {
+      "t": 71,
+      "event": "peak",
+      "point": 5151,
+      "direction": 3
+    },
+    {
+      "t": 71,
+      "event": "burst",
+      "point": 5151,
+      "fitness": -0.868608996122,
+      "multi": true
+    },
+    {
+      "t": 72,
+      "event": "query",
+      "point": 5251,
+      "fitness": -1.591889516716,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 72,
+      "event": "fork",
+      "origin": 5151,
+      "point": 5251,
+      "slope": -0.723280520594,
+      "scale": 0.3526038957258221
+    },
+    {
+      "t": 73,
+      "event": "query",
+      "point": 5351,
+      "fitness": -2.308978441428,
+      "kind": "momentum",
+      "origin": 5251
+    },
+    {
+      "t": 74,
+      "event": "query",
+      "point": 5050,
+      "fitness": -0.0,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 74,
+      "event": "fork",
+      "origin": 5151,
+      "point": 5050,
+      "slope": 0.6141993113575057,
+      "scale": 0.4115670898977465
+    },
+    {
+      "t": 74,
+      "event": "uphill",
+      "point": 5050,
+      "direction": 4,
+      "gradient": [
+        -0.29913056470918375,
+        -0.10713675509485515
+      ]
+    },
+    {
+      "t": 75,
+      "event": "query",
+      "point": 4949,
+      "fitness": -0.868608996122,
+      "kind": "momentum",
+      "origin": 5050
+    },
+    {
+      "t": 75,
+      "event": "peak",
+      "point": 5050,
+      "direction": 5
+    },
+    {
+      "t": 75,
+      "event": "burst",
+      "point": 5050,
+      "fitness": -0.0,
+      "multi": true
+    },
+    {
+      "t": 76,
+      "event": "query",
+      "point": 5049,
+      "fitness": -0.52841667569,
+      "kind": "uphill",
+      "origin": 5050
+    },
+    {
+      "t": 76,
+      "event": "peak",
+      "point": 5050,
+      "direction": 4
+    },
+    {
+      "t": 77,
+      "event": "query",
+      "point": 4950,
+      "fitness": -0.52841667569,
+      "kind": "spark",
+      "origin": 5050
+    },
+    {
+      "t": 78,
+      "event": "query",
+      "point": 5149,
+      "fitness": -0.868608996122,
+      "kind": "spark",
+      "origin": 5050
+    },
+    {
+      "t": 79,
+      "event": "query",
+      "point": 4951,
+      "fitness": -0.868608996122,
+      "kind": "spark",
+      "origin": 5050
+    },
+    {
+      "t": 79,
+      "event": "peak",
+      "point": 5050,
+      "direction": 7
+    },
+    {
+      "t": 80,
+      "event": "query",
+      "point": 7194,
+      "fitness": -11.681668830808,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 81,
+      "event": "query",
+      "point": 5046,
+      "fitness": -2.718048165058,
+      "kind": "spark",
+      "origin": 5050
+    },
+    {
+      "t": 82,
+      "event": "query",
+      "point": 4650,
+      "fitness": -2.718048165058,
+      "kind": "spark",
+      "origin": 5050
+    },
+    {
+      "t": 83,
+      "event": "query",
+      "point": 4646,
+      "fitness": -3.810659321518,
+      "kind": "spark",
+      "origin": 5050
+    },
+    {
+      "t": 84,
+      "event": "query",
+      "point": 5054,
+      "fitness": -2.718048165058,
+      "kind": "spark",
+      "origin": 5050
+    },
+    {
+      "t": 85,
+      "event": "query",
+      "point": 5048,
+      "fitness": -1.351845610891,
+      "kind": "refine",
+      "origin": 5050
+    },
+    {
+      "t": 86,
+      "event": "query",
+      "point": 4850,
+      "fitness": -1.351845610891,
+      "kind": "refine",
+      "origin": 5050
+    },
+    {
+      "t": 87,
+      "event": "query",
+      "point": 1165,
+      "fitness": -10.73313200454,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 88,
+      "event": "query",
+      "point": 4848,
+      "fitness": -2.140407527314,
+      "kind": "refine",
+      "origin": 5050
+    },
+    {
+      "t": 89,
+      "event": "query",
+      "point": 5152,
+      "fitness": -1.591889516716,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 90,
+      "event": "query",
+      "point": 600,
+      "fitness": -13.820456370552,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 91,
+      "event": "query",
+      "point": 1156,
+      "fitness": -10.271598568456,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 92,
+      "event": "query",
+      "point": 5150,
+      "fitness": -0.52841667569,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 93,
+      "event": "query",
+      "point": 5252,
+      "fitness": -2.140407527314,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 93,
+      "event": "fork",
+      "origin": 5151,
+      "point": 5252,
+      "slope": -0.8992973657089541,
+      "scale": 0.6103025277920631
+    },
+    {
+      "t": 94,
+      "event": "query",
+      "point": 5353,
+      "fitness": -3.148822863585,
+      "kind": "momentum",
+      "origin": 5252
+    },
+    {
+      "t": 95,
+      "event": "query",
+      "point": 4755,
+      "fitness": -3.781657880891,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 96,
+      "event": "query",
+      "point": 5551,
+      "fitness": -3.200803965932,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 97,
+      "event": "query",
+      "point": 4747,
+      "fitness": -3.148822863585,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 98,
+      "event": "query",
+      "point": 34,
+      "fitness": -12.0989488544,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 99,
+      "event": "query",
+      "point": 4751,
+      "fitness": -2.308978441428,
+      "kind": "spark",
+      "origin": 5151
+    },
+    {
+      "t": 100,
+      "event": "query",
+      "point": 5153,
+      "fitness": -2.308978441428,
+      "kind": "continuation",
+      "origin": 5053
+    },
+    {
+      "t": 100,
+      "event": "peak",
+      "point": 5053,
+      "direction": 2
+    },
+    {
+      "t": 100,
+      "event": "burst",
+      "point": 5053,
+      "fitness": -2.13637775981,
+      "multi": true
+    },
+    {
+      "t": 101,
+      "event": "query",
+      "point": 7254,
+      "fitness": -7.361612763187,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 102,
+      "event": "query",
+      "point": 5154,
+      "fitness": -2.85112352657,
+      "kind": "spark",
+      "origin": 5053
+    },
+    {
+      "t": 103,
+      "event": "query",
+      "point": 4657,
+      "fitness": -4.301664915304,
+      "kind": "spark",
+      "origin": 5053
+    },
+    {
+      "t": 104,
+      "event": "query",
+      "point": 5057,
+      "fitness": -3.190652088998,
+      "kind": "spark",
+      "origin": 5053
+    },
+    {
+      "t": 105,
+      "event": "query",
+      "point": 4653,
+      "fitness": -3.511882518349,
+      "kind": "spark",
+      "origin": 5053
+    },
+    {
+      "t": 106,
+      "event": "query",
+      "point": 4855,
+      "fitness": -3.477008874026,
+      "kind": "refine",
+      "origin": 5053
+    },
+    {
+      "t": 107,
+      "event": "query",
+      "point": 4854,
+      "fitness": -3.165222217057,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 108,
+      "event": "query",
+      "point": 4754,
+      "fitness": -3.511882518349,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 109,
+      "event": "query",
+      "point": 4852,
+      "fitness": -2.140407527314,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 110,
+      "event": "query",
+      "point": 4851,
+      "fitness": -1.591889516716,
+      "kind": "continuation",
+      "origin": 4852
+    },
+    {
+      "t": 111,
+      "event": "query",
+      "point": 1212,
+      "fitness": -12.002867770162,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 112,
+      "event": "query",
+      "point": 4753,
+      "fitness": -3.148822863585,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 113,
+      "event": "query",
+      "point": 5249,
+      "fitness": -1.591889516716,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 114,
+      "event": "query",
+      "point": 5645,
+      "fitness": -4.404983701592,
+      "kind": "continuation",
+      "origin": 5249
+    },
+    {
+      "t": 115,
+      "event": "query",
+      "point": 4857,
+      "fitness": -3.674953908065,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 116,
+      "event": "query",
+      "point": 4457,
+      "fitness": -4.591345691151,
+      "kind": "spark",
+      "origin": 4853
+    },
+    {
+      "t": 117,
+      "event": "query",
+      "point": 6077,
+      "fitness": -7.995182732694,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 118,
+      "event": "query",
+      "point": 4655,
+      "fitness": -4.045038193596,
+      "kind": "refine",
+      "origin": 4853
+    },
+    {
+      "t": 119,
+      "event": "query",
+      "point": 6845,
+      "fitness": -6.653962613459,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 120,
+      "event": "query",
+      "point": 6029,
+      "fitness": -5.85380730097,
+      "kind": "launch",
+      "origin": 6037
+    },
+    {
+      "t": 121,
+      "event": "query",
+      "point": 6437,
+      "fitness": -6.881747201018,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 122,
+      "event": "query",
+      "point": 5633,
+      "fitness": -6.647421213878,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 123,
+      "event": "query",
+      "point": 6433,
+      "fitness": -7.498800485068,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 124,
+      "event": "query",
+      "point": 6441,
+      "fitness": -5.912746314889,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 125,
+      "event": "query",
+      "point": 6033,
+      "fitness": -6.173687728457,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 126,
+      "event": "query",
+      "point": 6237,
+      "fitness": -6.145379813827,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 127,
+      "event": "query",
+      "point": 5837,
+      "fitness": -5.60148608493,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 128,
+      "event": "query",
+      "point": 5835,
+      "fitness": -6.284400449035,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 129,
+      "event": "query",
+      "point": 6235,
+      "fitness": -6.768166458842,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 129,
+      "event": "fork",
+      "origin": 6037,
+      "point": 6235,
+      "slope": -0.46750774449338445,
+      "scale": 0.3088522279654703
+    },
+    {
+      "t": 130,
+      "event": "query",
+      "point": 6239,
+      "fitness": -5.082109841251,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 131,
+      "event": "query",
+      "point": 6035,
+      "fitness": -6.21919205552,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 132,
+      "event": "query",
+      "point": 6137,
+      "fitness": -5.714781529961,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 133,
+      "event": "query",
+      "point": 5937,
+      "fitness": -5.441666638231,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 134,
+      "event": "query",
+      "point": 5936,
+      "fitness": -5.912746314889,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 135,
+      "event": "query",
+      "point": 6136,
+      "fitness": -6.170177744765,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 135,
+      "event": "fork",
+      "origin": 6037,
+      "point": 6136,
+      "slope": -0.5121736141898987,
+      "scale": 0.2979741099095298
+    },
+    {
+      "t": 136,
+      "event": "query",
+      "point": 7354,
+      "fitness": -7.77021421009,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 137,
+      "event": "query",
+      "point": 6036,
+      "fitness": -5.937521668699,
+      "kind": "refine",
+      "origin": 6037
+    },
+    {
+      "t": 137,
+      "event": "fork",
+      "origin": 6037,
+      "point": 6036,
+      "slope": -0.49166679541100056,
+      "scale": 0.3173433784596769
+    },
+    {
+      "t": 138,
+      "event": "query",
+      "point": 6138,
+      "fitness": -5.082109841251,
+      "kind": "confirm",
+      "origin": 6037
+    },
+    {
+      "t": 139,
+      "event": "query",
+      "point": 5938,
+      "fitness": -4.792171533824,
+      "kind": "confirm",
+      "origin": 6037
+    },
+    {
+      "t": 140,
+      "event": "query",
+      "point": 5839,
+      "fitness": -4.469031542322,
+      "kind": "continuation",
+      "origin": 5938
+    },
+    {
+      "t": 141,
+      "event": "query",
+      "point": 5740,
+      "fitness": -4.476565432737,
+      "kind": "continuation",
+      "origin": 5839
+    },
+    {
+      "t": 141,
+      "event": "peak",
+      "point": 5839,
+      "direction": 7
+    },
+    {
+      "t": 141,
+      "event": "burst",
+      "point": 5839,
+      "fitness": -4.469031542322,
+      "multi": true
+    },
+    {
+      "t": 142,
+      "event": "query",
+      "point": 7027,
+      "fitness": -8.309007520925,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 143,
+      "event": "query",
+      "point": 5739,
+      "fitness": -4.802042957768,
+      "kind": "spark",
+      "origin": 5839
+    },
+    {
+      "t": 144,
+      "event": "query",
+      "point": 5838,
+      "fitness": -5.046309234255,
+      "kind": "spark",
+      "origin": 5839
+    },
+    {
+      "t": 144,
+      "event": "fork",
+      "origin": 5839,
+      "point": 5838,
+      "slope": -0.5772776919330003,
+      "scale": 0.31895113777691153
+    },
+    {
+      "t": 145,
+      "event": "query",
+      "point": 5738,
+      "fitness": -5.285742959725,
+      "kind": "spark",
+      "origin": 5839
+    },
+    {
+      "t": 145,
+      "event": "fork",
+      "origin": 5839,
+      "point": 5738,
+      "slope": -0.5775021815181381,
+      "scale": 0.34480624215103417
+    },
+    {
+      "t": 146,
+      "event": "query",
+      "point": 5940,
+      "fitness": -3.712730724176,
+      "kind": "spark",
+      "origin": 5839
+    },
+    {
+      "t": 146,
+      "event": "fork",
+      "origin": 5839,
+      "point": 5940,
+      "slope": 0.5347854371279703,
+      "scale": 0.3638041616487278
+    },
+    {
+      "t": 146,
+      "event": "uphill",
+      "point": 5940,
+      "direction": 0,
+      "gradient": [
+        0.5645583451461493,
+        0.15995257898986806
+      ]
+    },
+    {
+      "t": 147,
+      "event": "query",
+      "point": 6041,
+      "fitness": -3.712730724176,
+      "kind": "momentum",
+      "origin": 5940
+    },
+    {
+      "t": 147,
+      "event": "peak",
+      "point": 5940,
+      "direction": 1
+    },
+    {
+      "t": 147,
+      "event": "burst",
+      "point": 5940,
+      "fitness": -3.712730724176,
+      "multi": true
+    },
+    {
+      "t": 148,
+      "event": "query",
+      "point": 5941,
+      "fitness": -3.767178234032,
+      "kind": "uphill",
+      "origin": 5940
+    },
+    {
+      "t": 149,
+      "event": "query",
+      "point": 7512,
+      "fitness": -11.499019891997,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 150,
+      "event": "query",
+      "point": 6040,
+      "fitness": -3.62538493844,
+      "kind": "spark",
+      "origin": 5940
+    },
+    {
+      "t": 151,
+      "event": "query",
+      "point": 6140,
+      "fitness": -4.039736929295,
+      "kind": "continuation",
+      "origin": 6040
+    },
+    {
+      "t": 151,
+      "event": "peak",
+      "point": 6040,
+      "direction": 2
+    },
+    {
+      "t": 151,
+      "event": "burst",
+      "point": 6040,
+      "fitness": -3.62538493844,
+      "multi": true
+    },
+    {
+      "t": 152,
+      "event": "query",
+      "point": 6141,
+      "fitness": -4.114293138717,
+      "kind": "spark",
+      "origin": 6040
+    },
+    {
+      "t": 153,
+      "event": "query",
+      "point": 6139,
+      "fitness": -4.422206503007,
+      "kind": "spark",
+      "origin": 6040
+    },
+    {
+      "t": 153,
+      "event": "fork",
+      "origin": 6040,
+      "point": 6139,
+      "slope": -0.563437931701,
+      "scale": 0.3243004881433451
+    },
+    {
+      "t": 153,
+      "event": "peak",
+      "point": 6040,
+      "direction": 3
+    },
+    {
+      "t": 154,
+      "event": "query",
+      "point": 6238,
+      "fitness": -5.623639089029,
+      "kind": "momentum",
+      "origin": 6139
+    },
+    {
+      "t": 155,
+      "event": "query",
+      "point": 6444,
+      "fitness": -6.148714783081,
+      "kind": "spark",
+      "origin": 6040
+    },
+    {
+      "t": 156,
+      "event": "query",
+      "point": 5640,
+      "fitness": -4.658923242132,
+      "kind": "spark",
+      "origin": 6040
+    },
+    {
+      "t": 157,
+      "event": "query",
+      "point": 5636,
+      "fitness": -6.148714783081,
+      "kind": "spark",
+      "origin": 6040
+    },
+    {
+      "t": 158,
+      "event": "query",
+      "point": 6242,
+      "fitness": -5.046309234255,
+      "kind": "refine",
+      "origin": 6040
+    },
+    {
+      "t": 159,
+      "event": "query",
+      "point": 2133,
+      "fitness": -9.001461894951,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 160,
+      "event": "query",
+      "point": 6039,
+      "fitness": -4.039736929295,
+      "kind": "spark",
+      "origin": 5940
+    },
+    {
+      "t": 161,
+      "event": "query",
+      "point": 5841,
+      "fitness": -4.100990791712,
+      "kind": "spark",
+      "origin": 5940
+    },
+    {
+      "t": 161,
+      "event": "peak",
+      "point": 5940,
+      "direction": 7
+    },
+    {
+      "t": 162,
+      "event": "query",
+      "point": 6344,
+      "fitness": -5.812529259575,
+      "kind": "spark",
+      "origin": 5940
+    },
+    {
+      "t": 163,
+      "event": "query",
+      "point": 5540,
+      "fitness": -4.643230857993,
+      "kind": "spark",
+      "origin": 5940
+    },
+    {
+      "t": 164,
+      "event": "query",
+      "point": 5944,
+      "fitness": -4.55518255409,
+      "kind": "spark",
+      "origin": 5940
+    },
+    {
+      "t": 165,
+      "event": "query",
+      "point": 6142,
+      "fitness": -4.469031542322,
+      "kind": "refine",
+      "origin": 5940
+    },
+    {
+      "t": 166,
+      "event": "query",
+      "point": 5942,
+      "fitness": -4.100990791712,
+      "kind": "refine",
+      "origin": 5940
+    },
+    {
+      "t": 167,
+      "event": "query",
+      "point": 5840,
+      "fitness": -4.107175440713,
+      "kind": "spark",
+      "origin": 5839
+    },
+    {
+      "t": 168,
+      "event": "query",
+      "point": 1657,
+      "fitness": -9.90521974407,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 169,
+      "event": "query",
+      "point": 6789,
+      "fitness": -10.476276879344,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 170,
+      "event": "query",
+      "point": 5939,
+      "fitness": -4.114293138717,
+      "kind": "spark",
+      "origin": 5839
+    },
+    {
+      "t": 171,
+      "event": "query",
+      "point": 5439,
+      "fitness": -4.769383777309,
+      "kind": "spark",
+      "origin": 5839
+    },
+    {
+      "t": 172,
+      "event": "query",
+      "point": 5639,
+      "fitness": -4.966044485127,
+      "kind": "refine",
+      "origin": 5839
+    },
+    {
+      "t": 173,
+      "event": "query",
+      "point": 6038,
+      "fitness": -4.758263956771,
+      "kind": "confirm",
+      "origin": 6037
+    },
+    {
+      "t": 173,
+      "event": "fork",
+      "origin": 6037,
+      "point": 6038,
+      "slope": 0.6875909165170002,
+      "scale": 0.33422751313735943
+    },
+    {
+      "t": 174,
+      "event": "query",
+      "point": 7237,
+      "fitness": -7.784084564063,
+      "kind": "refine",
+      "origin": 6837
+    },
+    {
+      "t": 175,
+      "event": "query",
+      "point": 7037,
+      "fitness": -7.03231117876,
+      "kind": "refine",
+      "origin": 6837
+    },
+    {
+      "t": 176,
+      "event": "query",
+      "point": 6446,
+      "fitness": -5.994902127107,
+      "kind": "launch",
+      "origin": 7254
+    },
+    {
+      "t": 177,
+      "event": "query",
+      "point": 5638,
+      "fitness": -5.395942358174,
+      "kind": "continuation",
+      "origin": 6446
+    },
+    {
+      "t": 178,
+      "event": "query",
+      "point": 4830,
+      "fitness": -5.74256705694,
+      "kind": "continuation",
+      "origin": 5638
+    },
+    {
+      "t": 179,
+      "event": "query",
+      "point": 5234,
+      "fitness": -6.017554479588,
+      "kind": "refine",
+      "origin": 5638
+    },
+    {
+      "t": 180,
+      "event": "query",
+      "point": 6042,
+      "fitness": -4.107175440713,
+      "kind": "refine",
+      "origin": 5638
+    },
+    {
+      "t": 181,
+      "event": "query",
+      "point": 5436,
+      "fitness": -5.994902127107,
+      "kind": "refine",
+      "origin": 5638
+    },
+    {
+      "t": 182,
+      "event": "query",
+      "point": 5537,
+      "fitness": -5.77439654036,
+      "kind": "refine",
+      "origin": 5638
+    },
+    {
+      "t": 183,
+      "event": "query",
+      "point": 7346,
+      "fitness": -7.77021421009,
+      "kind": "launch",
+      "origin": 7354
+    },
+    {
+      "t": 184,
+      "event": "query",
+      "point": 7350,
+      "fitness": -6.858939066884,
+      "kind": "refine",
+      "origin": 7354
+    },
+    {
+      "t": 185,
+      "event": "query",
+      "point": 5269,
+      "fitness": -5.704565617719,
+      "kind": "launch",
+      "origin": 6077
+    },
+    {
+      "t": 186,
+      "event": "query",
+      "point": 4461,
+      "fitness": -4.966044485127,
+      "kind": "continuation",
+      "origin": 5269
+    },
+    {
+      "t": 187,
+      "event": "query",
+      "point": 3653,
+      "fitness": -5.812529259575,
+      "kind": "continuation",
+      "origin": 4461
+    },
+    {
+      "t": 188,
+      "event": "query",
+      "point": 4057,
+      "fitness": -4.476565432737,
+      "kind": "refine",
+      "origin": 4461
+    },
+    {
+      "t": 189,
+      "event": "query",
+      "point": 4865,
+      "fitness": -5.863592683543,
+      "kind": "refine",
+      "origin": 4461
+    },
+    {
+      "t": 190,
+      "event": "query",
+      "point": 4663,
+      "fitness": -5.646213125622,
+      "kind": "refine",
+      "origin": 4461
+    },
+    {
+      "t": 191,
+      "event": "query",
+      "point": 4562,
+      "fitness": -5.369160185989,
+      "kind": "refine",
+      "origin": 4461
+    },
+    {
+      "t": 191,
+      "event": "fork",
+      "origin": 4461,
+      "point": 4562,
+      "slope": -0.285045845682288,
+      "scale": 0.1858941148494825
+    },
+    {
+      "t": 191,
+      "event": "gradient_unidentified",
+      "point": 4562
+    },
+    {
+      "t": 192,
+      "event": "query",
+      "point": 9147,
+      "fitness": -10.251705608673,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 193,
+      "event": "query",
+      "point": 4360,
+      "fitness": -4.476565432737,
+      "kind": "confirm",
+      "origin": 4461
+    },
+    {
+      "t": 193,
+      "event": "fork",
+      "origin": 4461,
+      "point": 4360,
+      "slope": 0.34611395719373445,
+      "scale": 0.2019160990839077
+    },
+    {
+      "t": 193,
+      "event": "uphill",
+      "point": 4360,
+      "direction": 6,
+      "gradient": [
+        -0.09952294474555849,
+        -0.3277601432220073
+      ]
+    },
+    {
+      "t": 194,
+      "event": "query",
+      "point": 4259,
+      "fitness": -4.100990791712,
+      "kind": "momentum",
+      "origin": 4360
+    },
+    {
+      "t": 195,
+      "event": "query",
+      "point": 4260,
+      "fitness": -4.107175440713,
+      "kind": "uphill",
+      "origin": 4360
+    },
+    {
+      "t": 196,
+      "event": "query",
+      "point": 4158,
+      "fitness": -4.100990791712,
+      "kind": "continuation",
+      "origin": 4259
+    },
+    {
+      "t": 196,
+      "event": "peak",
+      "point": 4259,
+      "direction": 5
+    },
+    {
+      "t": 196,
+      "event": "burst",
+      "point": 4259,
+      "fitness": -4.100990791712,
+      "multi": true
+    },
+    {
+      "t": 197,
+      "event": "query",
+      "point": 4358,
+      "fitness": -4.509853037531,
+      "kind": "spark",
+      "origin": 4259
+    },
+    {
+      "t": 198,
+      "event": "query",
+      "point": 4359,
+      "fitness": -4.41258844761,
+      "kind": "spark",
+      "origin": 4259
+    },
+    {
+      "t": 199,
+      "event": "query",
+      "point": 4258,
+      "fitness": -4.313320531036,
+      "kind": "spark",
+      "origin": 4259
+    },
+    {
+      "t": 199,
+      "event": "peak",
+      "point": 4259,
+      "direction": 4
+    },
+    {
+      "t": 200,
+      "event": "query",
+      "point": 4159,
+      "fitness": -3.767178234032,
+      "kind": "spark",
+      "origin": 4259
+    },
+    {
+      "t": 200,
+      "event": "fork",
+      "origin": 4259,
+      "point": 4159,
+      "slope": 0.3338125576800004,
+      "scale": 0.2313079135975103
+    },
+    {
+      "t": 200,
+      "event": "uphill",
+      "point": 4159,
+      "direction": 7,
+      "gradient": [
+        0.18400586129864308,
+        -0.311011320026148
+      ]
+    },
+    {
+      "t": 201,
+      "event": "query",
+      "point": 4059,
+      "fitness": -3.712730724176,
+      "kind": "momentum",
+      "origin": 4159
+    },
+    {
+      "t": 202,
+      "event": "query",
+      "point": 4060,
+      "fitness": -3.62538493844,
+      "kind": "uphill",
+      "origin": 4159
+    },
+    {
+      "t": 203,
+      "event": "query",
+      "point": 3961,
+      "fitness": -4.422206503007,
+      "kind": "continuation",
+      "origin": 4060
+    },
+    {
+      "t": 203,
+      "event": "peak",
+      "point": 4060,
+      "direction": 7
+    },
+    {
+      "t": 203,
+      "event": "burst",
+      "point": 4060,
+      "fitness": -3.62538493844,
+      "multi": true
+    },
+    {
+      "t": 204,
+      "event": "query",
+      "point": 4061,
+      "fitness": -4.039736929295,
+      "kind": "spark",
+      "origin": 4060
+    },
+    {
+      "t": 204,
+      "event": "fork",
+      "origin": 4060,
+      "point": 4061,
+      "slope": -0.41435199085499974,
+      "scale": 0.2559962615864501
+    },
+    {
+      "t": 204,
+      "event": "peak",
+      "point": 4060,
+      "direction": 0
+    },
+    {
+      "t": 205,
+      "event": "query",
+      "point": 4062,
+      "fitness": -4.758263956771,
+      "kind": "momentum",
+      "origin": 4061
+    },
+    {
+      "t": 206,
+      "event": "query",
+      "point": 3960,
+      "fitness": -4.039736929295,
+      "kind": "spark",
+      "origin": 4060
+    },
+    {
+      "t": 207,
+      "event": "query",
+      "point": 4161,
+      "fitness": -4.114293138717,
+      "kind": "spark",
+      "origin": 4060
+    },
+    {
+      "t": 208,
+      "event": "query",
+      "point": 3656,
+      "fitness": -6.148714783081,
+      "kind": "spark",
+      "origin": 4060
+    },
+    {
+      "t": 209,
+      "event": "query",
+      "point": 4064,
+      "fitness": -5.937521668699,
+      "kind": "spark",
+      "origin": 4060
+    },
+    {
+      "t": 209,
+      "event": "fork",
+      "origin": 4060,
+      "point": 4064,
+      "slope": -0.5780341825647501,
+      "scale": 0.35446393577107865
+    },
+    {
+      "t": 210,
+      "event": "query",
+      "point": 4068,
+      "fitness": -5.846827196795,
+      "kind": "momentum",
+      "origin": 4064
+    },
+    {
+      "t": 211,
+      "event": "query",
+      "point": 4056,
+      "fitness": -4.658923242132,
+      "kind": "spark",
+      "origin": 4060
+    },
+    {
+      "t": 212,
+      "event": "query",
+      "point": 3660,
+      "fitness": -5.937521668699,
+      "kind": "spark",
+      "origin": 4060
+    },
+    {
+      "t": 212,
+      "event": "fork",
+      "origin": 4060,
+      "point": 3660,
+      "slope": -0.5780341825647501,
+      "scale": 0.34129880232271737
+    },
+    {
+      "t": 213,
+      "event": "query",
+      "point": 3260,
+      "fitness": -5.846827196795,
+      "kind": "momentum",
+      "origin": 3660
+    },
+    {
+      "t": 214,
+      "event": "query",
+      "point": 3858,
+      "fitness": -5.046309234255,
+      "kind": "refine",
+      "origin": 4060
+    },
+    {
+      "t": 214,
+      "event": "fork",
+      "origin": 4060,
+      "point": 3858,
+      "slope": -0.5023726025617532,
+      "scale": 0.32872991575541644
+    },
+    {
+      "t": 215,
+      "event": "query",
+      "point": 4058,
+      "fitness": -4.107175440713,
+      "kind": "refine",
+      "origin": 4060
+    },
+    {
+      "t": 216,
+      "event": "query",
+      "point": 3860,
+      "fitness": -4.758263956771,
+      "kind": "refine",
+      "origin": 4060
+    },
+    {
+      "t": 216,
+      "event": "fork",
+      "origin": 4060,
+      "point": 3860,
+      "slope": -0.5664395091654999,
+      "scale": 0.34459575528072234
+    },
+    {
+      "t": 217,
+      "event": "query",
+      "point": 3959,
+      "fitness": -4.114293138717,
+      "kind": "continuation",
+      "origin": 4059
+    },
+    {
+      "t": 217,
+      "event": "peak",
+      "point": 4059,
+      "direction": 6
+    },
+    {
+      "t": 217,
+      "event": "burst",
+      "point": 4059,
+      "fitness": -3.712730724176,
+      "multi": true
+    },
+    {
+      "t": 218,
+      "event": "query",
+      "point": 2581,
+      "fitness": -10.421731649219,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 219,
+      "event": "query",
+      "point": 3958,
+      "fitness": -4.469031542322,
+      "kind": "spark",
+      "origin": 4059
+    },
+    {
+      "t": 219,
+      "event": "fork",
+      "origin": 4059,
+      "point": 3958,
+      "slope": -0.5347854371279703,
+      "scale": 0.36874172279887213
+    },
+    {
+      "t": 220,
+      "event": "query",
+      "point": 3857,
+      "fitness": -5.285742959725,
+      "kind": "momentum",
+      "origin": 3958
+    },
+    {
+      "t": 221,
+      "event": "query",
+      "point": 4455,
+      "fitness": -4.404983701592,
+      "kind": "spark",
+      "origin": 4059
+    },
+    {
+      "t": 222,
+      "event": "query",
+      "point": 3655,
+      "fitness": -6.10571342194,
+      "kind": "spark",
+      "origin": 4059
+    },
+    {
+      "t": 223,
+      "event": "query",
+      "point": 3663,
+      "fitness": -6.881747201018,
+      "kind": "spark",
+      "origin": 4059
+    },
+    {
+      "t": 223,
+      "event": "fork",
+      "origin": 4059,
+      "point": 3663,
+      "slope": -0.56020826011672,
+      "scale": 0.3880366106480374
+    },
+    {
+      "t": 224,
+      "event": "query",
+      "point": 3267,
+      "fitness": -7.626532874149,
+      "kind": "momentum",
+      "origin": 3663
+    },
+    {
+      "t": 225,
+      "event": "query",
+      "point": 4063,
+      "fitness": -5.445854873288,
+      "kind": "spark",
+      "origin": 4059
+    },
+    {
+      "t": 226,
+      "event": "query",
+      "point": 4966,
+      "fitness": -5.775333943591,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 227,
+      "event": "query",
+      "point": 4257,
+      "fitness": -4.509853037531,
+      "kind": "refine",
+      "origin": 4059
+    },
+    {
+      "t": 228,
+      "event": "query",
+      "point": 3861,
+      "fitness": -5.082109841251,
+      "kind": "refine",
+      "origin": 4059
+    },
+    {
+      "t": 229,
+      "event": "query",
+      "point": 4659,
+      "fitness": -4.318661412946,
+      "kind": "spark",
+      "origin": 4259
+    },
+    {
+      "t": 230,
+      "event": "query",
+      "point": 4255,
+      "fitness": -4.508401206825,
+      "kind": "spark",
+      "origin": 4259
+    },
+    {
+      "t": 231,
+      "event": "query",
+      "point": 9644,
+      "fitness": -11.895034881128,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 232,
+      "event": "query",
+      "point": 3855,
+      "fitness": -5.369160185989,
+      "kind": "spark",
+      "origin": 4259
+    },
+    {
+      "t": 233,
+      "event": "query",
+      "point": 4459,
+      "fitness": -4.55518255409,
+      "kind": "refine",
+      "origin": 4259
+    },
+    {
+      "t": 234,
+      "event": "query",
+      "point": 6718,
+      "fitness": -9.737700043323,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 235,
+      "event": "query",
+      "point": 4160,
+      "fitness": -3.712730724176,
+      "kind": "continuation",
+      "origin": 4260
+    },
+    {
+      "t": 236,
+      "event": "query",
+      "point": 4974,
+      "fitness": -7.478686060139,
+      "kind": "launch",
+      "origin": 4966
+    },
+    {
+      "t": 237,
+      "event": "query",
+      "point": 4970,
+      "fitness": -5.180122999884,
+      "kind": "refine",
+      "origin": 4966
+    },
+    {
+      "t": 238,
+      "event": "query",
+      "point": 4072,
+      "fitness": -6.583713245684,
+      "kind": "continuation",
+      "origin": 4068
+    },
+    {
+      "t": 239,
+      "event": "query",
+      "point": 2860,
+      "fitness": -6.583713245684,
+      "kind": "continuation",
+      "origin": 3260
+    },
+    {
+      "t": 240,
+      "event": "query",
+      "point": 7253,
+      "fitness": -7.107994323779,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 241,
+      "event": "query",
+      "point": 4070,
+      "fitness": -5.4221317178,
+      "kind": "refine",
+      "origin": 4068
+    },
+    {
+      "t": 242,
+      "event": "query",
+      "point": 4066,
+      "fitness": -6.302067672277,
+      "kind": "refine",
+      "origin": 4068
+    },
+    {
+      "t": 243,
+      "event": "query",
+      "point": 8918,
+      "fitness": -11.170235581261,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 244,
+      "event": "query",
+      "point": 3060,
+      "fitness": -5.4221317178,
+      "kind": "refine",
+      "origin": 3260
+    },
+    {
+      "t": 245,
+      "event": "query",
+      "point": 3460,
+      "fitness": -6.302067672277,
+      "kind": "refine",
+      "origin": 3260
+    },
+    {
+      "t": 246,
+      "event": "query",
+      "point": 9218,
+      "fitness": -11.87788578794,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 247,
+      "event": "query",
+      "point": 9180,
+      "fitness": -10.497619259112,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 248,
+      "event": "query",
+      "point": 4067,
+      "fitness": -6.173687728457,
+      "kind": "refine",
+      "origin": 4068
+    },
+    {
+      "t": 249,
+      "event": "query",
+      "point": 3360,
+      "fitness": -6.173687728457,
+      "kind": "refine",
+      "origin": 3260
+    },
+    {
+      "t": 250,
+      "event": "query",
+      "point": 4069,
+      "fitness": -5.485100544286,
+      "kind": "confirm",
+      "origin": 4068
+    },
+    {
+      "t": 251,
+      "event": "query",
+      "point": 3160,
+      "fitness": -5.485100544286,
+      "kind": "confirm",
+      "origin": 3260
+    },
+    {
+      "t": 252,
+      "event": "query",
+      "point": 3465,
+      "fitness": -7.64696708858,
+      "kind": "refine",
+      "origin": 3663
+    },
+    {
+      "t": 253,
+      "event": "query",
+      "point": 3564,
+      "fitness": -7.350848939796,
+      "kind": "refine",
+      "origin": 3663
+    },
+    {
+      "t": 254,
+      "event": "query",
+      "point": 3762,
+      "fitness": -6.145379813827,
+      "kind": "confirm",
+      "origin": 3663
+    },
+    {
+      "t": 254,
+      "event": "fork",
+      "origin": 3663,
+      "point": 3762,
+      "slope": 0.5206903729273765,
+      "scale": 0.31018657375763337
+    },
+    {
+      "t": 255,
+      "event": "query",
+      "point": 7261,
+      "fitness": -6.845241087715,
+      "kind": "launch",
+      "origin": 7253
+    },
+    {
+      "t": 256,
+      "event": "query",
+      "point": 7269,
+      "fitness": -7.710864915764,
+      "kind": "continuation",
+      "origin": 7261
+    },
+    {
+      "t": 257,
+      "event": "query",
+      "point": 6447,
+      "fitness": -5.812529259575,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 258,
+      "event": "query",
+      "point": 5655,
+      "fitness": -4.404983701592,
+      "kind": "launch",
+      "origin": 6447
+    },
+    {
+      "t": 259,
+      "event": "query",
+      "point": 4863,
+      "fitness": -5.112988476161,
+      "kind": "continuation",
+      "origin": 5655
+    },
+    {
+      "t": 260,
+      "event": "query",
+      "point": 47,
+      "fitness": -11.456756147009,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 261,
+      "event": "query",
+      "point": 6351,
+      "fitness": -4.802042957768,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 262,
+      "event": "query",
+      "point": 3311,
+      "fitness": -10.476276879344,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 263,
+      "event": "query",
+      "point": 2441,
+      "fitness": -8.164972554236,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 264,
+      "event": "query",
+      "point": 5259,
+      "fitness": -3.414164107852,
+      "kind": "refine",
+      "origin": 5655
+    },
+    {
+      "t": 265,
+      "event": "query",
+      "point": 8542,
+      "fitness": -9.97332590659,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 266,
+      "event": "query",
+      "point": 6051,
+      "fitness": -2.897337921655,
+      "kind": "refine",
+      "origin": 5655
+    },
+    {
+      "t": 267,
+      "event": "query",
+      "point": 7159,
+      "fitness": -5.994696414455,
+      "kind": "launch",
+      "origin": 6351
+    },
+    {
+      "t": 268,
+      "event": "query",
+      "point": 6755,
+      "fitness": -6.631900359542,
+      "kind": "refine",
+      "origin": 6351
+    },
+    {
+      "t": 269,
+      "event": "query",
+      "point": 6553,
+      "fitness": -6.089244894966,
+      "kind": "refine",
+      "origin": 6351
+    },
+    {
+      "t": 269,
+      "event": "fork",
+      "origin": 6351,
+      "point": 6553,
+      "slope": -0.455094609274583,
+      "scale": 0.25115069097402787
+    },
+    {
+      "t": 269,
+      "event": "uphill",
+      "point": 6553,
+      "direction": 6,
+      "gradient": [
+        -0.07485749880017621,
+        -0.4293797219496578
+      ]
+    },
+    {
+      "t": 270,
+      "event": "query",
+      "point": 6353,
+      "fitness": -5.423078470536,
+      "kind": "uphill",
+      "origin": 6553
+    },
+    {
+      "t": 271,
+      "event": "query",
+      "point": 6452,
+      "fitness": -5.564865983828,
+      "kind": "refine",
+      "origin": 6351
+    },
+    {
+      "t": 271,
+      "event": "fork",
+      "origin": 6351,
+      "point": 6452,
+      "slope": -0.5393973345722681,
+      "scale": 0.2873492822455394
+    },
+    {
+      "t": 272,
+      "event": "query",
+      "point": 6625,
+      "fitness": -9.169474610263,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 273,
+      "event": "query",
+      "point": 1480,
+      "fitness": -11.309151297216,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 274,
+      "event": "query",
+      "point": 6250,
+      "fitness": -3.915821193789,
+      "kind": "confirm",
+      "origin": 6351
+    },
+    {
+      "t": 274,
+      "event": "fork",
+      "origin": 6351,
+      "point": 6250,
+      "slope": 0.6266534189446549,
+      "scale": 0.32127969591545097
+    },
+    {
+      "t": 274,
+      "event": "uphill",
+      "point": 6250,
+      "direction": 6,
+      "gradient": [
+        -0.1879100746968911,
+        -0.5998634528629841
+      ]
+    },
+    {
+      "t": 275,
+      "event": "query",
+      "point": 6149,
+      "fitness": -3.364905977103,
+      "kind": "momentum",
+      "origin": 6250
+    },
+    {
+      "t": 276,
+      "event": "query",
+      "point": 6150,
+      "fitness": -3.128909959531,
+      "kind": "uphill",
+      "origin": 6250
+    },
+    {
+      "t": 277,
+      "event": "query",
+      "point": 6050,
+      "fitness": -2.637531092108,
+      "kind": "continuation",
+      "origin": 6150
+    },
+    {
+      "t": 278,
+      "event": "query",
+      "point": 5950,
+      "fitness": -2.637808809758,
+      "kind": "continuation",
+      "origin": 6050
+    },
+    {
+      "t": 278,
+      "event": "peak",
+      "point": 6050,
+      "direction": 6
+    },
+    {
+      "t": 278,
+      "event": "burst",
+      "point": 6050,
+      "fitness": -2.637531092108,
+      "multi": true
+    },
+    {
+      "t": 279,
+      "event": "query",
+      "point": 6151,
+      "fitness": -3.364905977103,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 280,
+      "event": "query",
+      "point": 6049,
+      "fitness": -2.897337921655,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 280,
+      "event": "peak",
+      "point": 6050,
+      "direction": 4
+    },
+    {
+      "t": 281,
+      "event": "query",
+      "point": 5949,
+      "fitness": -2.876614393357,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 281,
+      "event": "peak",
+      "point": 6050,
+      "direction": 5
+    },
+    {
+      "t": 282,
+      "event": "query",
+      "point": 5951,
+      "fitness": -2.876614393357,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 282,
+      "event": "peak",
+      "point": 6050,
+      "direction": 7
+    },
+    {
+      "t": 283,
+      "event": "query",
+      "point": 6454,
+      "fitness": -5.994902127107,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 283,
+      "event": "fork",
+      "origin": 6050,
+      "point": 6454,
+      "slope": -0.5935049564517726,
+      "scale": 0.3459519841113511
+    },
+    {
+      "t": 284,
+      "event": "query",
+      "point": 6858,
+      "fitness": -6.218856780163,
+      "kind": "momentum",
+      "origin": 6454
+    },
+    {
+      "t": 285,
+      "event": "query",
+      "point": 534,
+      "fitness": -12.13474761675,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 286,
+      "event": "query",
+      "point": 2996,
+      "fitness": -11.935636740188,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 287,
+      "event": "query",
+      "point": 6054,
+      "fitness": -4.443735450735,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 288,
+      "event": "query",
+      "point": 6046,
+      "fitness": -4.443735450735,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 289,
+      "event": "query",
+      "point": 5650,
+      "fitness": -3.245132620328,
+      "kind": "spark",
+      "origin": 6050
+    },
+    {
+      "t": 290,
+      "event": "query",
+      "point": 6252,
+      "fitness": -4.517395959349,
+      "kind": "refine",
+      "origin": 6050
+    },
+    {
+      "t": 290,
+      "event": "fork",
+      "origin": 6050,
+      "point": 6252,
+      "slope": -0.6646325976702299,
+      "scale": 0.3565066914509017
+    },
+    {
+      "t": 291,
+      "event": "query",
+      "point": 6052,
+      "fitness": -3.480175328585,
+      "kind": "refine",
+      "origin": 6050
+    },
+    {
+      "t": 292,
+      "event": "query",
+      "point": 5850,
+      "fitness": -2.933520672377,
+      "kind": "refine",
+      "origin": 6050
+    },
+    {
+      "t": 293,
+      "event": "query",
+      "point": 8116,
+      "fitness": -11.284588275193,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 294,
+      "event": "query",
+      "point": 6048,
+      "fitness": -3.480175328585,
+      "kind": "continuation",
+      "origin": 6149
+    },
+    {
+      "t": 294,
+      "event": "peak",
+      "point": 6149,
+      "direction": 5
+    },
+    {
+      "t": 294,
+      "event": "burst",
+      "point": 6149,
+      "fitness": -3.364905977103,
+      "multi": true
+    },
+    {
+      "t": 295,
+      "event": "query",
+      "point": 6148,
+      "fitness": -3.894278433052,
+      "kind": "spark",
+      "origin": 6149
+    },
+    {
+      "t": 295,
+      "event": "fork",
+      "origin": 6149,
+      "point": 6148,
+      "slope": -0.5293724559489998,
+      "scale": 0.3368789428849486
+    },
+    {
+      "t": 296,
+      "event": "query",
+      "point": 6147,
+      "fitness": -4.41258844761,
+      "kind": "momentum",
+      "origin": 6148
+    },
+    {
+      "t": 297,
+      "event": "query",
+      "point": 6248,
+      "fitness": -4.517395959349,
+      "kind": "spark",
+      "origin": 6149
+    },
+    {
+      "t": 297,
+      "event": "fork",
+      "origin": 6149,
+      "point": 6248,
+      "slope": -0.8149334816957101,
+      "scale": 0.40101319321659934
+    },
+    {
+      "t": 298,
+      "event": "query",
+      "point": 6347,
+      "fitness": -5.423078470536,
+      "kind": "momentum",
+      "origin": 6248
+    },
+    {
+      "t": 299,
+      "event": "query",
+      "point": 965,
+      "fitness": -11.022608085788,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 300,
+      "event": "query",
+      "point": 6249,
+      "fitness": -4.100990791712,
+      "kind": "spark",
+      "origin": 6149
+    },
+    {
+      "t": 300,
+      "event": "fork",
+      "origin": 6149,
+      "point": 6249,
+      "slope": -0.7360848146090002,
+      "scale": 0.4560664500399605
+    },
+    {
+      "t": 301,
+      "event": "query",
+      "point": 6349,
+      "fitness": -4.802042957768,
+      "kind": "momentum",
+      "origin": 6249
+    },
+    {
+      "t": 302,
+      "event": "query",
+      "point": 6145,
+      "fitness": -4.950902643748,
+      "kind": "spark",
+      "origin": 6149
+    },
+    {
+      "t": 303,
+      "event": "query",
+      "point": 5753,
+      "fitness": -4.026234224967,
+      "kind": "spark",
+      "origin": 6149
+    },
+    {
+      "t": 304,
+      "event": "query",
+      "point": 5749,
+      "fitness": -3.337508051052,
+      "kind": "spark",
+      "origin": 6149
+    },
+    {
+      "t": 305,
+      "event": "query",
+      "point": 5349,
+      "fitness": -2.308978441428,
+      "kind": "continuation",
+      "origin": 5749
+    },
+    {
+      "t": 306,
+      "event": "query",
+      "point": 6545,
+      "fitness": -6.357812613747,
+      "kind": "spark",
+      "origin": 6149
+    },
+    {
+      "t": 307,
+      "event": "query",
+      "point": 5142,
+      "fitness": -3.124483332005,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 308,
+      "event": "query",
+      "point": 5134,
+      "fitness": -5.775333943591,
+      "kind": "launch",
+      "origin": 5142
+    },
+    {
+      "t": 309,
+      "event": "query",
+      "point": 5138,
+      "fitness": -4.100990791712,
+      "kind": "refine",
+      "origin": 5142
+    },
+    {
+      "t": 310,
+      "event": "query",
+      "point": 5140,
+      "fitness": -2.897337921655,
+      "kind": "refine",
+      "origin": 5142
+    },
+    {
+      "t": 311,
+      "event": "query",
+      "point": 6153,
+      "fitness": -4.41258844761,
+      "kind": "continuation",
+      "origin": 6353
+    },
+    {
+      "t": 312,
+      "event": "query",
+      "point": 5953,
+      "fitness": -3.945324915404,
+      "kind": "continuation",
+      "origin": 6153
+    },
+    {
+      "t": 313,
+      "event": "query",
+      "point": 6656,
+      "fitness": -6.566537850224,
+      "kind": "refine",
+      "origin": 6454
+    },
+    {
+      "t": 314,
+      "event": "query",
+      "point": 6555,
+      "fitness": -6.357812613747,
+      "kind": "refine",
+      "origin": 6454
+    },
+    {
+      "t": 315,
+      "event": "query",
+      "point": 7265,
+      "fitness": -8.286097382336,
+      "kind": "refine",
+      "origin": 7261
+    },
+    {
+      "t": 316,
+      "event": "query",
+      "point": 5678,
+      "fitness": -8.599533092094,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 317,
+      "event": "query",
+      "point": 7257,
+      "fitness": -7.289344610451,
+      "kind": "refine",
+      "origin": 7261
+    },
+    {
+      "t": 318,
+      "event": "query",
+      "point": 7263,
+      "fitness": -7.784084564063,
+      "kind": "refine",
+      "origin": 7261
+    },
+    {
+      "t": 318,
+      "event": "fork",
+      "origin": 7261,
+      "point": 7263,
+      "slope": -0.4694217381739998,
+      "scale": 0.32520077185454677
+    },
+    {
+      "t": 318,
+      "event": "uphill",
+      "point": 7263,
+      "direction": 5,
+      "gradient": [
+        -0.22576593596720174,
+        -0.16882369633127478
+      ]
+    },
+    {
+      "t": 319,
+      "event": "query",
+      "point": 7061,
+      "fitness": -5.765194885166,
+      "kind": "uphill",
+      "origin": 7263
+    },
+    {
+      "t": 320,
+      "event": "query",
+      "point": 6859,
+      "fitness": -5.923102071774,
+      "kind": "continuation",
+      "origin": 7061
+    },
+    {
+      "t": 321,
+      "event": "query",
+      "point": 6960,
+      "fitness": -5.485100544286,
+      "kind": "refine",
+      "origin": 7061
+    },
+    {
+      "t": 322,
+      "event": "query",
+      "point": 6790,
+      "fitness": -10.489042002697,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 323,
+      "event": "query",
+      "point": 8333,
+      "fitness": -10.152724545162,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 324,
+      "event": "query",
+      "point": 7162,
+      "fitness": -6.763112967086,
+      "kind": "refine",
+      "origin": 7061
+    },
+    {
+      "t": 324,
+      "event": "fork",
+      "origin": 7061,
+      "point": 7162,
+      "slope": -0.7056346427943045,
+      "scale": 0.35830985144415595
+    },
+    {
+      "t": 325,
+      "event": "query",
+      "point": 7259,
+      "fitness": -6.67907853561,
+      "kind": "refine",
+      "origin": 7261
+    },
+    {
+      "t": 326,
+      "event": "query",
+      "point": 7262,
+      "fitness": -7.324323509993,
+      "kind": "refine",
+      "origin": 7261
+    },
+    {
+      "t": 327,
+      "event": "query",
+      "point": 7260,
+      "fitness": -6.583713245684,
+      "kind": "confirm",
+      "origin": 7261
+    },
+    {
+      "t": 328,
+      "event": "query",
+      "point": 1795,
+      "fitness": -13.114213188511,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 329,
+      "event": "query",
+      "point": 930,
+      "fitness": -9.755736983056,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 330,
+      "event": "query",
+      "point": 3404,
+      "fitness": -12.229088517243,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 331,
+      "event": "query",
+      "point": 2197,
+      "fitness": -12.275528397587,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 332,
+      "event": "query",
+      "point": 3233,
+      "fitness": -7.626532874149,
+      "kind": "launch",
+      "origin": 2441
+    },
+    {
+      "t": 333,
+      "event": "query",
+      "point": 4025,
+      "fitness": -8.051836010272,
+      "kind": "continuation",
+      "origin": 3233
+    },
+    {
+      "t": 334,
+      "event": "query",
+      "point": 8361,
+      "fitness": -9.205413696528,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 335,
+      "event": "query",
+      "point": 3629,
+      "fitness": -7.721871276411,
+      "kind": "refine",
+      "origin": 3233
+    },
+    {
+      "t": 336,
+      "event": "query",
+      "point": 2837,
+      "fitness": -7.784084564063,
+      "kind": "refine",
+      "origin": 3233
+    },
+    {
+      "t": 337,
+      "event": "query",
+      "point": 3431,
+      "fitness": -7.642595822657,
+      "kind": "refine",
+      "origin": 3233
+    },
+    {
+      "t": 338,
+      "event": "query",
+      "point": 3551,
+      "fitness": -5.639813611445,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 339,
+      "event": "query",
+      "point": 2759,
+      "fitness": -7.330413747685,
+      "kind": "launch",
+      "origin": 3551
+    },
+    {
+      "t": 340,
+      "event": "query",
+      "point": 3155,
+      "fitness": -6.661130283172,
+      "kind": "refine",
+      "origin": 3551
+    },
+    {
+      "t": 341,
+      "event": "query",
+      "point": 3353,
+      "fitness": -6.316415212879,
+      "kind": "refine",
+      "origin": 3551
+    },
+    {
+      "t": 342,
+      "event": "query",
+      "point": 3452,
+      "fitness": -6.017554479588,
+      "kind": "refine",
+      "origin": 3551
+    },
+    {
+      "t": 343,
+      "event": "query",
+      "point": 2296,
+      "fitness": -12.600893980315,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 344,
+      "event": "query",
+      "point": 3650,
+      "fitness": -5.210519555961,
+      "kind": "confirm",
+      "origin": 3551
+    },
+    {
+      "t": 345,
+      "event": "query",
+      "point": 3749,
+      "fitness": -4.802042957768,
+      "kind": "continuation",
+      "origin": 3650
+    },
+    {
+      "t": 346,
+      "event": "query",
+      "point": 3848,
+      "fitness": -4.517395959349,
+      "kind": "continuation",
+      "origin": 3749
+    },
+    {
+      "t": 347,
+      "event": "query",
+      "point": 3947,
+      "fitness": -4.41258844761,
+      "kind": "continuation",
+      "origin": 3848
+    },
+    {
+      "t": 348,
+      "event": "query",
+      "point": 4046,
+      "fitness": -4.443735450735,
+      "kind": "continuation",
+      "origin": 3947
+    },
+    {
+      "t": 348,
+      "event": "peak",
+      "point": 3947,
+      "direction": 3
+    },
+    {
+      "t": 348,
+      "event": "burst",
+      "point": 3947,
+      "fitness": -4.41258844761,
+      "multi": true
+    },
+    {
+      "t": 349,
+      "event": "query",
+      "point": 4048,
+      "fitness": -3.480175328585,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 349,
+      "event": "fork",
+      "origin": 3947,
+      "point": 4048,
+      "slope": 0.6593156393298769,
+      "scale": 0.23768292843388306
+    },
+    {
+      "t": 350,
+      "event": "query",
+      "point": 4149,
+      "fitness": -2.876614393357,
+      "kind": "momentum",
+      "origin": 4048
+    },
+    {
+      "t": 351,
+      "event": "query",
+      "point": 4250,
+      "fitness": -2.933520672377,
+      "kind": "continuation",
+      "origin": 4149
+    },
+    {
+      "t": 351,
+      "event": "peak",
+      "point": 4149,
+      "direction": 1
+    },
+    {
+      "t": 351,
+      "event": "burst",
+      "point": 4149,
+      "fitness": -2.876614393357,
+      "multi": true
+    },
+    {
+      "t": 352,
+      "event": "query",
+      "point": 4049,
+      "fitness": -2.897337921655,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 353,
+      "event": "query",
+      "point": 4249,
+      "fitness": -3.124483332005,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 353,
+      "event": "peak",
+      "point": 4149,
+      "direction": 2
+    },
+    {
+      "t": 354,
+      "event": "query",
+      "point": 7005,
+      "fitness": -11.750950682246,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 355,
+      "event": "query",
+      "point": 6426,
+      "fitness": -8.771569565628,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 356,
+      "event": "query",
+      "point": 4150,
+      "fitness": -2.637808809758,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 357,
+      "event": "query",
+      "point": 4151,
+      "fitness": -2.876614393357,
+      "kind": "continuation",
+      "origin": 4150
+    },
+    {
+      "t": 357,
+      "event": "peak",
+      "point": 4150,
+      "direction": 0
+    },
+    {
+      "t": 357,
+      "event": "burst",
+      "point": 4150,
+      "fitness": -2.637808809758,
+      "multi": true
+    },
+    {
+      "t": 358,
+      "event": "query",
+      "point": 4051,
+      "fitness": -2.897337921655,
+      "kind": "spark",
+      "origin": 4150
+    },
+    {
+      "t": 358,
+      "event": "peak",
+      "point": 4150,
+      "direction": 7
+    },
+    {
+      "t": 359,
+      "event": "query",
+      "point": 4251,
+      "fitness": -3.124483332005,
+      "kind": "spark",
+      "origin": 4150
+    },
+    {
+      "t": 359,
+      "event": "fork",
+      "origin": 4150,
+      "point": 4251,
+      "slope": -0.3441308549115771,
+      "scale": 0.23003399595631266
+    },
+    {
+      "t": 359,
+      "event": "peak",
+      "point": 4150,
+      "direction": 1
+    },
+    {
+      "t": 360,
+      "event": "query",
+      "point": 4352,
+      "fitness": -3.674953908065,
+      "kind": "momentum",
+      "origin": 4251
+    },
+    {
+      "t": 361,
+      "event": "query",
+      "point": 4146,
+      "fitness": -4.318661412946,
+      "kind": "spark",
+      "origin": 4150
+    },
+    {
+      "t": 361,
+      "event": "fork",
+      "origin": 4150,
+      "point": 4146,
+      "slope": -0.42021315079699995,
+      "scale": 0.26338058475012543
+    },
+    {
+      "t": 362,
+      "event": "query",
+      "point": 4142,
+      "fitness": -4.100990791712,
+      "kind": "momentum",
+      "origin": 4146
+    },
+    {
+      "t": 363,
+      "event": "query",
+      "point": 3754,
+      "fitness": -5.646213125622,
+      "kind": "spark",
+      "origin": 4150
+    },
+    {
+      "t": 363,
+      "event": "fork",
+      "origin": 4150,
+      "point": 3754,
+      "slope": -0.5318157730745777,
+      "scale": 0.2714174399328244
+    },
+    {
+      "t": 363,
+      "event": "uphill",
+      "point": 3754,
+      "direction": 2,
+      "gradient": [
+        -0.11842989601932802,
+        0.3117538870898687
+      ]
+    },
+    {
+      "t": 364,
+      "event": "query",
+      "point": 4154,
+      "fitness": -4.318661412946,
+      "kind": "uphill",
+      "origin": 3754
+    },
+    {
+      "t": 365,
+      "event": "query",
+      "point": 6440,
+      "fitness": -5.937521668699,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 366,
+      "event": "query",
+      "point": 3750,
+      "fitness": -4.664348445429,
+      "kind": "spark",
+      "origin": 4150
+    },
+    {
+      "t": 366,
+      "event": "fork",
+      "origin": 4150,
+      "point": 3750,
+      "slope": -0.50663490891775,
+      "scale": 0.30038153077257285
+    },
+    {
+      "t": 367,
+      "event": "query",
+      "point": 3350,
+      "fitness": -5.579588708474,
+      "kind": "momentum",
+      "origin": 3750
+    },
+    {
+      "t": 368,
+      "event": "query",
+      "point": 4546,
+      "fitness": -4.045038193596,
+      "kind": "spark",
+      "origin": 4150
+    },
+    {
+      "t": 369,
+      "event": "query",
+      "point": 3952,
+      "fitness": -3.894278433052,
+      "kind": "refine",
+      "origin": 4150
+    },
+    {
+      "t": 369,
+      "event": "fork",
+      "origin": 4150,
+      "point": 3952,
+      "slope": -0.4442290954930471,
+      "scale": 0.3043235432091
+    },
+    {
+      "t": 370,
+      "event": "query",
+      "point": 3950,
+      "fitness": -3.128909959531,
+      "kind": "refine",
+      "origin": 4150
+    },
+    {
+      "t": 371,
+      "event": "query",
+      "point": 4348,
+      "fitness": -3.674953908065,
+      "kind": "refine",
+      "origin": 4150
+    },
+    {
+      "t": 372,
+      "event": "query",
+      "point": 4248,
+      "fitness": -3.557713190933,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 372,
+      "event": "fork",
+      "origin": 4149,
+      "point": 4248,
+      "slope": -0.4816095784239935,
+      "scale": 0.3229041723515669
+    },
+    {
+      "t": 373,
+      "event": "query",
+      "point": 4347,
+      "fitness": -4.026234224967,
+      "kind": "momentum",
+      "origin": 4248
+    },
+    {
+      "t": 374,
+      "event": "query",
+      "point": 4050,
+      "fitness": -2.637531092108,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 375,
+      "event": "query",
+      "point": 4148,
+      "fitness": -3.414164107852,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 375,
+      "event": "fork",
+      "origin": 4149,
+      "point": 4148,
+      "slope": -0.5375497144950003,
+      "scale": 0.33120212763995127
+    },
+    {
+      "t": 376,
+      "event": "query",
+      "point": 4147,
+      "fitness": -3.945324915404,
+      "kind": "momentum",
+      "origin": 4148
+    },
+    {
+      "t": 377,
+      "event": "query",
+      "point": 4549,
+      "fitness": -3.200803965932,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 378,
+      "event": "query",
+      "point": 4153,
+      "fitness": -3.945324915404,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 379,
+      "event": "query",
+      "point": 7171,
+      "fitness": -7.331646065956,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 380,
+      "event": "query",
+      "point": 4545,
+      "fitness": -4.253654026568,
+      "kind": "spark",
+      "origin": 4149
+    },
+    {
+      "t": 381,
+      "event": "query",
+      "point": 9502,
+      "fitness": -14.123151620106,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 382,
+      "event": "query",
+      "point": 4349,
+      "fitness": -3.337508051052,
+      "kind": "refine",
+      "origin": 4149
+    },
+    {
+      "t": 383,
+      "event": "query",
+      "point": 6298,
+      "fitness": -11.4216516193,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 384,
+      "event": "query",
+      "point": 3949,
+      "fitness": -3.364905977103,
+      "kind": "refine",
+      "origin": 4149
+    },
+    {
+      "t": 385,
+      "event": "query",
+      "point": 4138,
+      "fitness": -4.792171533824,
+      "kind": "continuation",
+      "origin": 4142
+    },
+    {
+      "t": 386,
+      "event": "query",
+      "point": 1773,
+      "fitness": -10.660686513235,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 387,
+      "event": "query",
+      "point": 4140,
+      "fitness": -3.712730724176,
+      "kind": "refine",
+      "origin": 4142
+    },
+    {
+      "t": 388,
+      "event": "query",
+      "point": 4144,
+      "fitness": -4.55518255409,
+      "kind": "refine",
+      "origin": 4142
+    },
+    {
+      "t": 389,
+      "event": "query",
+      "point": 4143,
+      "fitness": -4.41258844761,
+      "kind": "refine",
+      "origin": 4142
+    },
+    {
+      "t": 390,
+      "event": "query",
+      "point": 4141,
+      "fitness": -3.767178234032,
+      "kind": "confirm",
+      "origin": 4142
+    },
+    {
+      "t": 391,
+      "event": "query",
+      "point": 4554,
+      "fitness": -4.045038193596,
+      "kind": "continuation",
+      "origin": 4154
+    },
+    {
+      "t": 392,
+      "event": "query",
+      "point": 3948,
+      "fitness": -3.894278433052,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 392,
+      "event": "fork",
+      "origin": 3947,
+      "point": 3948,
+      "slope": 0.5183100145580002,
+      "scale": 0.285364065408271
+    },
+    {
+      "t": 393,
+      "event": "query",
+      "point": 7756,
+      "fitness": -8.620965857344,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 394,
+      "event": "query",
+      "point": 3847,
+      "fitness": -4.927941901072,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 394,
+      "event": "fork",
+      "origin": 3947,
+      "point": 3847,
+      "slope": -0.5153534534619997,
+      "scale": 0.3083630042136439
+    },
+    {
+      "t": 395,
+      "event": "query",
+      "point": 3747,
+      "fitness": -5.423078470536,
+      "kind": "momentum",
+      "origin": 3847
+    },
+    {
+      "t": 396,
+      "event": "query",
+      "point": 3946,
+      "fitness": -4.769383777309,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 397,
+      "event": "query",
+      "point": 7320,
+      "fitness": -9.587556772108,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 398,
+      "event": "query",
+      "point": 4047,
+      "fitness": -4.050906837566,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 399,
+      "event": "query",
+      "point": 3846,
+      "fitness": -5.215447231772,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 399,
+      "event": "fork",
+      "origin": 3947,
+      "point": 3846,
+      "slope": -0.5677068906161368,
+      "scale": 0.35663487864969
+    },
+    {
+      "t": 400,
+      "event": "query",
+      "point": 3745,
+      "fitness": -5.77439654036,
+      "kind": "momentum",
+      "origin": 3846
+    },
+    {
+      "t": 401,
+      "event": "query",
+      "point": 629,
+      "fitness": -11.681668830808,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 402,
+      "event": "query",
+      "point": 4741,
+      "fitness": -3.945324915404,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 403,
+      "event": "query",
+      "point": 3941,
+      "fitness": -4.114293138717,
+      "kind": "launch",
+      "origin": 4741
+    },
+    {
+      "t": 404,
+      "event": "query",
+      "point": 4341,
+      "fitness": -4.41258844761,
+      "kind": "refine",
+      "origin": 4741
+    },
+    {
+      "t": 405,
+      "event": "query",
+      "point": 4541,
+      "fitness": -4.51932503519,
+      "kind": "refine",
+      "origin": 4741
+    },
+    {
+      "t": 406,
+      "event": "query",
+      "point": 4641,
+      "fitness": -4.318661412946,
+      "kind": "refine",
+      "origin": 4741
+    },
+    {
+      "t": 407,
+      "event": "query",
+      "point": 4841,
+      "fitness": -3.414164107852,
+      "kind": "confirm",
+      "origin": 4741
+    },
+    {
+      "t": 407,
+      "event": "fork",
+      "origin": 4741,
+      "point": 4841,
+      "slope": 0.5311608075519998,
+      "scale": 0.33273373599124295
+    },
+    {
+      "t": 407,
+      "event": "uphill",
+      "point": 4841,
+      "direction": 1,
+      "gradient": [
+        0.2679943673614999,
+        0.31249971068461424
+      ]
+    },
+    {
+      "t": 408,
+      "event": "query",
+      "point": 4941,
+      "fitness": -2.876614393357,
+      "kind": "momentum",
+      "origin": 4841
+    },
+    {
+      "t": 409,
+      "event": "query",
+      "point": 4942,
+      "fitness": -3.124483332005,
+      "kind": "uphill",
+      "origin": 4841
+    },
+    {
+      "t": 410,
+      "event": "query",
+      "point": 5041,
+      "fitness": -2.637808809758,
+      "kind": "continuation",
+      "origin": 4941
+    },
+    {
+      "t": 411,
+      "event": "query",
+      "point": 5141,
+      "fitness": -2.876614393357,
+      "kind": "continuation",
+      "origin": 5041
+    },
+    {
+      "t": 411,
+      "event": "peak",
+      "point": 5041,
+      "direction": 2
+    },
+    {
+      "t": 411,
+      "event": "burst",
+      "point": 5041,
+      "fitness": -2.637808809758,
+      "multi": true
+    },
+    {
+      "t": 412,
+      "event": "query",
+      "point": 5042,
+      "fitness": -2.933520672377,
+      "kind": "spark",
+      "origin": 5041
+    },
+    {
+      "t": 413,
+      "event": "query",
+      "point": 4940,
+      "fitness": -2.897337921655,
+      "kind": "spark",
+      "origin": 5041
+    },
+    {
+      "t": 413,
+      "event": "peak",
+      "point": 5041,
+      "direction": 5
+    },
+    {
+      "t": 414,
+      "event": "query",
+      "point": 7436,
+      "fitness": -8.771569565628,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 415,
+      "event": "query",
+      "point": 6102,
+      "fitness": -11.001998257305,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 416,
+      "event": "query",
+      "point": 5040,
+      "fitness": -2.637531092108,
+      "kind": "spark",
+      "origin": 5041
+    },
+    {
+      "t": 417,
+      "event": "query",
+      "point": 5039,
+      "fitness": -3.128909959531,
+      "kind": "continuation",
+      "origin": 5040
+    },
+    {
+      "t": 417,
+      "event": "fork",
+      "origin": 5040,
+      "point": 5039,
+      "slope": -0.4913788674230002,
+      "scale": 0.29518182349066463
+    },
+    {
+      "t": 417,
+      "event": "peak",
+      "point": 5040,
+      "direction": 4
+    },
+    {
+      "t": 417,
+      "event": "burst",
+      "point": 5040,
+      "fitness": -2.637531092108,
+      "multi": true
+    },
+    {
+      "t": 418,
+      "event": "query",
+      "point": 5038,
+      "fitness": -3.915821193789,
+      "kind": "momentum",
+      "origin": 5039
+    },
+    {
+      "t": 419,
+      "event": "query",
+      "point": 5139,
+      "fitness": -3.364905977103,
+      "kind": "spark",
+      "origin": 5040
+    },
+    {
+      "t": 419,
+      "event": "peak",
+      "point": 5040,
+      "direction": 3
+    },
+    {
+      "t": 420,
+      "event": "query",
+      "point": 4939,
+      "fitness": -3.364905977103,
+      "kind": "spark",
+      "origin": 5040
+    },
+    {
+      "t": 420,
+      "event": "peak",
+      "point": 5040,
+      "direction": 5
+    },
+    {
+      "t": 421,
+      "event": "query",
+      "point": 2729,
+      "fitness": -8.559378516491,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 422,
+      "event": "query",
+      "point": 5036,
+      "fitness": -5.210519555961,
+      "kind": "spark",
+      "origin": 5040
+    },
+    {
+      "t": 422,
+      "event": "fork",
+      "origin": 5040,
+      "point": 5036,
+      "slope": -0.6432471159632499,
+      "scale": 0.4033100579992105
+    },
+    {
+      "t": 423,
+      "event": "query",
+      "point": 5032,
+      "fitness": -5.288910397661,
+      "kind": "momentum",
+      "origin": 5036
+    },
+    {
+      "t": 424,
+      "event": "query",
+      "point": 5444,
+      "fitness": -4.212041049121,
+      "kind": "spark",
+      "origin": 5040
+    },
+    {
+      "t": 425,
+      "event": "query",
+      "point": 4636,
+      "fitness": -5.994902127107,
+      "kind": "spark",
+      "origin": 5040
+    },
+    {
+      "t": 425,
+      "event": "fork",
+      "origin": 5040,
+      "point": 4636,
+      "slope": -0.5935049564517726,
+      "scale": 0.3800012424931434
+    },
+    {
+      "t": 426,
+      "event": "query",
+      "point": 4232,
+      "fitness": -6.218856780163,
+      "kind": "momentum",
+      "origin": 4636
+    },
+    {
+      "t": 427,
+      "event": "query",
+      "point": 5242,
+      "fitness": -3.557713190933,
+      "kind": "refine",
+      "origin": 5040
+    },
+    {
+      "t": 428,
+      "event": "query",
+      "point": 4838,
+      "fitness": -4.517395959349,
+      "kind": "refine",
+      "origin": 5040
+    },
+    {
+      "t": 428,
+      "event": "fork",
+      "origin": 5040,
+      "point": 4838,
+      "slope": -0.6646325976702299,
+      "scale": 0.37597096767532484
+    },
+    {
+      "t": 429,
+      "event": "query",
+      "point": 5045,
+      "fitness": -3.083653359991,
+      "kind": "spark",
+      "origin": 5041
+    },
+    {
+      "t": 430,
+      "event": "query",
+      "point": 4637,
+      "fitness": -5.646213125622,
+      "kind": "spark",
+      "origin": 5041
+    },
+    {
+      "t": 430,
+      "event": "fork",
+      "origin": 5041,
+      "point": 4637,
+      "slope": -0.5318157730745777,
+      "scale": 0.36774956350471344
+    },
+    {
+      "t": 431,
+      "event": "query",
+      "point": 4233,
+      "fitness": -6.385001232175,
+      "kind": "momentum",
+      "origin": 4637
+    },
+    {
+      "t": 432,
+      "event": "query",
+      "point": 4077,
+      "fitness": -7.995182732694,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 433,
+      "event": "query",
+      "point": 4839,
+      "fitness": -3.894278433052,
+      "kind": "refine",
+      "origin": 5041
+    },
+    {
+      "t": 434,
+      "event": "query",
+      "point": 5243,
+      "fitness": -3.674953908065,
+      "kind": "refine",
+      "origin": 5041
+    },
+    {
+      "t": 435,
+      "event": "query",
+      "point": 5043,
+      "fitness": -3.190652088998,
+      "kind": "continuation",
+      "origin": 4942
+    },
+    {
+      "t": 435,
+      "event": "peak",
+      "point": 4942,
+      "direction": 1
+    },
+    {
+      "t": 435,
+      "event": "burst",
+      "point": 4942,
+      "fitness": -3.124483332005,
+      "multi": true
+    },
+    {
+      "t": 436,
+      "event": "query",
+      "point": 3384,
+      "fitness": -10.463390913112,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 437,
+      "event": "query",
+      "point": 4943,
+      "fitness": -3.337508051052,
+      "kind": "spark",
+      "origin": 4942
+    },
+    {
+      "t": 438,
+      "event": "query",
+      "point": 4843,
+      "fitness": -3.674953908065,
+      "kind": "spark",
+      "origin": 4942
+    },
+    {
+      "t": 439,
+      "event": "query",
+      "point": 4842,
+      "fitness": -3.557713190933,
+      "kind": "spark",
+      "origin": 4942
+    },
+    {
+      "t": 440,
+      "event": "query",
+      "point": 4946,
+      "fitness": -2.85112352657,
+      "kind": "spark",
+      "origin": 4942
+    },
+    {
+      "t": 441,
+      "event": "query",
+      "point": 7020,
+      "fitness": -7.988910810519,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 442,
+      "event": "query",
+      "point": 5346,
+      "fitness": -3.511882518349,
+      "kind": "spark",
+      "origin": 4942
+    },
+    {
+      "t": 443,
+      "event": "query",
+      "point": 5338,
+      "fitness": -4.927941901072,
+      "kind": "spark",
+      "origin": 4942
+    },
+    {
+      "t": 444,
+      "event": "query",
+      "point": 5144,
+      "fitness": -3.36682392942,
+      "kind": "refine",
+      "origin": 4942
+    },
+    {
+      "t": 445,
+      "event": "query",
+      "point": 4744,
+      "fitness": -3.956657393556,
+      "kind": "refine",
+      "origin": 4942
+    },
+    {
+      "t": 446,
+      "event": "query",
+      "point": 4351,
+      "fitness": -3.337508051052,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 447,
+      "event": "query",
+      "point": 3951,
+      "fitness": -3.364905977103,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 448,
+      "event": "query",
+      "point": 1862,
+      "fitness": -9.021570244795,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 449,
+      "event": "query",
+      "point": 7200,
+      "fitness": -11.557207225514,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 450,
+      "event": "query",
+      "point": 3955,
+      "fitness": -4.950902643748,
+      "kind": "continuation",
+      "origin": 3951
+    },
+    {
+      "t": 450,
+      "event": "fork",
+      "origin": 3951,
+      "point": 3955,
+      "slope": -0.39649916666124996,
+      "scale": 0.2743974852090961
+    },
+    {
+      "t": 450,
+      "event": "uphill",
+      "point": 3955,
+      "direction": 2,
+      "gradient": [
+        -0.04436472402291095,
+        0.31826259936458146
+      ]
+    },
+    {
+      "t": 451,
+      "event": "query",
+      "point": 4355,
+      "fitness": -4.48951288642,
+      "kind": "uphill",
+      "origin": 3955
+    },
+    {
+      "t": 452,
+      "event": "query",
+      "point": 3953,
+      "fitness": -4.41258844761,
+      "kind": "refine",
+      "origin": 3951
+    },
+    {
+      "t": 452,
+      "event": "fork",
+      "origin": 3951,
+      "point": 3953,
+      "slope": -0.5238412352535,
+      "scale": 0.2850273560845979
+    },
+    {
+      "t": 453,
+      "event": "query",
+      "point": 3547,
+      "fitness": -6.089244894966,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 454,
+      "event": "query",
+      "point": 3943,
+      "fitness": -4.802042957768,
+      "kind": "spark",
+      "origin": 3947
+    },
+    {
+      "t": 455,
+      "event": "query",
+      "point": 3945,
+      "fitness": -4.950902643748,
+      "kind": "refine",
+      "origin": 3947
+    },
+    {
+      "t": 456,
+      "event": "query",
+      "point": 3550,
+      "fitness": -5.541123958765,
+      "kind": "refine",
+      "origin": 3750
+    },
+    {
+      "t": 456,
+      "event": "fork",
+      "origin": 3750,
+      "point": 3550,
+      "slope": -0.4383877566679999,
+      "scale": 0.29351288040387735
+    },
+    {
+      "t": 457,
+      "event": "query",
+      "point": 5034,
+      "fitness": -5.668093929284,
+      "kind": "refine",
+      "origin": 5036
+    },
+    {
+      "t": 458,
+      "event": "query",
+      "point": 5035,
+      "fitness": -5.541123958765,
+      "kind": "refine",
+      "origin": 5036
+    },
+    {
+      "t": 459,
+      "event": "query",
+      "point": 4435,
+      "fitness": -6.398588493305,
+      "kind": "refine",
+      "origin": 4637
+    },
+    {
+      "t": 460,
+      "event": "query",
+      "point": 4536,
+      "fitness": -6.10571342194,
+      "kind": "refine",
+      "origin": 4637
+    },
+    {
+      "t": 461,
+      "event": "query",
+      "point": 4738,
+      "fitness": -4.927941901072,
+      "kind": "confirm",
+      "origin": 4637
+    },
+    {
+      "t": 461,
+      "event": "fork",
+      "origin": 4637,
+      "point": 4738,
+      "slope": 0.5078944536104707,
+      "scale": 0.31400646802723503
+    },
+    {
+      "t": 462,
+      "event": "query",
+      "point": 7232,
+      "fitness": -7.976514830728,
+      "kind": "launch",
+      "origin": 6440
+    },
+    {
+      "t": 463,
+      "event": "query",
+      "point": 6836,
+      "fitness": -7.45262203128,
+      "kind": "refine",
+      "origin": 6440
+    },
+    {
+      "t": 464,
+      "event": "query",
+      "point": 6638,
+      "fitness": -6.866714716512,
+      "kind": "refine",
+      "origin": 6440
+    },
+    {
+      "t": 465,
+      "event": "query",
+      "point": 6539,
+      "fitness": -6.43542379073,
+      "kind": "refine",
+      "origin": 6440
+    },
+    {
+      "t": 466,
+      "event": "query",
+      "point": 6341,
+      "fitness": -5.441666638231,
+      "kind": "confirm",
+      "origin": 6440
+    },
+    {
+      "t": 467,
+      "event": "query",
+      "point": 7519,
+      "fitness": -10.421731649219,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 468,
+      "event": "query",
+      "point": 5318,
+      "fitness": -9.023391877093,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 469,
+      "event": "query",
+      "point": 4434,
+      "fitness": -6.566537850224,
+      "kind": "refine",
+      "origin": 4636
+    },
+    {
+      "t": 470,
+      "event": "query",
+      "point": 4535,
+      "fitness": -6.357812613747,
+      "kind": "refine",
+      "origin": 4636
+    },
+    {
+      "t": 471,
+      "event": "query",
+      "point": 4737,
+      "fitness": -5.423078470536,
+      "kind": "confirm",
+      "origin": 4636
+    },
+    {
+      "t": 472,
+      "event": "query",
+      "point": 7971,
+      "fitness": -8.418869796705,
+      "kind": "launch",
+      "origin": 7171
+    },
+    {
+      "t": 473,
+      "event": "query",
+      "point": 7571,
+      "fitness": -9.205580162874,
+      "kind": "refine",
+      "origin": 7171
+    },
+    {
+      "t": 473,
+      "event": "fork",
+      "origin": 7171,
+      "point": 7571,
+      "slope": -0.4684835242295,
+      "scale": 0.30692478061598255
+    },
+    {
+      "t": 473,
+      "event": "uphill",
+      "point": 7571,
+      "direction": 5,
+      "gradient": [
+        -0.17084587977892846,
+        -0.1660609898929688
+      ]
+    },
+    {
+      "t": 474,
+      "event": "query",
+      "point": 7167,
+      "fitness": -7.785712946956,
+      "kind": "uphill",
+      "origin": 7571
+    },
+    {
+      "t": 475,
+      "event": "query",
+      "point": 7371,
+      "fitness": -8.559378516491,
+      "kind": "refine",
+      "origin": 7171
+    },
+    {
+      "t": 475,
+      "event": "fork",
+      "origin": 7171,
+      "point": 7371,
+      "slope": -0.6138662252675,
+      "scale": 0.33258564390279766
+    },
+    {
+      "t": 475,
+      "event": "uphill",
+      "point": 7371,
+      "direction": 5,
+      "gradient": [
+        -0.14316746966823998,
+        -0.2865984191394451
+      ]
+    },
+    {
+      "t": 476,
+      "event": "query",
+      "point": 7169,
+      "fitness": -7.072878884303,
+      "kind": "uphill",
+      "origin": 7371
+    },
+    {
+      "t": 477,
+      "event": "query",
+      "point": 6967,
+      "fitness": -7.488473727685,
+      "kind": "continuation",
+      "origin": 7169
+    },
+    {
+      "t": 478,
+      "event": "query",
+      "point": 9328,
+      "fitness": -11.617114247545,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 479,
+      "event": "query",
+      "point": 7068,
+      "fitness": -7.124048778803,
+      "kind": "refine",
+      "origin": 7169
+    },
+    {
+      "t": 480,
+      "event": "query",
+      "point": 7270,
+      "fitness": -7.65940145266,
+      "kind": "refine",
+      "origin": 7169
+    },
+    {
+      "t": 480,
+      "event": "peak",
+      "point": 7169,
+      "direction": 1
+    },
+    {
+      "t": 480,
+      "event": "burst",
+      "point": 7169,
+      "fitness": -7.072878884303,
+      "multi": true
+    },
+    {
+      "t": 481,
+      "event": "query",
+      "point": 7168,
+      "fitness": -7.443784274044,
+      "kind": "spark",
+      "origin": 7169
+    },
+    {
+      "t": 482,
+      "event": "query",
+      "point": 6332,
+      "fitness": -7.107994323779,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 483,
+      "event": "query",
+      "point": 7170,
+      "fitness": -6.976177885462,
+      "kind": "spark",
+      "origin": 7169
+    },
+    {
+      "t": 484,
+      "event": "query",
+      "point": 7069,
+      "fitness": -6.708162725174,
+      "kind": "spark",
+      "origin": 7169
+    },
+    {
+      "t": 485,
+      "event": "query",
+      "point": 6969,
+      "fitness": -6.79535427801,
+      "kind": "continuation",
+      "origin": 7069
+    },
+    {
+      "t": 485,
+      "event": "peak",
+      "point": 7069,
+      "direction": 6
+    },
+    {
+      "t": 485,
+      "event": "burst",
+      "point": 7069,
+      "fitness": -6.708162725174,
+      "multi": true
+    },
+    {
+      "t": 486,
+      "event": "query",
+      "point": 6968,
+      "fitness": -7.156509173436,
+      "kind": "spark",
+      "origin": 7069
+    },
+    {
+      "t": 486,
+      "event": "peak",
+      "point": 7069,
+      "direction": 5
+    },
+    {
+      "t": 487,
+      "event": "query",
+      "point": 6970,
+      "fitness": -6.708162725174,
+      "kind": "spark",
+      "origin": 7069
+    },
+    {
+      "t": 487,
+      "event": "peak",
+      "point": 7069,
+      "direction": 7
+    },
+    {
+      "t": 488,
+      "event": "query",
+      "point": 7465,
+      "fitness": -8.910490275153,
+      "kind": "spark",
+      "origin": 7069
+    },
+    {
+      "t": 488,
+      "event": "fork",
+      "origin": 7069,
+      "point": 7465,
+      "slope": -0.3893201862460266,
+      "scale": 0.2700988182683065
+    },
+    {
+      "t": 489,
+      "event": "query",
+      "point": 7861,
+      "fitness": -7.899697995922,
+      "kind": "momentum",
+      "origin": 7465
+    },
+    {
+      "t": 490,
+      "event": "query",
+      "point": 6669,
+      "fitness": -7.642595822657,
+      "kind": "spark",
+      "origin": 7069
+    },
+    {
+      "t": 491,
+      "event": "query",
+      "point": 7065,
+      "fitness": -7.674511801928,
+      "kind": "spark",
+      "origin": 7069
+    },
+    {
+      "t": 492,
+      "event": "query",
+      "point": 3893,
+      "fitness": -11.080792306945,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 493,
+      "event": "query",
+      "point": 7073,
+      "fitness": -8.309007520925,
+      "kind": "spark",
+      "origin": 7069
+    },
+    {
+      "t": 493,
+      "event": "fork",
+      "origin": 7069,
+      "point": 7073,
+      "slope": -0.40021119893775015,
+      "scale": 0.27092418042775956
+    },
+    {
+      "t": 494,
+      "event": "query",
+      "point": 7077,
+      "fitness": -8.870187112338,
+      "kind": "momentum",
+      "origin": 7073
+    },
+    {
+      "t": 495,
+      "event": "query",
+      "point": 7267,
+      "fitness": -8.22029961603,
+      "kind": "refine",
+      "origin": 7069
+    },
+    {
+      "t": 495,
+      "event": "fork",
+      "origin": 7069,
+      "point": 7267,
+      "slope": -0.5346211248033097,
+      "scale": 0.2855372394336087
+    },
+    {
+      "t": 496,
+      "event": "query",
+      "point": 3605,
+      "fitness": -12.04331571938,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 497,
+      "event": "query",
+      "point": 7855,
+      "fitness": -8.63405487944,
+      "kind": "global",
+      "origin": null
+    },
+    {
+      "t": 498,
+      "event": "query",
+      "point": 6869,
+      "fitness": -7.156509173436,
+      "kind": "refine",
+      "origin": 7069
+    },
+    {
+      "t": 499,
+      "event": "query",
+      "point": 7067,
+      "fitness": -7.507675070978,
+      "kind": "refine",
+      "origin": 7069
+    },
+    {
+      "t": 500,
+      "event": "query",
+      "point": 7071,
+      "fitness": -6.976177885462,
+      "kind": "refine",
+      "origin": 7069
+    }
+  ],
+  "stats": {
+    "forks": 74,
+    "gradient_distinct": 16,
+    "gradient_merged": 50,
+    "brackets": 37,
+    "bursts": 20,
+    "fan_proposals": 137,
+    "global_queries": 74,
+    "queue_queries": 410,
+    "initial_queries": 16
+  }
+}

@@ -1,0 +1,60 @@
+\section{F02E: Adaptive allocation of sharing operators}
+\label{sec:f02e}
+\subsection{Phase prior, evidence gate and online credit}
+F02D suggests that global model proposals are most useful early, while spatial transfers remain useful as the frontier develops. F02E retains the original half-uniform restart reservation and all F02C local mechanisms. The sharing selector observes only the current evaluation counter, archive updates, incumbent history and realized outcomes. Its arms are $(R,T,C)$, denoting Relay, Transport and Consensus.
+
+We use the following phase prior $w(t)$ for a declared total budget $B$:
+\begin{equation}
+w(t)=\begin{cases}
+(0.15,0.15,0.70),&t/B<0.2,\\
+(0.40,0.40,0.20),&0.2\le t/B<0.6,\\
+(0.60,0.35,0.05),&0.6\le t/B.
+\end{cases}
+\end{equation}
+The phase-only variant samples one arm with probabilities $w(t)$ and uses uniform restart if it fails. Checkpoint performance is therefore conditional on the original 500-query horizon, not a separate run reconfigured for each smaller budget.
+
+The gated variant modifies the prior to $(0.25,0.65,0.10)$ if 45 queries have elapsed without a new incumbent, favoring transport over elite contraction. After a failed Consensus proposal, prohibit further Consensus attempts until four cell-elite updates have occurred. Renormalize the remaining probabilities. If the selected arm cannot identify an admissible unseen point, try at most one alternative spatial arm chosen from the remaining Relay/Transport probabilities, then fall back to uniform sampling. This gate costs no additional paid query; it permits more than one \emph{proposal attempt}, not a larger evaluation budget.
+
+The credit variant adds discounted utility for each arm $i$. If an attempted arm fails, set the reward $r=0$; otherwise the corresponding paid call has reward
+\begin{equation}
+r=\begin{cases}
+1,&f(z)>f_{\mathrm{best,prior}},\\
+0.35,&f(z)>f(a)\ \text{but not a new incumbent},\\
+0.05,&\text{otherwise},
+\end{cases}
+\end{equation}
+where $a$ is the arm's observed anchor. The small last reward favors viable proposals over failures. Per-arm state $S_i,N_i$ starts at zero and updates only on that arm's attempt:
+\begin{equation}
+S_i\leftarrow0.9S_i+r,\qquad N_i\leftarrow0.9N_i+1,
+\qquad \widehat\mu_i=\frac{S_i+0.25}{N_i+1}.
+\end{equation}
+The gated prior is multiplied by $\exp(3(\widehat\mu_i-0.25))$ and normalized over eligible arms. This is a heuristic online credit allocator, not a stationary bandit model or a regret-optimal learning rule. In particular, immediate improvement is a proxy for eventual search utility, not a causal estimate of a probe lineage's contribution.
+
+\subsection{Prospective extension and results}
+The three policies (phase, gated, credit) were fixed before measuring their results. They are evaluated on 66 landscapes: the 57 existing instances plus nine new L01--L09 (eight structured, one permuted control). All five F02D policies, including F02C, and both external stochastic comparators are newly run on L01--L09. The previous 57-instance results are reused without re-running their old policies. STPF seeds match previous experiments on the old instances and across variants on the new cases. Each stochastic policy has 128 runs per relevant landscape, exactly 500 unique calls, with the same nested checkpoints. There are 31,104 STPF runs and 2,304 new external-comparator runs, or 16,704,000 new paid calls. The tests verify 66 active traces and matching zero-sharing trajectories, as well as finite-grid exhaustion cases.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{F02E and earlier fixed policies at 500 queries. Exact optimum hit rates (\%); NMR on all 51 structured landscapes. The prospective L suite is not used to adjust parameters during this experiment.}
+\label{tab:f02e}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Old 43 & New 8 & Combined 51 & NMR\\
+\midrule
+\input{table_e_results.tex}
+\end{tabular}
+\end{table}
+Credit produces the highest combined exact-hit mean, 81.36\% versus 81.20\% for F02D Relay, but their 0.15 pp difference has descriptive interval $[-1.09,1.39]$ pp. The gated variant is essentially tied at 81.34\%. Thus a new combined winner is not persuasive evidence of a general improvement. On the eight prospective structured landscapes, credit reaches 73.14\%, improving on Relay by 2.54 pp ($[1.07,4.20]$) and Transport by 4.79 pp ($[2.15,7.13]$). Credit beats Relay on seven of eight new instances and ties one, but CMA-ES-grid attains 74.90\% on this suite. Credit's combined advantage over CMA-ES-grid is 4.21 pp ($[-0.34,9.05]$), and over DE 9.21 pp ($[4.44,14.14]$). The intervals are unadjusted and conditional on the observed landscapes; the prospective sample is small.
+
+The credit variant improves early exact hits relative to Relay: 23.19\% versus 16.59\% at budget 50 and 47.72\% versus 43.24\% at 100. However, pure Consensus remains the best observed low-budget variant at 50 (24.28\%). Credit does not yield the lowest combined NMR: 0.008556 versus 0.007605 for F02C and 0.007593 for Consensus. On the narrow summit beside a broad decoy (L03), F02C reaches 33.59\% and Credit 22.66\%, although both exceed the grid CMA-ES and DE comparators. The nonsmooth bent valley L05 remains harder for all STPF variants than for DE. Maintaining explicit exploration does not guarantee protection from premature basin concentration.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/f02e_comparison.pdf}
+\caption{F02E and selected fixed controls. Prior 43 and prospective 8 landscapes are shown separately. Checkpoints belong to runs with a declared 500-query horizon.}
+\label{fig:f02e}
+\end{figure}
+
+On all 51 structured cases, Credit attempts 32.15 sharing opportunities per run and pays 31.72, including 12.06 Relay, 18.50 Transport and 1.16 Consensus calls. The gated and credit variants substitute another arm about 5.83 and 5.52 times per trial, respectively. The phase-only variant pays 25.26 shared calls. These observed allocations demonstrate operation of the gate; they do not prove that online reward learning alone caused the differences. On the new eight, Credit averages 36.33 ms, Gated 36.19 ms and Phase 35.21 ms versus 27.24 ms for F02C and 31.30 ms for Relay, from timing measurements within the same F02E experiment. The extra cost is bounded (three arms, at most two attempts per sharing slot); for fixed $K,R$, expected asymptotic internal work remains $O(W^2+B\log(2B))$ and memory $O(W^2+B)$. On nine permuted and random controls, exact rates remain near the analytical 5\% target; no structural advantage is established.
+
+\FloatBarrier

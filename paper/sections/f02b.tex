@@ -1,0 +1,48 @@
+\section{F02B: Curvature-aware branching and coarse sparks}
+\label{sec:f02b}
+\subsection{Guarded quadratic model}
+A linear secant model can be misleading when the objective curves rapidly across a ray. F02B retains the adaptive explosion radius, but augments the second probe with a centered local quadratic. For an observed anchor $z$ and trust radius $r$, select up to 24 nearest already evaluated noncentral points within $\max(3r,6)$. Require at least eight observations, and set $s=\max_i\lVert x_i-z\rVert_2$ and $u_i=(x_i-z)/s$. Fit
+\begin{equation}
+Q(u)=g^\top u+\tfrac12u^\top H u,\qquad
+(g,H)=\arg\min_{g,H=H^\top}
+\sum_i\frac{[f(x_i)-f(z)-Q(u_i)]^2}{\lVert x_i-z\rVert_2^2}.
+\end{equation}
+The five-column weighted design has rows proportional to
+$(u_{ix},u_{iy},u_{ix}^2/2,u_{ix}u_{iy},u_{iy}^2/2)$. Reject unless its rank is five, condition number is at most $10^3$, and the weighted relative residual is at most 0.25. In physical coordinates the fitted gradient and Hessian are $g/s$ and $H/s^2$. The residual test is in-sample and does not certify extrapolation error.
+
+For a steep event at original step $h$, choose
+$r=\max(2,\min(12,\lceil\sqrt2h\rceil))$ and restrict the candidate lattice disk further to $\lfloor s\rfloor$. The Q-lattice rule selects
+\begin{equation}
+d^*\in\argmax_{\substack{d\in\mathbb Z^2,\ 0<\lVert d\rVert_2\le\min(r,\lfloor s\rfloor)\\
+ z+d\in\D\setminus(\V_t\cup\mathcal Q_t)}}Q(d/s),
+\end{equation}
+where $\mathcal Q_t$ denotes pending points. The prediction must be positive above a relative numerical tolerance. Failed fits or proposals fall back to the F01 linear ascent branch. Momentum stays intact. An improving oblique jump resumes in the nearest compass direction with approximately the same step length; a non-improving oblique jump does not establish a directional bracket. This continuation change is a possible confound in comparisons to compass-only proposals.
+
+At a certified peak, a second optional use of the model attempts one guided coarse spark with trust radius $\min(r_t(p),12)$. It replaces at most one of the four coarse sparks; all unit sparks and remaining coarse directions are retained. A failed model leaves the four coarse sparks unmodified.
+\subsection{Ablation of direction, curvature and peak guidance}
+We distinguish Q-compass (quadratic score at the original $h$-step compass candidates), G-lattice (score only $g^\top u$ from the same guarded quadratic fit), Q-lattice (full $Q$ on integer offsets) and Q-lattice+peak (additional guided spark). All preserve F02A radius adaptation. G-lattice is not the F01 linear estimator. The five configurations, including radius replay, were applied to 48 landscapes, with eight new, prospectively specified geometry-oriented instances J01--J08. DE and CMA-ES-grid were rerun on the eight new cases, using unchanged comparator configurations. This stage used 16,384,000 paid evaluations including replays and comparators.
+\begin{table}[!htbp]
+\centering\small
+\caption{F02B, exact optimum hits (\%) and normalized mean regret at 500 queries. J01--J08 were fixed before F02B, but deliberately emphasize earlier failure modes.}
+\label{tab:f02b}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Old 27 & New 8 & Combined 35 & NMR\\
+\midrule
+Radius replay & 74.22 & 53.03 & 69.38 & 0.002714\\
+Q-compass & 73.67 & 55.27 & 69.46 & \input{table_b_compass_nmr.tex}\\
+G-lattice & 75.03 & 58.50 & 71.25 & \input{table_b_lattice_nmr.tex}\\
+Q-lattice & 77.55 & 68.46 & 75.47 & 0.003322\\
+Q-lattice+peak & 79.77 & 74.61 & 78.59 & 0.003501\\
+CMA-ES-grid & 77.43 & 80.47 & 78.13 & 0.009793\\
+DE & 72.42 & 76.76 & 73.42 & 0.004472\\
+\bottomrule
+\end{tabular}
+\end{table}
+The full guided variant improves over radius replay by 9.22 pp on 35 structured landscapes (descriptive 95\% interval $[3.62,15.89]$ pp). The Q-lattice versus G-lattice difference of 4.22 pp ($[1.52,7.37]$) separates the Hessian contribution to scoring from the shared fit and lattice geometry. Peak guidance adds 3.13 pp ($[0.60,6.09]$) relative to Q-lattice. The combined advantage over CMA-ES-grid is only 0.47 pp ($[-6.18,7.63]$), and F02B still trails both CMA-ES-grid and DE on the new eight alone. NMR worsens relative to radius replay despite more exact hits.
+
+On the rotated ill-conditioned H01 instance, radius-only improves from 32.03\% to 95.31\% with the full model, and on the new $10^4$-condition-number quadratic J02 from 35.16\% to 96.09\%. The H02 banana still reaches only 42.19\%, versus 85.16\% for CMA-ES-grid. On average, the full model makes 67.02 fit attempts and passes 42.11; 34.89 model proposals are paid and 33.39 improve their anchors, but only 0.96 set a new incumbent. This distinction motivates cross-region use of information rather than local improvement alone. We retain Q-lattice+peak as the primary exact-hit candidate.
+
+For fixed trust radius $R_m=12$, a history scan costs $O(B)$ per fit. The model has bounded dimension and at most 24 selected points; at most $O(R_m^2)$ lattice offsets are scored and sorted in $O(R_m^2\log(2R_m))$. The resulting cumulative internal cost remains $O(W^2+B^2)$ for fixed radii. This cost motivates F02C.
+
+\FloatBarrier

@@ -1,0 +1,38 @@
+\section{F02A: Adaptive explosion radius and probe step}
+\label{sec:f02a}
+\subsection{Congestion-dependent coarse sparks}
+The original STPF cache already prevents paying for the same coordinate twice, and its once-per-origin burst rule prevents repeated child fans at the same directional peak. This does not eliminate redundant \emph{nearby} explorations: a probe can still arrive at another directional bracket in the same attraction region. Exact basin membership is not observable. We use the spatial concentration of prior burst origins as an inexpensive indicator, rather than treating a peak as the center of a proven basin.
+
+Let $P_t$ be the distinct prior burst origins and let $p$ be a newly certified unit-scale directional peak. Define
+\begin{align}
+q_t(p)&=\sum_{a\in P_t}\mathbf{1}\{\lVert a-p\rVert_\infty\le 4\},\\
+r_t(p)&=4\,2^{\mathbf{1}\{q_t(p)\ge1\}+\mathbf{1}\{q_t(p)\ge3\}}.
+\end{align}
+The nominal coarse radius is thus 4, 8 or 16 lattice units. The eight unit spark directions are retained, and the original four randomly selected coarse directions use $r_t(p)$ rather than four. Boundary halving and pending/visited checks remain unchanged. This expands exploration when directional events concentrate, without increasing the nominal number of sparks.
+
+A second, orthogonal variant doubles a forward ray's step when two consecutive segments improve: for $2\le h<16$, try $h'=\min(2h,16)$, otherwise retain $h$. If the enlarged target is infeasible, visited or reserved, try the original step. Unit resolution, momentum on a descent and the secondary fitted-ascent branch are unaffected. This is a heuristic acceleration rule, not a step-size convergence theorem.
+
+\subsection{Factorial experiment and decision}
+A $2\times2$ factorial design compared radius adaptation and step expansion, independently and jointly, against an exact F01 replay. The same 40 landscapes, seeds and 500-query budgets were used (20,480 runs, 10,240,000 objective evaluations). All replay checkpoints exactly match F01. No new prospective suite was used here.
+\begin{table}[!htbp]
+\centering\small
+\caption{F02A exact optimum hits (\%) at 500 queries. The 27 structured landscapes are shared with F01. NMR is normalized mean regret on those 27.}
+\label{tab:f02a}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Prior 17 & Additional 10 & Combined 27 & NMR\\
+\midrule
+F01 replay & 77.53 & 65.23 & 72.97 & 0.002862\\
+Radius only & 78.63 & 66.72 & 74.22 & 0.002353\\
+Step only & 77.21 & 64.14 & 72.37 & \input{table_a_step_nmr.tex}\\
+Radius and step & 78.49 & 64.84 & 73.44 & 0.002254\\
+CMA-ES-grid & 76.98 & 78.20 & 77.43 & \input{table_a_cma_nmr.tex}\\
+DE & 74.95 & 68.13 & 72.42 & \input{table_a_de_nmr.tex}\\
+\bottomrule
+\end{tabular}
+\end{table}
+Radius alone raises the combined exact-hit rate by 1.24 percentage points (pp), with a descriptive paired landscape bootstrap interval of $[-0.17,2.78]$ pp, and lowers NMR by 17.8\%. Step expansion alone reduces exact hits; combining the controls lowers regret further but does not beat radius alone on exact hits. In particular, radius adaptation helps Rastrigin (58.59\% to 67.19\%) but worsens the rotated banana (34.38\% to 30.47\%), suggesting that larger jumps need not help narrow curved valleys.
+
+Radius-only trials average 16.42 distinct bursts, including 6.82, 7.10 and 2.50 at nominal radii 4, 8 and 16, respectively, on the structured suite. These counts are scheduled events rather than guaranteed paid queries. We carry forward radius adaptation and disable unconditional step expansion. This choice is based on the observed trade-off, not an independently confirmed advantage. With a literal scan of $P_t$ the additional count can cost $O(B^2)$ cumulatively; a fixed-radius membership window permits bounded work per burst.
+
+\FloatBarrier

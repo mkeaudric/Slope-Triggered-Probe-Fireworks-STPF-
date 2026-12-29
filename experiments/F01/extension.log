@@ -1,0 +1,41 @@
+0 Sphere elapsed 3.3
+1 Rosenbrock elapsed 6.7
+2 Rastrigin elapsed 10.4
+3 Ackley elapsed 13.6
+4 Himmelblau elapsed 17.2
+5 Gaussian mixture elapsed 20.8
+6 Random elapsed 23.7
+7 Symmetry elapsed 26.8
+8 Vertical elapsed 30.0
+9 Horizontal elapsed 33.2
+10 Diagonal sum elapsed 36.1
+11 Diagonal difference elapsed 38.9
+12 Sphere shifted elapsed 41.8
+13 Rosenbrock shifted elapsed 45.0
+14 Rastrigin shifted elapsed 49.4
+15 Ackley shifted elapsed 52.8
+16 Himmelblau shifted elapsed 56.7
+17 Gaussian mixture shifted elapsed 60.5
+18 Random 1 elapsed 63.7
+19 Random 2 elapsed 66.9
+20 Random 3 elapsed 69.8
+21 Random 4 elapsed 72.8
+22 Rotated narrow quadratic elapsed 75.8
+23 Noisy quadratic elapsed 78.7
+24 Needle plus broad decoy elapsed 82.3
+25 Rippled valley elapsed 85.3
+26 Step bowl elapsed 88.3
+27 Periodic grating elapsed 91.4
+28 Permuted quadratic elapsed 94.2
+29 New iid elapsed 97.3
+30 H01 rotated ill-conditioned elapsed 105.5
+31 H02 rotated banana elapsed 112.9
+32 H03 rotated Rastrigin elapsed 120.6
+33 H04 shifted Ackley elapsed 128.6
+34 H05 rotated Griewank elapsed 136.4
+35 H06 rotated Levy elapsed 144.7
+36 H07 Beale elapsed 152.5
+37 H08 Booth elapsed 160.0
+38 H09 Schaffer pair elapsed 168.2
+39 H10 Branin elapsed 176.1
+Completed objective-budget, uniqueness and incumbent-monotonicity checks.

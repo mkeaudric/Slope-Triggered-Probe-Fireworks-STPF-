@@ -1,0 +1,2 @@
+PASS: 33 exact disabled replays, 132 active runs; objective uniqueness, causal donors, archive and budget invariants.
+PASS: 5 zero-probability exact replays and 60 constant-objective small-grid edge runs.

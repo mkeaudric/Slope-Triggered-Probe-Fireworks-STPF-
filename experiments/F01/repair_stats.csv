@@ -1,0 +1,161 @@
+group,instance,method,mean_global_duplicate_repairs,max_global_duplicate_repairs
+original,Sphere,FWA grid,258.03125,308
+original,Sphere,FWA floor grid,202.375,256
+original,Sphere,FWA guided grid,182.1796875,225
+original,Sphere,CMA-ES grid,31.25,56
+original,Rosenbrock,FWA grid,279.3671875,351
+original,Rosenbrock,FWA floor grid,183.28125,238
+original,Rosenbrock,FWA guided grid,166.1953125,217
+original,Rosenbrock,CMA-ES grid,18.7734375,35
+original,Rastrigin,FWA grid,246.5859375,297
+original,Rastrigin,FWA floor grid,206.015625,248
+original,Rastrigin,FWA guided grid,187.671875,229
+original,Rastrigin,CMA-ES grid,8.9140625,21
+original,Ackley,FWA grid,265.515625,312
+original,Ackley,FWA floor grid,223.3359375,278
+original,Ackley,FWA guided grid,204.2578125,249
+original,Ackley,CMA-ES grid,27.5234375,47
+original,Himmelblau,FWA grid,248.9921875,293
+original,Himmelblau,FWA floor grid,190.8203125,241
+original,Himmelblau,FWA guided grid,175.671875,220
+original,Himmelblau,CMA-ES grid,20.9765625,36
+original,Gaussian mixture,FWA grid,341.6796875,377
+original,Gaussian mixture,FWA floor grid,287.3515625,348
+original,Gaussian mixture,FWA guided grid,267.140625,314
+original,Gaussian mixture,CMA-ES grid,27.09375,45
+unstructured,Random,FWA grid,261.7734375,298
+unstructured,Random,FWA floor grid,201.1953125,245
+unstructured,Random,FWA guided grid,185.2578125,228
+unstructured,Random,CMA-ES grid,1.390625,12
+original,Symmetry,FWA grid,277.25,320
+original,Symmetry,FWA floor grid,191.640625,232
+original,Symmetry,FWA guided grid,175.8203125,215
+original,Symmetry,CMA-ES grid,21.9609375,36
+original,Vertical,FWA grid,276.5859375,331
+original,Vertical,FWA floor grid,187.265625,236
+original,Vertical,FWA guided grid,170.7421875,236
+original,Vertical,CMA-ES grid,28.0546875,45
+original,Horizontal,FWA grid,279.1875,342
+original,Horizontal,FWA floor grid,187.875,239
+original,Horizontal,FWA guided grid,171.3125,218
+original,Horizontal,CMA-ES grid,28.1875,46
+original,Diagonal sum,FWA grid,290.0,348
+original,Diagonal sum,FWA floor grid,191.125,235
+original,Diagonal sum,FWA guided grid,172.625,212
+original,Diagonal sum,CMA-ES grid,27.8359375,53
+original,Diagonal difference,FWA grid,289.1953125,355
+original,Diagonal difference,FWA floor grid,178.84375,242
+original,Diagonal difference,FWA guided grid,166.09375,208
+original,Diagonal difference,CMA-ES grid,26.7421875,51
+shifted,Sphere shifted,FWA grid,251.1640625,300
+shifted,Sphere shifted,FWA floor grid,191.609375,254
+shifted,Sphere shifted,FWA guided grid,172.4765625,225
+shifted,Sphere shifted,CMA-ES grid,28.5,51
+shifted,Rosenbrock shifted,FWA grid,282.015625,340
+shifted,Rosenbrock shifted,FWA floor grid,185.28125,232
+shifted,Rosenbrock shifted,FWA guided grid,171.7578125,231
+shifted,Rosenbrock shifted,CMA-ES grid,19.953125,36
+shifted,Rastrigin shifted,FWA grid,245.515625,279
+shifted,Rastrigin shifted,FWA floor grid,204.140625,244
+shifted,Rastrigin shifted,FWA guided grid,187.0546875,234
+shifted,Rastrigin shifted,CMA-ES grid,9.8203125,21
+shifted,Ackley shifted,FWA grid,259.3203125,299
+shifted,Ackley shifted,FWA floor grid,214.2109375,263
+shifted,Ackley shifted,FWA guided grid,197.890625,247
+shifted,Ackley shifted,CMA-ES grid,27.5703125,45
+shifted,Himmelblau shifted,FWA grid,247.71875,288
+shifted,Himmelblau shifted,FWA floor grid,194.8671875,247
+shifted,Himmelblau shifted,FWA guided grid,177.984375,230
+shifted,Himmelblau shifted,CMA-ES grid,22.2578125,41
+shifted,Gaussian mixture shifted,FWA grid,338.1484375,374
+shifted,Gaussian mixture shifted,FWA floor grid,282.96875,326
+shifted,Gaussian mixture shifted,FWA guided grid,266.5390625,311
+shifted,Gaussian mixture shifted,CMA-ES grid,26.5234375,50
+unstructured,Random 1,FWA grid,258.8828125,311
+unstructured,Random 1,FWA floor grid,200.2421875,238
+unstructured,Random 1,FWA guided grid,189.9375,228
+unstructured,Random 1,CMA-ES grid,1.2578125,8
+unstructured,Random 2,FWA grid,259.15625,307
+unstructured,Random 2,FWA floor grid,200.4609375,255
+unstructured,Random 2,FWA guided grid,185.546875,222
+unstructured,Random 2,CMA-ES grid,1.3671875,7
+unstructured,Random 3,FWA grid,257.828125,307
+unstructured,Random 3,FWA floor grid,200.21875,237
+unstructured,Random 3,FWA guided grid,188.3984375,238
+unstructured,Random 3,CMA-ES grid,0.96875,10
+unstructured,Random 4,FWA grid,259.75,315
+unstructured,Random 4,FWA floor grid,201.1171875,244
+unstructured,Random 4,FWA guided grid,188.0078125,231
+unstructured,Random 4,CMA-ES grid,1.640625,15
+stress,Rotated narrow quadratic,FWA grid,280.8828125,329
+stress,Rotated narrow quadratic,FWA floor grid,180.609375,224
+stress,Rotated narrow quadratic,FWA guided grid,165.1015625,214
+stress,Rotated narrow quadratic,CMA-ES grid,27.21875,45
+stress,Noisy quadratic,FWA grid,244.6875,285
+stress,Noisy quadratic,FWA floor grid,193.890625,239
+stress,Noisy quadratic,FWA guided grid,183.515625,229
+stress,Noisy quadratic,CMA-ES grid,6.6640625,22
+stress,Needle plus broad decoy,FWA grid,327.5,370
+stress,Needle plus broad decoy,FWA floor grid,268.9296875,325
+stress,Needle plus broad decoy,FWA guided grid,249.3125,301
+stress,Needle plus broad decoy,CMA-ES grid,32.796875,55
+stress,Rippled valley,FWA grid,255.6640625,303
+stress,Rippled valley,FWA floor grid,180.3203125,227
+stress,Rippled valley,FWA guided grid,163.1875,220
+stress,Rippled valley,CMA-ES grid,24.5078125,44
+stress,Step bowl,FWA grid,259.0,313
+stress,Step bowl,FWA floor grid,209.8125,252
+stress,Step bowl,FWA guided grid,194.796875,233
+stress,Step bowl,CMA-ES grid,6.796875,26
+stress,Periodic grating,FWA grid,283.25,336
+stress,Periodic grating,FWA floor grid,201.78125,242
+stress,Periodic grating,FWA guided grid,189.7734375,238
+stress,Periodic grating,CMA-ES grid,3.2265625,22
+unstructured,Permuted quadratic,FWA grid,253.1640625,299
+unstructured,Permuted quadratic,FWA floor grid,188.828125,228
+unstructured,Permuted quadratic,FWA guided grid,176.1953125,218
+unstructured,Permuted quadratic,CMA-ES grid,1.078125,7
+unstructured,New iid,FWA grid,261.4765625,303
+unstructured,New iid,FWA floor grid,200.5703125,250
+unstructured,New iid,FWA guided grid,189.1640625,226
+unstructured,New iid,CMA-ES grid,1.234375,12
+heldout,H01 rotated ill-conditioned,FWA grid,275.03125,329
+heldout,H01 rotated ill-conditioned,FWA floor grid,189.171875,226
+heldout,H01 rotated ill-conditioned,FWA guided grid,173.3671875,216
+heldout,H01 rotated ill-conditioned,CMA-ES grid,27.3984375,45
+heldout,H02 rotated banana,FWA grid,298.5078125,376
+heldout,H02 rotated banana,FWA floor grid,188.4296875,238
+heldout,H02 rotated banana,FWA guided grid,170.1328125,208
+heldout,H02 rotated banana,CMA-ES grid,18.5625,44
+heldout,H03 rotated Rastrigin,FWA grid,243.5390625,291
+heldout,H03 rotated Rastrigin,FWA floor grid,202.9375,246
+heldout,H03 rotated Rastrigin,FWA guided grid,187.265625,223
+heldout,H03 rotated Rastrigin,CMA-ES grid,9.828125,22
+heldout,H04 shifted Ackley,FWA grid,253.875,293
+heldout,H04 shifted Ackley,FWA floor grid,209.4609375,253
+heldout,H04 shifted Ackley,FWA guided grid,193.4453125,249
+heldout,H04 shifted Ackley,CMA-ES grid,25.703125,42
+heldout,H05 rotated Griewank,FWA grid,244.1640625,292
+heldout,H05 rotated Griewank,FWA floor grid,194.1953125,242
+heldout,H05 rotated Griewank,FWA guided grid,181.890625,234
+heldout,H05 rotated Griewank,CMA-ES grid,10.140625,27
+heldout,H06 rotated Levy,FWA grid,250.6171875,290
+heldout,H06 rotated Levy,FWA floor grid,177.9921875,217
+heldout,H06 rotated Levy,FWA guided grid,159.4140625,226
+heldout,H06 rotated Levy,CMA-ES grid,30.921875,45
+heldout,H07 Beale,FWA grid,303.1640625,358
+heldout,H07 Beale,FWA floor grid,178.7578125,229
+heldout,H07 Beale,FWA guided grid,159.9765625,205
+heldout,H07 Beale,CMA-ES grid,26.25,53
+heldout,H08 Booth,FWA grid,259.65625,304
+heldout,H08 Booth,FWA floor grid,175.8671875,235
+heldout,H08 Booth,FWA guided grid,160.1015625,223
+heldout,H08 Booth,CMA-ES grid,31.1328125,52
+heldout,H09 Schaffer pair,FWA grid,261.671875,308
+heldout,H09 Schaffer pair,FWA floor grid,197.1953125,239
+heldout,H09 Schaffer pair,FWA guided grid,185.71875,235
+heldout,H09 Schaffer pair,CMA-ES grid,1.28125,10
+heldout,H10 Branin,FWA grid,259.7265625,327
+heldout,H10 Branin,FWA floor grid,190.0234375,224
+heldout,H10 Branin,FWA guided grid,171.25,230
+heldout,H10 Branin,CMA-ES grid,24.8515625,45

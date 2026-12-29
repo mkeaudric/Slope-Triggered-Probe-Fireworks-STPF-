@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "If you use this software or the accompanying research, please cite this work and the version you used."
+title: "Slope-Triggered Probe Fireworks: A Gradient-Adaptive Branching Strategy for Discrete Black-Box Optimization"
+type: software
+authors:
+  - family-names: Audric
+    given-names: Michael
+version: "0.1.0"
+keywords:
+  - black-box optimization
+  - derivative-free optimization
+  - discrete optimization
+  - fireworks algorithm
+  - adaptive information sharing

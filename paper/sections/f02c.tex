@@ -1,0 +1,34 @@
+\section{F02C: Exact spatial indexing}
+\label{sec:f02c}
+\subsection{Preserving the complete search trajectory}
+F02C is an implementation optimization, not a change to the search policy. A padded integer grid stores each observed coordinate's insertion index (and $-1$ for unobserved positions). For a disk radius $r\le48$, cache the nonzero integer coordinate offsets as flat-address displacements. At a fit, gather those positions when $2\pi r^2\le t$; otherwise scan the history of $t$ observations. Both produce the same observed neighbors. Sorting gathered insertion indices restores the original order before selection by distance, preserving ties and the order of floating-point regression operations. A fixed Chebyshev window of a peak mask gives the exact F02A congestion count. A dense frontier mask permits selection by first maximum after masking reserved candidates, rather than sorting the entire score list.
+
+These operations are equivalent to F02B under the tested numerical environment. The verification directly checks query sequences rather than merely final objective values: all 6,144 main paired trajectories (48 landscapes, 128 seeds, 500 queries), all five F02B checkpoint values, 1,536 additional spatial-only trajectories, 48 three-way scaling comparisons and 18 large-grid pairs match exactly. Unit tests include 4,896 neighbor comparisons and ties, boundaries and constant objectives. Thus the F02B hit rates in Table~\ref{tab:f02b} are unchanged.
+\subsection{Scaling and complexity}
+\begin{table}[!htbp]
+\centering\small
+\caption{F02C CPU scaling, paired identical trajectories. Times are mean process milliseconds, not wall time. Inspections compare visited grid slots/history entries to full-history lookup, not CPU instructions.}
+\label{tab:f02c}
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{rrrrrr}
+\toprule
+Grid & Budget & Pairs & F02B ms & F02C ms & Fewer inspections\\
+\midrule
+$100^2$ & 500 & 6144 & 24.04 & 24.51 & 32.10\%\\
+$100^2$ & 2000 & 24 & 77.65 & 76.95 & 56.87\%\\
+$100^2$ & 5000 & 24 & 236.19 & 224.30 & 71.69\%\\
+$512^2$ & 5000 & 6 & 277.62 & 262.10 & 59.29\%\\
+$512^2$ & 20000 & 6 & 925.99 & 826.55 & 85.20\%\\
+$512^2$ & 50000 & 6 & 2175.02 & 1633.55 & 92.87\%\\
+\bottomrule
+\end{tabular}
+\end{table}
+At 500 evaluations the full index is about 1.94\% slower despite fewer inspections; at 50,000 it gives 1.331$\times$ speedup (24.9\% CPU reduction) on only three synthetic large-grid landscapes and two seeds each. Isolated radius-six neighbor queries reach up to 38.63$\times$ speedup at 100,000 uniformly distributed observations; this is a lookup microbenchmark, not the full optimizer speedup. The crossover is environment- and landscape-dependent.
+
+Let $R\le48$ bound the neighborhood radius, and fix peak window and trust radii. Indexed gathering and insertion-order restoration cost $O(R^2\log(2R))$ per fit; fallback scan is bounded by $t<2\pi r^2$. With at most a constant number of events per paid query, deterministic internal work is
+\begin{equation}
+O\big(W^2+B\log(2B)+BR^2\log(2R)\big).
+\end{equation}
+Uniform rejection sampling has unbounded literal worst-case draws, but total expected draws are $\sum_{t=0}^{B-1} W^2/(W^2-t)$, which is $O(B)$ when $B/W^2$ is bounded away from one and $O(B\log(2B))$ over the complete grid. Hence fixed radii yield expected $O(W^2+B\log(2B))$ internal work, excluding oracle cost. Dense cache, padded index, peak/frontier masks and task history use $O(W^2+B)$ memory for fixed radii. If radii grow or exceed the padding, the bound need not hold. This is not a complexity dominance claim over DE or CMA-ES-grid; those have different population and update costs.
+
+\FloatBarrier

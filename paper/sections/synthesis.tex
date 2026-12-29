@@ -1,0 +1,37 @@
+\section{Cross-stage synthesis}
+\label{sec:synthesis}
+A changing suite denominator can obscure progress. Table~\ref{tab:common} therefore compares stage-specific selected policies on the same 27 structured instances from F01. This is a retrospective developmental comparison, not an independent validation, and the selected policies were chosen after observing their stage results. F02C is omitted as a separate quality row because its trajectory is identical to the full F02B policy. Tables~\ref{tab:f02a}--\ref{tab:f02e} retain the ablations and the stage-specific new landscapes.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Common-instance comparison, exact optimum at the five budgets (\%) and 500-query NMR, on the original 27 structured landscapes.}
+\label{tab:common}
+\begin{tabular}{lrrrrrr}
+\toprule
+Method & 25 & 50 & 100 & 200 & 500 & NMR\\
+\midrule
+\input{table_common.tex}
+\end{tabular}
+\end{table}
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Experiment accounting by stage. Calls are distinct within each run but not across runs. Includes replays, ablations, comparators and F02C scaling, excludes targeted unit tests and isolated lookup microbenchmark.}
+\label{tab:accounting}
+\begin{tabular}{llrr}
+\toprule
+Stage & Main suite & Stochastic runs & Paid evaluations\\
+\midrule
+F01 & 40 landscapes & 56,320 & 28,160,000\\
+F02A & 40 landscapes & 20,480 & 10,240,000\\
+F02B & 48 landscapes & 32,768 & 16,384,000\\
+F02C & 48 plus scaling & 14,004 & 8,316,000\\
+F02D & 57 landscapes & 38,784 & 19,392,000\\
+F02E & 66 landscapes & 33,408 & 16,704,000\\
+\midrule
+Total & & 195,764 & 99,196,000\\
+\bottomrule
+\end{tabular}
+\end{table}
+The most consistent mechanism-specific evidence is that local modeling and spatially informed proposals improve the hit rate on many structured instances, whereas unconditional forward step growth is not reliably helpful. No policy dominates both exact-hit and regret metrics at all budgets. The initially large curvature advantage becomes a smaller adaptive-sharing improvement on subsequent suites. The exact index permits scaling without a change in search quality. In later stages the low-cost random baseline is analytical, and the existing DE/CMA-ES-grid implementations are reused on earlier landscapes, with fresh runs on each new suite; the total does not count these archived results as new independent trials. The 66 instances comprise 51 structured, six stress (one with tied minima), and nine random/permuted controls. 
+\FloatBarrier

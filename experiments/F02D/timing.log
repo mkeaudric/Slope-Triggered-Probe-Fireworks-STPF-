@@ -1,0 +1,6 @@
+              suite         method  trials   mean_ms  median_ms  median_ratio  p10_ratio  p90_ratio  ratio_mean_ms
+structured combined           F02C    5504 28.197939  25.839892      1.000000   1.000000   1.000000       1.000000
+structured combined F02D consensus    5504 37.800432  35.712415      1.352360   1.044156   1.799269       1.340539
+structured combined    F02D hybrid    5504 34.750158  32.673930      1.247412   0.964387   1.622285       1.232365
+structured combined     F02D relay    5504 32.146552  29.991014      1.153638   0.895947   1.504238       1.140032
+structured combined F02D transport    5504 32.920856  30.603561      1.174485   0.900627   1.542885       1.167492

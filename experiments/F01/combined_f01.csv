@@ -1,0 +1,1201 @@
+group,instance,method,budget,p_top,p_opt,mean_regret,normalized_mean_regret,trials,suite
+original,Sphere,STPF,25,0.640625,0.0,0.5091406249999999,0.0101828124999999,128,prior structured
+original,Sphere,STPF,50,0.96875,0.28125,0.067265625,0.0013453125,128,prior structured
+original,Sphere,STPF,100,1.0,0.6484375,0.012109375,0.0002421875,128,prior structured
+original,Sphere,STPF,200,1.0,0.921875,0.002578125,5.15625e-05,128,prior structured
+original,Sphere,STPF,500,1.0,0.984375,0.00015625,3.125e-06,128,prior structured
+original,Sphere,STPF no steep fork,25,0.6484375,0.0,0.501640625,0.0100328124999999,128,prior structured
+original,Sphere,STPF no steep fork,50,0.9453125,0.2890625,0.08203125,0.001640625,128,prior structured
+original,Sphere,STPF no steep fork,100,1.0,0.6171875,0.0253125,0.00050625,128,prior structured
+original,Sphere,STPF no steep fork,200,1.0,0.8828125,0.00234375,4.6875e-05,128,prior structured
+original,Sphere,STPF no steep fork,500,1.0,0.984375,0.00015625,3.125e-06,128,prior structured
+original,Sphere,STPF single spark,25,0.640625,0.0,0.5091406249999999,0.0101828124999999,128,prior structured
+original,Sphere,STPF single spark,50,0.9921875,0.296875,0.03984375,0.000796875,128,prior structured
+original,Sphere,STPF single spark,100,1.0,0.4921875,0.014453125,0.0002890625,128,prior structured
+original,Sphere,STPF single spark,200,1.0,0.6875,0.005390625,0.0001078125,128,prior structured
+original,Sphere,STPF single spark,500,1.0,0.8046875,0.00203125,4.0625e-05,128,prior structured
+original,Rosenbrock,STPF,25,0.4296875,0.0078125,1.6740935,0.000463866306456,128,prior structured
+original,Rosenbrock,STPF,50,0.6875,0.0078125,0.837567,0.0002320773067331,128,prior structured
+original,Rosenbrock,STPF,100,0.8515625,0.0390625,0.3778524999999999,0.0001046972845663,128,prior structured
+original,Rosenbrock,STPF,200,0.984375,0.0703125,0.10607,2.939041285674702e-05,128,prior structured
+original,Rosenbrock,STPF,500,1.0,0.234375,0.0217395,6.023690773067332e-06,128,prior structured
+original,Rosenbrock,STPF no steep fork,25,0.4375,0.0078125,1.5975755,0.0004426643114436,128,prior structured
+original,Rosenbrock,STPF no steep fork,50,0.6875,0.0078125,0.8051694999999999,0.0002231004433361,128,prior structured
+original,Rosenbrock,STPF no steep fork,100,0.890625,0.0390625,0.2984004999999999,8.268232197284565e-05,128,prior structured
+original,Rosenbrock,STPF no steep fork,200,0.9921875,0.0859375,0.0674465,1.8688417844278195e-05,128,prior structured
+original,Rosenbrock,STPF no steep fork,500,1.0,0.1875,0.018786,5.205320033250208e-06,128,prior structured
+original,Rosenbrock,STPF single spark,25,0.4296875,0.0078125,1.6740935,0.000463866306456,128,prior structured
+original,Rosenbrock,STPF single spark,50,0.6796875,0.015625,0.8399334999999999,0.0002327330285397,128,prior structured
+original,Rosenbrock,STPF single spark,100,0.8984375,0.0703125,0.311201,8.62291493488501e-05,128,prior structured
+original,Rosenbrock,STPF single spark,200,0.9921875,0.125,0.0582095,1.6128983097811026e-05,128,prior structured
+original,Rosenbrock,STPF single spark,500,1.0,0.3125,0.011459,3.175117761152674e-06,128,prior structured
+original,Rastrigin,STPF,25,0.421875,0.0,8.058204440857688,0.0999920098299195,128,prior structured
+original,Rastrigin,STPF,50,0.75,0.0703125,4.308652639933914,0.0534648680469721,128,prior structured
+original,Rastrigin,STPF,100,0.9296875,0.171875,2.652832311552469,0.0329182557380796,128,prior structured
+original,Rastrigin,STPF,200,0.984375,0.34375,1.6157094605223206,0.0200488877447301,128,prior structured
+original,Rastrigin,STPF,500,1.0,0.5859375,0.6104935702091562,0.0075754443215589,128,prior structured
+original,Rastrigin,STPF no steep fork,25,0.484375,0.0,7.618233455231758,0.094532532666927,128,prior structured
+original,Rastrigin,STPF no steep fork,50,0.7578125,0.0703125,4.427911331235477,0.0549447158617614,128,prior structured
+original,Rastrigin,STPF no steep fork,100,0.9296875,0.109375,3.0894710435398123,0.0383363838957161,128,prior structured
+original,Rastrigin,STPF no steep fork,200,0.9765625,0.1796875,2.128736599376196,0.0264148983228673,128,prior structured
+original,Rastrigin,STPF no steep fork,500,1.0,0.3125,1.0661271868130546,0.0132292747008549,128,prior structured
+original,Rastrigin,STPF single spark,25,0.421875,0.0,8.058204440857688,0.0999920098299195,128,prior structured
+original,Rastrigin,STPF single spark,50,0.75,0.078125,4.235468021302813,0.0525567405404948,128,prior structured
+original,Rastrigin,STPF single spark,100,0.9296875,0.1796875,2.6811160788628907,0.0332692211125235,128,prior structured
+original,Rastrigin,STPF single spark,200,0.9921875,0.2421875,1.568729430418414,0.0194659256634827,128,prior structured
+original,Rastrigin,STPF single spark,500,1.0,0.3671875,0.8375336389286874,0.0103927211665198,128,prior structured
+original,Ackley,STPF,25,0.734375,0.0546875,2.332095000063508,0.1630538583948894,128,prior structured
+original,Ackley,STPF,50,0.9765625,0.5859375,0.5761097132350703,0.0402800535995289,128,prior structured
+original,Ackley,STPF,100,1.0,0.8203125,0.2548034839593516,0.0178151795663989,128,prior structured
+original,Ackley,STPF,200,1.0,0.9375,0.0664275728229531,0.0046444386066155,128,prior structured
+original,Ackley,STPF,500,1.0,0.9765625,0.0150425183398593,0.001051732736112,128,prior structured
+original,Ackley,STPF no steep fork,25,0.7578125,0.0546875,2.480126213694172,0.1734038057789799,128,prior structured
+original,Ackley,STPF no steep fork,50,0.9609375,0.265625,1.220655395615586,0.0853449675164353,128,prior structured
+original,Ackley,STPF no steep fork,100,0.984375,0.453125,0.7493230009585078,0.0523906643970313,128,prior structured
+original,Ackley,STPF no steep fork,200,1.0,0.609375,0.4529612036360859,0.0316698384731521,128,prior structured
+original,Ackley,STPF no steep fork,500,1.0,0.8046875,0.157000629349875,0.010977064993161,128,prior structured
+original,Ackley,STPF single spark,25,0.734375,0.0546875,2.332095000063508,0.1630538583948894,128,prior structured
+original,Ackley,STPF single spark,50,0.984375,0.46875,0.5782119475747499,0.0404270362140131,128,prior structured
+original,Ackley,STPF single spark,100,1.0,0.671875,0.3266988039037578,0.0228419084591547,128,prior structured
+original,Ackley,STPF single spark,200,1.0,0.7421875,0.2043578884365156,0.0142881581591225,128,prior structured
+original,Ackley,STPF single spark,500,1.0,0.875,0.071367589468,0.0049898313862784,128,prior structured
+original,Himmelblau,STPF,25,0.3984375,0.0078125,4.5909703125,0.005732863936194,128,prior structured
+original,Himmelblau,STPF,50,0.9140625,0.0703125,0.819453125,0.001023272412571,128,prior structured
+original,Himmelblau,STPF,100,0.984375,0.2109375,0.2173234375,0.0002713774240581,128,prior structured
+original,Himmelblau,STPF,200,1.0,0.4765625,0.0343945312499999,4.294934499327061e-05,128,prior structured
+original,Himmelblau,STPF,500,1.0,0.8125,0.0055687499999999,6.953842841840611e-06,128,prior structured
+original,Himmelblau,STPF no steep fork,25,0.453125,0.0078125,4.040878906250001,0.005045950501813,128,prior structured
+original,Himmelblau,STPF no steep fork,50,0.90625,0.09375,0.78304921875,0.000977813908797,128,prior structured
+original,Himmelblau,STPF no steep fork,100,0.9609375,0.21875,0.3032210937499999,0.0003786400596666,128,prior structured
+original,Himmelblau,STPF no steep fork,200,1.0,0.5,0.02803828125,3.5012130436422246e-05,128,prior structured
+original,Himmelblau,STPF no steep fork,500,1.0,0.828125,0.0049484375,6.179242502836481e-06,128,prior structured
+original,Himmelblau,STPF single spark,25,0.3984375,0.0078125,4.5909703125,0.005732863936194,128,prior structured
+original,Himmelblau,STPF single spark,50,0.9140625,0.0390625,0.833725,0.0010410940737712,128,prior structured
+original,Himmelblau,STPF single spark,100,0.984375,0.1640625,0.2288695312499999,0.0002857953313756,128,prior structured
+original,Himmelblau,STPF single spark,200,1.0,0.3125,0.0526734374999999,6.577469024727521e-05,128,prior structured
+original,Himmelblau,STPF single spark,500,1.0,0.5,0.017475,2.182148662826751e-05,128,prior structured
+original,Gaussian mixture,STPF,25,0.515625,0.015625,0.2517323086387266,0.2517323013890881,128,prior structured
+original,Gaussian mixture,STPF,50,0.8828125,0.0546875,0.0826588888389766,0.0826588864584833,128,prior structured
+original,Gaussian mixture,STPF,100,0.9140625,0.1875,0.0612075876056016,0.0612075858428843,128,prior structured
+original,Gaussian mixture,STPF,200,1.0,0.4375,0.0310139639377891,0.031013963044618,128,prior structured
+original,Gaussian mixture,STPF,500,1.0,0.8984375,0.0048375431207109,0.0048375429813945,128,prior structured
+original,Gaussian mixture,STPF no steep fork,25,0.5234375,0.015625,0.244097946699711,0.2440979396699344,128,prior structured
+original,Gaussian mixture,STPF no steep fork,50,0.8515625,0.0546875,0.0988413879678203,0.0988413851212873,128,prior structured
+original,Gaussian mixture,STPF no steep fork,100,0.9375,0.1484375,0.0638254674265469,0.0638254655884373,128,prior structured
+original,Gaussian mixture,STPF no steep fork,200,1.0,0.4375,0.0307552995934609,0.0307552987077391,128,prior structured
+original,Gaussian mixture,STPF no steep fork,500,1.0,0.875,0.0060813762180937,0.0060813760429562,128,prior structured
+original,Gaussian mixture,STPF single spark,25,0.515625,0.015625,0.2517323086387266,0.2517323013890881,128,prior structured
+original,Gaussian mixture,STPF single spark,50,0.8828125,0.0546875,0.0825848021394454,0.0825847997610857,128,prior structured
+original,Gaussian mixture,STPF single spark,100,0.9375,0.140625,0.0622315935815157,0.062231591789308,128,prior structured
+original,Gaussian mixture,STPF single spark,200,1.0,0.4296875,0.0261732072537734,0.0261732065000113,128,prior structured
+original,Gaussian mixture,STPF single spark,500,1.0,0.7578125,0.0059400678736797,0.0059400677026116,128,prior structured
+unstructured,Random,STPF,25,0.2578125,0.0078125,0.0325237681052265,0.0325299390861986,128,unstructured
+unstructured,Random,STPF,50,0.4609375,0.015625,0.0185984597742578,0.0186019886009609,128,unstructured
+unstructured,Random,STPF,100,0.7109375,0.0234375,0.0079972649737265,0.0079987823554094,128,unstructured
+unstructured,Random,STPF,200,0.9375,0.046875,0.003296370066664,0.0032969955119351,128,unstructured
+unstructured,Random,STPF,500,1.0,0.09375,0.0012553624195312,0.0012556006089556,128,unstructured
+unstructured,Random,STPF no steep fork,25,0.2734375,0.0078125,0.0328672526438203,0.0328734887967166,128,unstructured
+unstructured,Random,STPF no steep fork,50,0.4453125,0.0078125,0.0184706328512812,0.0184741374244136,128,unstructured
+unstructured,Random,STPF no steep fork,100,0.6484375,0.0078125,0.0087059005436484,0.0087075523801277,128,unstructured
+unstructured,Random,STPF no steep fork,200,0.875,0.03125,0.003895572513375,0.0038963116498667,128,unstructured
+unstructured,Random,STPF no steep fork,500,1.0,0.0625,0.0016551947557343,0.0016555088083776,128,unstructured
+unstructured,Random,STPF single spark,25,0.2578125,0.0078125,0.0325237681052265,0.0325299390861986,128,unstructured
+unstructured,Random,STPF single spark,50,0.4296875,0.015625,0.0185806229991328,0.0185841484415294,128,unstructured
+unstructured,Random,STPF single spark,100,0.6640625,0.015625,0.0089928299283593,0.008994536206125,128,unstructured
+unstructured,Random,STPF single spark,200,0.9453125,0.0234375,0.0032852247259531,0.0032858480565342,128,unstructured
+unstructured,Random,STPF single spark,500,0.9921875,0.046875,0.0013645697881171,0.0013648286982831,128,unstructured
+original,Symmetry,STPF,25,0.40625,0.0234375,2.04001953125,0.0023129473143424,128,prior structured
+original,Symmetry,STPF,50,0.9453125,0.28125,0.41638515625,0.0004720920138888,128,prior structured
+original,Symmetry,STPF,100,1.0,0.734375,0.077278125,8.761692176870749e-05,128,prior structured
+original,Symmetry,STPF,200,1.0,0.96875,0.0105789062499999,1.1994224773242629e-05,128,prior structured
+original,Symmetry,STPF,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Symmetry,STPF no steep fork,25,0.4296875,0.03125,1.93235703125,0.0021908809878117,128,prior structured
+original,Symmetry,STPF no steep fork,50,0.953125,0.2890625,0.3609960937499999,0.0004092926232993,128,prior structured
+original,Symmetry,STPF no steep fork,100,1.0,0.734375,0.0794773437499999,9.011036706349204e-05,128,prior structured
+original,Symmetry,STPF no steep fork,200,1.0,0.984375,0.0023765625,2.694515306122449e-06,128,prior structured
+original,Symmetry,STPF no steep fork,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Symmetry,STPF single spark,25,0.40625,0.0234375,2.04001953125,0.0023129473143424,128,prior structured
+original,Symmetry,STPF single spark,50,0.9453125,0.2578125,0.3994867187499999,0.0004529327876984,128,prior structured
+original,Symmetry,STPF single spark,100,1.0,0.7109375,0.08736640625,9.905488236961453e-05,128,prior structured
+original,Symmetry,STPF single spark,200,1.0,0.96875,0.004753125,5.3890306122448985e-06,128,prior structured
+original,Symmetry,STPF single spark,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Vertical,STPF,25,0.203125,0.0234375,0.053362610390625,0.0021345022811227,128,prior structured
+original,Vertical,STPF,50,0.6484375,0.2265625,0.00437751796875,0.0001751005436494,128,prior structured
+original,Vertical,STPF,100,1.0,0.5078125,1.842734375e-06,7.370930129069871e-08,128,prior structured
+original,Vertical,STPF,200,1.0,0.875,3.015625e-08,1.206248793751206e-09,128,prior structured
+original,Vertical,STPF,500,1.0,0.984375,1.5625e-10,6.24999375000625e-12,128,prior structured
+original,Vertical,STPF no steep fork,25,0.2109375,0.0234375,0.0532844915625,0.0021313775311224,128,prior structured
+original,Vertical,STPF no steep fork,50,0.65625,0.234375,0.003908743046875,0.0001563495655254,128,prior structured
+original,Vertical,STPF no steep fork,100,1.0,0.53125,1.721328125e-06,6.885305614694385e-08,128,prior structured
+original,Vertical,STPF no steep fork,200,1.0,0.8828125,1.046875e-07,4.187495812504187e-09,128,prior structured
+original,Vertical,STPF no steep fork,500,1.0,0.984375,3.90625e-10,1.5624984375015625e-11,128,prior structured
+original,Vertical,STPF single spark,25,0.203125,0.0234375,0.053362610390625,0.0021345022811227,128,prior structured
+original,Vertical,STPF single spark,50,0.6484375,0.1953125,0.0037525760937499,0.0001501028936471,128,prior structured
+original,Vertical,STPF single spark,100,1.0,0.3359375,2.033046875e-06,8.132179367820633e-08,128,prior structured
+original,Vertical,STPF single spark,200,1.0,0.5390625,2.93203125e-07,1.1728113271886726e-08,128,prior structured
+original,Vertical,STPF single spark,500,1.0,0.703125,2.6640625000000003e-08,1.0656239343760655e-09,128,prior structured
+original,Horizontal,STPF,25,0.2890625,0.0390625,0.058518517734375,0.0023407383686366,128,prior structured
+original,Horizontal,STPF,50,0.7421875,0.296875,0.0046119312499999,0.0001844770655229,128,prior structured
+original,Horizontal,STPF,100,1.0,0.6171875,7.2859375e-07,2.9143720856279145e-08,128,prior structured
+original,Horizontal,STPF,200,1.0,0.90625,3.468749999999999e-08,1.3874986125013872e-09,128,prior structured
+original,Horizontal,STPF,500,1.0,0.984375,2.03125e-09,8.124991875008125e-11,128,prior structured
+original,Horizontal,STPF no steep fork,25,0.296875,0.0390625,0.058206019609375,0.0023282384561365,128,prior structured
+original,Horizontal,STPF no steep fork,50,0.7578125,0.296875,0.003752899140625,0.0001501158155091,128,prior structured
+original,Horizontal,STPF no steep fork,100,1.0,0.65625,6.54921875e-07,2.6196848803151195e-08,128,prior structured
+original,Horizontal,STPF no steep fork,200,1.0,0.8984375,3.6328125e-08,1.4531235468764526e-09,128,prior structured
+original,Horizontal,STPF no steep fork,500,1.0,0.984375,3.90625e-10,1.5624984375015625e-11,128,prior structured
+original,Horizontal,STPF single spark,25,0.2890625,0.0390625,0.058518517734375,0.0023407383686366,128,prior structured
+original,Horizontal,STPF single spark,50,0.7421875,0.2890625,0.004612089375,0.0001844833905166,128,prior structured
+original,Horizontal,STPF single spark,100,1.0,0.453125,1.388046875e-06,5.5521819478180523e-08,128,prior structured
+original,Horizontal,STPF single spark,200,1.0,0.59375,2.18046875e-07,8.721866278133721e-09,128,prior structured
+original,Horizontal,STPF single spark,500,1.0,0.7421875,1.5078124999999998e-08,6.03124396875603e-10,128,prior structured
+original,Diagonal sum,STPF,25,0.2421875,0.0234375,5.531490921874999,0.0005643801153887,128,prior structured
+original,Diagonal sum,STPF,50,0.703125,0.2578125,0.41437478125,4.2278815993568e-05,128,prior structured
+original,Diagonal sum,STPF,100,1.0,0.5390625,0.000150140625,1.53189048773327e-08,128,prior structured
+original,Diagonal sum,STPF,200,1.0,0.90625,6.6484375e-06,6.783425981168761e-10,128,prior structured
+original,Diagonal sum,STPF,500,1.0,0.984375,6.40625e-07,6.536321156942874e-11,128,prior structured
+original,Diagonal sum,STPF no steep fork,25,0.2421875,0.0234375,5.531487671875,0.0005643797837899,128,prior structured
+original,Diagonal sum,STPF no steep fork,50,0.7265625,0.2578125,0.36750225,3.749639386379097e-05,128,prior structured
+original,Diagonal sum,STPF no steep fork,100,1.0,0.5390625,0.0001591875,1.6241960962666826e-08,128,prior structured
+original,Diagonal sum,STPF no steep fork,200,1.0,0.9375,1.3359375e-06,1.363062094923453e-10,128,prior structured
+original,Diagonal sum,STPF no steep fork,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal sum,STPF single spark,25,0.2421875,0.0234375,5.531490921874999,0.0005643801153887,128,prior structured
+original,Diagonal sum,STPF single spark,50,0.6796875,0.234375,0.4378329609375,4.46722629585596e-05,128,prior structured
+original,Diagonal sum,STPF single spark,100,1.0,0.3359375,0.0002332656249999,2.3800180134634185e-08,128,prior structured
+original,Diagonal sum,STPF single spark,200,1.0,0.6796875,2.53359375e-05,2.585035306337285e-09,128,prior structured
+original,Diagonal sum,STPF single spark,500,1.0,0.875,2.765625e-06,2.8217776701924106e-10,128,prior structured
+original,Diagonal difference,STPF,25,0.2890625,0.046875,4.812752078125,0.0004910469187335,128,prior structured
+original,Diagonal difference,STPF,50,0.6953125,0.28125,0.328444046875,3.3511270594513164e-05,128,prior structured
+original,Diagonal difference,STPF,100,1.0,0.53125,0.0001680078125,1.7141900790250793e-08,128,prior structured
+original,Diagonal difference,STPF,200,1.0,0.9140625,1.61171875e-05,1.6444427496064814e-09,128,prior structured
+original,Diagonal difference,STPF,500,1.0,0.984375,3.90625e-08,3.9855616810627266e-12,128,prior structured
+original,Diagonal difference,STPF no steep fork,25,0.2890625,0.046875,4.812751828124999,0.0004910468932259,128,prior structured
+original,Diagonal difference,STPF no steep fork,50,0.6875,0.28125,0.3362603359375,3.430876953020877e-05,128,prior structured
+original,Diagonal difference,STPF no steep fork,100,1.0,0.53125,0.0001857421874999,1.8951345793453272e-08,128,prior structured
+original,Diagonal difference,STPF no steep fork,200,1.0,0.9453125,1.28125e-06,1.3072642313885747e-10,128,prior structured
+original,Diagonal difference,STPF no steep fork,500,1.0,0.9921875,7.8125e-09,7.971123362125455e-13,128,prior structured
+original,Diagonal difference,STPF single spark,25,0.2890625,0.046875,4.812750039062499,0.0004910467106872,128,prior structured
+original,Diagonal difference,STPF single spark,50,0.6875,0.25,0.3363087109375,3.43137052497946e-05,128,prior structured
+original,Diagonal difference,STPF single spark,100,1.0,0.390625,0.0002180937499999,2.2252187977709415e-08,128,prior structured
+original,Diagonal difference,STPF single spark,200,1.0,0.6484375,3.65390625e-05,3.728094396466075e-09,128,prior structured
+original,Diagonal difference,STPF single spark,500,1.0,0.828125,1.2890625e-06,1.3152353547507002e-10,128,prior structured
+shifted,Sphere shifted,STPF,25,0.6328125,0.03125,0.45375,0.009075,128,prior structured
+shifted,Sphere shifted,STPF,50,0.9765625,0.296875,0.052734375,0.0010546875,128,prior structured
+shifted,Sphere shifted,STPF,100,1.0,0.609375,0.0125,0.00025,128,prior structured
+shifted,Sphere shifted,STPF,200,1.0,0.890625,0.00203125,4.0625e-05,128,prior structured
+shifted,Sphere shifted,STPF,500,1.0,0.953125,0.00078125,1.5625e-05,128,prior structured
+shifted,Sphere shifted,STPF no steep fork,25,0.6328125,0.03125,0.4518749999999999,0.0090374999999999,128,prior structured
+shifted,Sphere shifted,STPF no steep fork,50,0.9765625,0.3046875,0.06359375,0.001271875,128,prior structured
+shifted,Sphere shifted,STPF no steep fork,100,0.9921875,0.5234375,0.02640625,0.000528125,128,prior structured
+shifted,Sphere shifted,STPF no steep fork,200,1.0,0.875,0.00453125,9.0625e-05,128,prior structured
+shifted,Sphere shifted,STPF no steep fork,500,1.0,0.984375,0.000390625,7.8125e-06,128,prior structured
+shifted,Sphere shifted,STPF single spark,25,0.6328125,0.03125,0.45375,0.009075,128,prior structured
+shifted,Sphere shifted,STPF single spark,50,0.9921875,0.2421875,0.04859375,0.000971875,128,prior structured
+shifted,Sphere shifted,STPF single spark,100,1.0,0.5625,0.01046875,0.000209375,128,prior structured
+shifted,Sphere shifted,STPF single spark,200,1.0,0.703125,0.003671875,7.34375e-05,128,prior structured
+shifted,Sphere shifted,STPF single spark,500,1.0,0.8203125,0.00203125,4.0625e-05,128,prior structured
+shifted,Rosenbrock shifted,STPF,25,0.375,0.0,1.6203340000000002,0.000448970351898,128,prior structured
+shifted,Rosenbrock shifted,STPF,50,0.6953125,0.0078125,0.7277965000000001,0.0002016615405929,128,prior structured
+shifted,Rosenbrock shifted,STPF,100,0.859375,0.0390625,0.3243495,8.987240232751455e-05,128,prior structured
+shifted,Rosenbrock shifted,STPF,200,0.984375,0.0625,0.112705,3.1228872263784984e-05,128,prior structured
+shifted,Rosenbrock shifted,STPF,500,1.0,0.1796875,0.022436,6.216680520919922e-06,128,prior structured
+shifted,Rosenbrock shifted,STPF no steep fork,25,0.3984375,0.0,1.563994,0.0004333593793294,128,prior structured
+shifted,Rosenbrock shifted,STPF no steep fork,50,0.6953125,0.0078125,0.7207370000000001,0.0001997054585757,128,prior structured
+shifted,Rosenbrock shifted,STPF no steep fork,100,0.8828125,0.0390625,0.2946519999999999,8.164366860626212e-05,128,prior structured
+shifted,Rosenbrock shifted,STPF no steep fork,200,0.984375,0.0859375,0.108744,3.0131338320864508e-05,128,prior structured
+shifted,Rosenbrock shifted,STPF no steep fork,500,1.0,0.21875,0.019842,5.497921862011639e-06,128,prior structured
+shifted,Rosenbrock shifted,STPF single spark,25,0.375,0.0,1.6203340000000002,0.000448970351898,128,prior structured
+shifted,Rosenbrock shifted,STPF single spark,50,0.71875,0.015625,0.6805275,0.00018856400665,128,prior structured
+shifted,Rosenbrock shifted,STPF single spark,100,0.8828125,0.0390625,0.2404005,6.661138819617623e-05,128,prior structured
+shifted,Rosenbrock shifted,STPF single spark,200,1.0,0.0859375,0.0607524999999999,1.6833610418398448e-05,128,prior structured
+shifted,Rosenbrock shifted,STPF single spark,500,1.0,0.21875,0.0130215,3.6080631753948463e-06,128,prior structured
+shifted,Rastrigin shifted,STPF,25,0.40625,0.015625,8.799482142149296,0.1091903179317132,128,prior structured
+shifted,Rastrigin shifted,STPF,50,0.796875,0.0625,4.887187899701883,0.060643750613957,128,prior structured
+shifted,Rastrigin shifted,STPF,100,0.9140625,0.125,3.091604268920383,0.0383628544940719,128,prior structured
+shifted,Rastrigin shifted,STPF,200,0.984375,0.2421875,1.718071945060641,0.0213190752455924,128,prior structured
+shifted,Rastrigin shifted,STPF,500,1.0,0.46875,0.8276146290431172,0.0102696389412846,128,prior structured
+shifted,Rastrigin shifted,STPF no steep fork,25,0.390625,0.015625,8.748117389192782,0.1085529470483812,128,prior structured
+shifted,Rastrigin shifted,STPF no steep fork,50,0.78125,0.0625,4.871370953017804,0.0604474825371265,128,prior structured
+shifted,Rastrigin shifted,STPF no steep fork,100,0.8984375,0.109375,3.1695927078236013,0.0393305912655407,128,prior structured
+shifted,Rastrigin shifted,STPF no steep fork,200,0.9921875,0.1796875,2.0239076075612887,0.0251141046216218,128,prior structured
+shifted,Rastrigin shifted,STPF no steep fork,500,1.0,0.2890625,1.1262216050974767,0.0139749695647568,128,prior structured
+shifted,Rastrigin shifted,STPF single spark,25,0.40625,0.015625,8.799482142149296,0.1091903179317132,128,prior structured
+shifted,Rastrigin shifted,STPF single spark,50,0.8046875,0.0546875,4.813153567083992,0.0597250792437762,128,prior structured
+shifted,Rastrigin shifted,STPF single spark,100,0.9296875,0.1171875,2.8882174327387813,0.0358390840099637,128,prior structured
+shifted,Rastrigin shifted,STPF single spark,200,0.9921875,0.21875,1.738297007200039,0.0215700423967855,128,prior structured
+shifted,Rastrigin shifted,STPF single spark,500,1.0,0.375,0.885909173294164,0.0109929996706583,128,prior structured
+shifted,Ackley shifted,STPF,25,0.578125,0.0546875,2.7212626246479843,0.1902634200761865,128,prior structured
+shifted,Ackley shifted,STPF,50,0.953125,0.375,1.3009787722358983,0.0909609636387593,128,prior structured
+shifted,Ackley shifted,STPF,100,0.984375,0.6796875,0.5938913249226797,0.0415232964322889,128,prior structured
+shifted,Ackley shifted,STPF,200,1.0,0.796875,0.3274498032784687,0.0228944163311305,128,prior structured
+shifted,Ackley shifted,STPF,500,1.0,0.9375,0.0794648672087265,0.0055559714354979,128,prior structured
+shifted,Ackley shifted,STPF no steep fork,25,0.640625,0.015625,2.683395332279656,0.1876158400558807,128,prior structured
+shifted,Ackley shifted,STPF no steep fork,50,0.921875,0.2265625,1.6133987197097106,0.1128045325644448,128,prior structured
+shifted,Ackley shifted,STPF no steep fork,100,0.9609375,0.4609375,1.045685252633664,0.0731115220880412,128,prior structured
+shifted,Ackley shifted,STPF no steep fork,200,0.984375,0.625,0.6094393958846875,0.0426103760584979,128,prior structured
+shifted,Ackley shifted,STPF no steep fork,500,1.0,0.859375,0.1714400593742812,0.0119866314038082,128,prior structured
+shifted,Ackley shifted,STPF single spark,25,0.578125,0.0546875,2.7212626246479843,0.1902634200761865,128,prior structured
+shifted,Ackley shifted,STPF single spark,50,0.9609375,0.359375,1.247595772973883,0.0872285668015266,128,prior structured
+shifted,Ackley shifted,STPF single spark,100,0.984375,0.5625,0.6356289286082657,0.0444414782906206,128,prior structured
+shifted,Ackley shifted,STPF single spark,200,1.0,0.6875,0.3768236303363828,0.0263465025477279,128,prior structured
+shifted,Ackley shifted,STPF single spark,500,1.0,0.8671875,0.097483955836539,0.0068158180221268,128,prior structured
+shifted,Himmelblau shifted,STPF,25,0.4765625,0.0390625,4.2634203125,0.0053238437390502,128,prior structured
+shifted,Himmelblau shifted,STPF,50,0.9453125,0.09375,0.67511328125,0.0008430314986759,128,prior structured
+shifted,Himmelblau shifted,STPF,100,0.9921875,0.203125,0.2148562499999999,0.0002682965829112,128,prior structured
+shifted,Himmelblau shifted,STPF,200,1.0,0.375,0.04996015625,6.238654543951534e-05,128,prior structured
+shifted,Himmelblau shifted,STPF,500,1.0,0.6484375,0.0110195312499999,1.3760375039865576e-05,128,prior structured
+shifted,Himmelblau shifted,STPF no steep fork,25,0.515625,0.0390625,3.73860859375,0.0046684977074015,128,prior structured
+shifted,Himmelblau shifted,STPF no steep fork,50,0.9375,0.0859375,0.6793562500000001,0.0008483298040174,128,prior structured
+shifted,Himmelblau shifted,STPF no steep fork,100,0.9921875,0.1875,0.1975617187499999,0.000246700452301,128,prior structured
+shifted,Himmelblau shifted,STPF no steep fork,200,1.0,0.375,0.0399828124999999,4.99275770145509e-05,128,prior structured
+shifted,Himmelblau shifted,STPF no steep fork,500,1.0,0.6640625,0.012778125,1.5956376756614064e-05,128,prior structured
+shifted,Himmelblau shifted,STPF single spark,25,0.4765625,0.0390625,4.2674953125,0.0053289322974485,128,prior structured
+shifted,Himmelblau shifted,STPF single spark,50,0.9609375,0.09375,0.5876578125,0.0007338235821153,128,prior structured
+shifted,Himmelblau shifted,STPF single spark,100,0.9921875,0.203125,0.1802296874999999,0.0002250574944662,128,prior structured
+shifted,Himmelblau shifted,STPF single spark,200,1.0,0.359375,0.0376351562499999,4.699599764590176e-05,128,prior structured
+shifted,Himmelblau shifted,STPF single spark,500,1.0,0.5625,0.01508359375,1.88352754976735e-05,128,prior structured
+shifted,Gaussian mixture shifted,STPF,25,0.625,0.0234375,0.2147104957160078,0.2147104895325604,128,prior structured
+shifted,Gaussian mixture shifted,STPF,50,0.9140625,0.0625,0.0828326186289844,0.0828326162434879,128,prior structured
+shifted,Gaussian mixture shifted,STPF,100,0.9609375,0.1015625,0.0631297106429844,0.0631297088249119,128,prior structured
+shifted,Gaussian mixture shifted,STPF,200,1.0,0.234375,0.0456316451984688,0.0456316438843231,128,prior structured
+shifted,Gaussian mixture shifted,STPF,500,1.0,0.5625,0.0250843125424844,0.0250843118200813,128,prior structured
+shifted,Gaussian mixture shifted,STPF no steep fork,25,0.6328125,0.0234375,0.2160529304242266,0.2160529242021184,128,prior structured
+shifted,Gaussian mixture shifted,STPF no steep fork,50,0.84375,0.0703125,0.1027792708607188,0.1027792679007787,128,prior structured
+shifted,Gaussian mixture shifted,STPF no steep fork,100,0.9296875,0.0859375,0.0747417687393282,0.07474176658684,128,prior structured
+shifted,Gaussian mixture shifted,STPF no steep fork,200,1.0,0.1875,0.0502214513430938,0.0502214498967663,128,prior structured
+shifted,Gaussian mixture shifted,STPF no steep fork,500,1.0,0.5703125,0.0228936651441094,0.0228936644847947,128,prior structured
+shifted,Gaussian mixture shifted,STPF single spark,25,0.625,0.0234375,0.2147104957160078,0.2147104895325604,128,prior structured
+shifted,Gaussian mixture shifted,STPF single spark,50,0.9140625,0.0625,0.08252133115075,0.0825213287742183,128,prior structured
+shifted,Gaussian mixture shifted,STPF single spark,100,0.9765625,0.09375,0.0610804147023125,0.0610804129432577,128,prior structured
+shifted,Gaussian mixture shifted,STPF single spark,200,1.0,0.1796875,0.0478080088703282,0.0478080074935054,128,prior structured
+shifted,Gaussian mixture shifted,STPF single spark,500,1.0,0.515625,0.0230850376203516,0.0230850369555256,128,prior structured
+unstructured,Random 1,STPF,25,0.1953125,0.0,0.0407736013869609,0.0407868750987542,128,unstructured
+unstructured,Random 1,STPF,50,0.359375,0.0078125,0.0220862903089687,0.0220934804281186,128,unstructured
+unstructured,Random 1,STPF,100,0.5546875,0.0078125,0.0119579390629687,0.0119618319306911,128,unstructured
+unstructured,Random 1,STPF,200,0.796875,0.015625,0.0065060411087031,0.0065081591289822,128,unstructured
+unstructured,Random 1,STPF,500,1.0,0.0546875,0.0022976334429687,0.0022983814299772,128,unstructured
+unstructured,Random 1,STPF no steep fork,25,0.171875,0.0,0.0399531028204843,0.0399661094216686,128,unstructured
+unstructured,Random 1,STPF no steep fork,50,0.3359375,0.0078125,0.0211060322441562,0.021112903243518,128,unstructured
+unstructured,Random 1,STPF no steep fork,100,0.59375,0.015625,0.0112814209446093,0.0112850935740839,128,unstructured
+unstructured,Random 1,STPF no steep fork,200,0.828125,0.0390625,0.0061783576315156,0.0061803689755168,128,unstructured
+unstructured,Random 1,STPF no steep fork,500,0.9921875,0.09375,0.002337589299664,0.0023383502941702,128,unstructured
+unstructured,Random 1,STPF single spark,25,0.1953125,0.0,0.0407736013869609,0.0407868750987542,128,unstructured
+unstructured,Random 1,STPF single spark,50,0.3515625,0.0078125,0.020353905596164,0.02036053174317,128,unstructured
+unstructured,Random 1,STPF single spark,100,0.59375,0.0078125,0.0103113869543515,0.0103147437924518,128,unstructured
+unstructured,Random 1,STPF single spark,200,0.9140625,0.03125,0.0046286373953124,0.0046301442329891,128,unstructured
+unstructured,Random 1,STPF single spark,500,0.9921875,0.0625,0.0021676737874687,0.0021683794665389,128,unstructured
+unstructured,Random 2,STPF,25,0.265625,0.0,0.0351899293593906,0.0351970582592815,128,unstructured
+unstructured,Random 2,STPF,50,0.46875,0.0078125,0.0170738865404921,0.017077345428592,128,unstructured
+unstructured,Random 2,STPF,100,0.6328125,0.0234375,0.0103686589948281,0.010370759514304,128,unstructured
+unstructured,Random 2,STPF,200,0.8359375,0.03125,0.0053179165192343,0.0053189938415019,128,unstructured
+unstructured,Random 2,STPF,500,0.984375,0.09375,0.0022924980729296,0.0022929624952675,128,unstructured
+unstructured,Random 2,STPF no steep fork,25,0.234375,0.0,0.0355527511312812,0.0355599535328852,128,unstructured
+unstructured,Random 2,STPF no steep fork,50,0.4453125,0.0078125,0.0187231137571875,0.0187269067515484,128,unstructured
+unstructured,Random 2,STPF no steep fork,100,0.625,0.0234375,0.0101088048936406,0.010110852770957,128,unstructured
+unstructured,Random 2,STPF no steep fork,200,0.8515625,0.03125,0.0052705988911953,0.005271666627691,128,unstructured
+unstructured,Random 2,STPF no steep fork,500,0.9921875,0.1171875,0.001975010147914,0.0019754102524293,128,unstructured
+unstructured,Random 2,STPF single spark,25,0.265625,0.0,0.0351899293593906,0.0351970582592815,128,unstructured
+unstructured,Random 2,STPF single spark,50,0.46875,0.0078125,0.0172491778385078,0.0172526722377364,128,unstructured
+unstructured,Random 2,STPF single spark,100,0.671875,0.015625,0.009807083683289,0.0098090704368595,128,unstructured
+unstructured,Random 2,STPF single spark,200,0.8984375,0.03125,0.0052352521219062,0.0052363126977289,128,unstructured
+unstructured,Random 2,STPF single spark,500,1.0,0.03125,0.0023609744038125,0.0023614526983267,128,unstructured
+unstructured,Random 3,STPF,25,0.1953125,0.0,0.0371270851982343,0.0371326604247208,128,unstructured
+unstructured,Random 3,STPF,50,0.359375,0.0,0.0206259399445703,0.0206290372598072,128,unstructured
+unstructured,Random 3,STPF,100,0.6875,0.0078125,0.0087303307123359,0.0087316417113212,128,unstructured
+unstructured,Random 3,STPF,200,0.8671875,0.015625,0.0047722468646562,0.0047729634939574,128,unstructured
+unstructured,Random 3,STPF,500,0.9921875,0.046875,0.0016612519436015,0.0016615014071882,128,unstructured
+unstructured,Random 3,STPF no steep fork,25,0.2109375,0.0,0.0351147358516875,0.0351200088916889,128,unstructured
+unstructured,Random 3,STPF no steep fork,50,0.375,0.0,0.0187794804878281,0.0187823005276039,128,unstructured
+unstructured,Random 3,STPF no steep fork,100,0.6484375,0.015625,0.0089731891442812,0.0089745366123498,128,unstructured
+unstructured,Random 3,STPF no steep fork,200,0.84375,0.03125,0.0048834998714687,0.0048842332071907,128,unstructured
+unstructured,Random 3,STPF no steep fork,500,1.0,0.078125,0.0017175125715781,0.0017177704835991,128,unstructured
+unstructured,Random 3,STPF single spark,25,0.1953125,0.0,0.0371270851982343,0.0371326604247208,128,unstructured
+unstructured,Random 3,STPF single spark,50,0.3671875,0.0,0.0205491452862968,0.0205522310695859,128,unstructured
+unstructured,Random 3,STPF single spark,100,0.6171875,0.015625,0.0096028022766093,0.0096042442911739,128,unstructured
+unstructured,Random 3,STPF single spark,200,0.859375,0.03125,0.004916737772039,0.0049174760989642,128,unstructured
+unstructured,Random 3,STPF single spark,500,1.0,0.0703125,0.0017212202957265,0.0017214787645217,128,unstructured
+unstructured,Random 4,STPF,25,0.25,0.0,0.0366524618974062,0.0366589815688251,128,unstructured
+unstructured,Random 4,STPF,50,0.3984375,0.0078125,0.0222354371038828,0.0222393923018768,128,unstructured
+unstructured,Random 4,STPF,100,0.734375,0.0078125,0.0079128435321093,0.0079142510539277,128,unstructured
+unstructured,Random 4,STPF,200,0.9296875,0.0234375,0.0037906354143437,0.0037913096854865,128,unstructured
+unstructured,Random 4,STPF,500,1.0,0.0234375,0.001801203029039,0.0018015234236674,128,unstructured
+unstructured,Random 4,STPF no steep fork,25,0.2578125,0.0,0.0409230023015468,0.0409302816087112,128,unstructured
+unstructured,Random 4,STPF no steep fork,50,0.3984375,0.0078125,0.0209183345141484,0.0209220554283954,128,unstructured
+unstructured,Random 4,STPF no steep fork,100,0.640625,0.015625,0.0103148870427343,0.010316721835563,128,unstructured
+unstructured,Random 4,STPF no steep fork,200,0.8671875,0.015625,0.0043777576360078,0.004378536343354,128,unstructured
+unstructured,Random 4,STPF no steep fork,500,0.984375,0.0390625,0.0021173637039296,0.0021177403366279,128,unstructured
+unstructured,Random 4,STPF single spark,25,0.25,0.0,0.0366524618974062,0.0366589815688251,128,unstructured
+unstructured,Random 4,STPF single spark,50,0.3984375,0.0,0.0225032196652578,0.0225072224959134,128,unstructured
+unstructured,Random 4,STPF single spark,100,0.65625,0.0,0.009244644160375,0.0092462885804,128,unstructured
+unstructured,Random 4,STPF single spark,200,0.8828125,0.015625,0.0042168077404453,0.0042175578183249,128,unstructured
+unstructured,Random 4,STPF single spark,500,0.9921875,0.046875,0.0021496463041875,0.0021500286792544,128,unstructured
+stress,Rotated narrow quadratic,STPF,25,0.53125,0.0078125,0.2237553821043593,0.0007406722078444,128,stress
+stress,Rotated narrow quadratic,STPF,50,0.7578125,0.0625,0.1211685083159687,0.0004010904485584,128,stress
+stress,Rotated narrow quadratic,STPF,100,0.875,0.1875,0.0436597592086718,0.0001445219772723,128,stress
+stress,Rotated narrow quadratic,STPF,200,0.984375,0.2890625,0.0151299357212499,5.008291997185005e-05,128,stress
+stress,Rotated narrow quadratic,STPF,500,1.0,0.453125,0.0048219212328046,1.596146207507945e-05,128,stress
+stress,Rotated narrow quadratic,STPF no steep fork,25,0.53125,0.0078125,0.2237553821043593,0.0007406722078444,128,stress
+stress,Rotated narrow quadratic,STPF no steep fork,50,0.75,0.0625,0.1220608254264687,0.0004040441852602,128,stress
+stress,Rotated narrow quadratic,STPF no steep fork,100,0.8828125,0.171875,0.0469784868895625,0.0001555075872519,128,stress
+stress,Rotated narrow quadratic,STPF no steep fork,200,1.0,0.2265625,0.0105738904198125,3.5001557008784805e-05,128,stress
+stress,Rotated narrow quadratic,STPF no steep fork,500,1.0,0.3671875,0.0033026578924062,1.0932415971038618e-05,128,stress
+stress,Rotated narrow quadratic,STPF single spark,25,0.53125,0.0078125,0.2237553821043593,0.0007406722078444,128,stress
+stress,Rotated narrow quadratic,STPF single spark,50,0.765625,0.0703125,0.1191751709014062,0.0003944921285094,128,stress
+stress,Rotated narrow quadratic,STPF single spark,100,0.890625,0.171875,0.0468674165906015,0.000155139923767,128,stress
+stress,Rotated narrow quadratic,STPF single spark,200,0.9921875,0.25,0.0136775584128437,4.527527915658349e-05,128,stress
+stress,Rotated narrow quadratic,STPF single spark,500,1.0,0.4296875,0.0030475206615234,1.0087863968203828e-05,128,stress
+stress,Noisy quadratic,STPF,25,0.578125,0.0078125,0.1970076576909531,0.0593524077482076,128,stress
+stress,Noisy quadratic,STPF,50,0.8515625,0.0625,0.1412958278767031,0.0425681300288042,128,stress
+stress,Noisy quadratic,STPF,100,0.953125,0.140625,0.1053551124471718,0.0317402869797682,128,stress
+stress,Noisy quadratic,STPF,200,1.0,0.28125,0.0712713671623515,0.021471892484646,128,stress
+stress,Noisy quadratic,STPF,500,1.0,0.5859375,0.0318729539508046,0.0096023503918592,128,stress
+stress,Noisy quadratic,STPF no steep fork,25,0.5859375,0.015625,0.1910683347082422,0.0575630706049217,128,stress
+stress,Noisy quadratic,STPF no steep fork,50,0.8671875,0.0859375,0.1404391622320859,0.0423100427582933,128,stress
+stress,Noisy quadratic,STPF no steep fork,100,0.96875,0.15625,0.1038059353326093,0.0312735670925548,128,stress
+stress,Noisy quadratic,STPF no steep fork,200,0.9921875,0.25,0.0782745783839453,0.0235817467555034,128,stress
+stress,Noisy quadratic,STPF no steep fork,500,1.0,0.328125,0.0578744065778984,0.0174357962409027,128,stress
+stress,Noisy quadratic,STPF single spark,25,0.578125,0.0078125,0.1970076576909531,0.0593524077482076,128,stress
+stress,Noisy quadratic,STPF single spark,50,0.8671875,0.0625,0.1388270390166875,0.0418243591278083,128,stress
+stress,Noisy quadratic,STPF single spark,100,0.96875,0.109375,0.1108742929336796,0.0334030479836325,128,stress
+stress,Noisy quadratic,STPF single spark,200,0.984375,0.1640625,0.0901537530796171,0.0271605803323978,128,stress
+stress,Noisy quadratic,STPF single spark,500,1.0,0.2421875,0.0706348100380703,0.021280117208303,128,stress
+stress,Needle plus broad decoy,STPF,25,0.625,0.0,0.3583229808497032,0.2850277682996974,128,stress
+stress,Needle plus broad decoy,STPF,50,0.9765625,0.0078125,0.2673244487224454,0.2126430485999587,128,stress
+stress,Needle plus broad decoy,STPF,100,1.0,0.03125,0.251370870928836,0.1999527861330493,128,stress
+stress,Needle plus broad decoy,STPF,200,1.0,0.0546875,0.2407959808715782,0.1915409971211156,128,stress
+stress,Needle plus broad decoy,STPF,500,1.0,0.2265625,0.1969853365924532,0.1566918503065868,128,stress
+stress,Needle plus broad decoy,STPF no steep fork,25,0.5859375,0.0,0.3700438863175703,0.294351154480611,128,stress
+stress,Needle plus broad decoy,STPF no steep fork,50,0.984375,0.0234375,0.2659110413201485,0.2115187546553737,128,stress
+stress,Needle plus broad decoy,STPF no steep fork,100,0.984375,0.0234375,0.2568293136176329,0.2042947006100114,128,stress
+stress,Needle plus broad decoy,STPF no steep fork,200,1.0,0.03125,0.2474796108389766,0.1968574859749176,128,stress
+stress,Needle plus broad decoy,STPF no steep fork,500,1.0,0.1328125,0.2207340659267657,0.1755827606971539,128,stress
+stress,Needle plus broad decoy,STPF single spark,25,0.625,0.0,0.3583229808497032,0.2850277682996974,128,stress
+stress,Needle plus broad decoy,STPF single spark,50,0.984375,0.0078125,0.2653120521652579,0.2110422891447069,128,stress
+stress,Needle plus broad decoy,STPF single spark,100,1.0,0.0390625,0.2495163374190391,0.1984775987301064,128,stress
+stress,Needle plus broad decoy,STPF single spark,200,1.0,0.0703125,0.2372362054944766,0.1887093762494164,128,stress
+stress,Needle plus broad decoy,STPF single spark,500,1.0,0.234375,0.1886799559093672,0.1500853409630726,128,stress
+stress,Rippled valley,STPF,25,0.484375,0.0078125,0.1539087244028906,0.0062678724638988,128,stress
+stress,Rippled valley,STPF,50,0.890625,0.125,0.0769085611597031,0.00313207100248,128,stress
+stress,Rippled valley,STPF,100,1.0,0.453125,0.0344605053480468,0.0014033905706192,128,stress
+stress,Rippled valley,STPF,200,1.0,0.71875,0.0109956533596562,0.0004477936724051,128,stress
+stress,Rippled valley,STPF,500,1.0,0.890625,0.0014391389672421,5.860837024994323e-05,128,stress
+stress,Rippled valley,STPF no steep fork,25,0.484375,0.0078125,0.1535137040995781,0.0062517854169076,128,stress
+stress,Rippled valley,STPF no steep fork,50,0.890625,0.140625,0.0753499494438046,0.0030685971513783,128,stress
+stress,Rippled valley,STPF no steep fork,100,0.9921875,0.390625,0.0416383139349062,0.0016957040113761,128,stress
+stress,Rippled valley,STPF no steep fork,200,1.0,0.5859375,0.0166142028236328,0.0006766068966648,128,stress
+stress,Rippled valley,STPF no steep fork,500,1.0,0.828125,0.002667489115039,0.0001086324484642,128,stress
+stress,Rippled valley,STPF single spark,25,0.484375,0.0078125,0.1539087244028906,0.0062678724638988,128,stress
+stress,Rippled valley,STPF single spark,50,0.8828125,0.15625,0.0725204441364687,0.0029533666569986,128,stress
+stress,Rippled valley,STPF single spark,100,0.9921875,0.3359375,0.0331463476625312,0.0013498720140707,128,stress
+stress,Rippled valley,STPF single spark,200,1.0,0.453125,0.0175142601433828,0.0007132613781588,128,stress
+stress,Rippled valley,STPF single spark,500,1.0,0.59375,0.0039319508068281,0.0001601271551507,128,stress
+stress,Step bowl,STPF,25,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF,50,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF,100,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF,200,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF,500,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF no steep fork,25,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF no steep fork,50,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF no steep fork,100,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF no steep fork,200,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF no steep fork,500,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF single spark,25,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF single spark,50,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF single spark,100,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF single spark,200,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,STPF single spark,500,1.0,1.0,0.0,0.0,128,stress
+stress,Periodic grating,STPF,25,0.1796875,0.0,0.024573799659914,0.0227338846757101,128,stress
+stress,Periodic grating,STPF,50,0.2890625,0.0,0.017088200737375,0.015808755270052,128,stress
+stress,Periodic grating,STPF,100,0.640625,0.0,0.0083672230947734,0.007740743699592,128,stress
+stress,Periodic grating,STPF,200,0.8515625,0.015625,0.0047423981152578,0.0043873203709089,128,stress
+stress,Periodic grating,STPF,500,0.984375,0.0703125,0.0020824811534375,0.0019265594672693,128,stress
+stress,Periodic grating,STPF no steep fork,25,0.1953125,0.0,0.0241279326374765,0.0223214010708514,128,stress
+stress,Periodic grating,STPF no steep fork,50,0.3359375,0.0,0.0159333502389453,0.0147403719344535,128,stress
+stress,Periodic grating,STPF no steep fork,100,0.65625,0.0,0.0079237816624843,0.0073305040735835,128,stress
+stress,Periodic grating,STPF no steep fork,200,0.8828125,0.0234375,0.0044439375714375,0.0041112064741016,128,stress
+stress,Periodic grating,STPF no steep fork,500,0.9921875,0.0390625,0.002350748553914,0.0021747408730385,128,stress
+stress,Periodic grating,STPF single spark,25,0.1796875,0.0,0.024573799659914,0.0227338846757101,128,stress
+stress,Periodic grating,STPF single spark,50,0.296875,0.0,0.0168596263725234,0.0155972949618264,128,stress
+stress,Periodic grating,STPF single spark,100,0.703125,0.0,0.0075042103912265,0.0069423473771824,128,stress
+stress,Periodic grating,STPF single spark,200,0.9453125,0.0078125,0.0036735711059921,0.0033985196846819,128,stress
+stress,Periodic grating,STPF single spark,500,1.0,0.09375,0.0014986953838828,0.001386483510598,128,stress
+unstructured,Permuted quadratic,STPF,25,0.1875,0.0,0.0570644258234296,0.0186824301188346,128,unstructured
+unstructured,Permuted quadratic,STPF,50,0.3671875,0.0,0.0239757422707812,0.0078494635327978,128,unstructured
+unstructured,Permuted quadratic,STPF,100,0.671875,0.0,0.0119925581569218,0.003926266259228,128,unstructured
+unstructured,Permuted quadratic,STPF,200,0.859375,0.0,0.0065643174161718,0.0021491042735617,128,unstructured
+unstructured,Permuted quadratic,STPF,500,1.0,0.015625,0.0026688284354687,0.0008737527807443,128,unstructured
+unstructured,Permuted quadratic,STPF no steep fork,25,0.21875,0.0,0.0510228229257812,0.0167044583384768,128,unstructured
+unstructured,Permuted quadratic,STPF no steep fork,50,0.4375,0.0,0.0208820528513437,0.0068366147122935,128,unstructured
+unstructured,Permuted quadratic,STPF no steep fork,100,0.703125,0.0,0.0108873775631093,0.0035644390978283,128,unstructured
+unstructured,Permuted quadratic,STPF no steep fork,200,0.890625,0.0234375,0.0059830948368828,0.0019588167158694,128,unstructured
+unstructured,Permuted quadratic,STPF no steep fork,500,0.9921875,0.0625,0.002638219314,0.0008637316026708,128,unstructured
+unstructured,Permuted quadratic,STPF single spark,25,0.1875,0.0,0.0570644258234296,0.0186824301188346,128,unstructured
+unstructured,Permuted quadratic,STPF single spark,50,0.375,0.0,0.0244175339247031,0.0079941025365621,128,unstructured
+unstructured,Permuted quadratic,STPF single spark,100,0.578125,0.0,0.0134299114882109,0.0043968440803555,128,unstructured
+unstructured,Permuted quadratic,STPF single spark,200,0.859375,0.0234375,0.0061388825115859,0.0020098203368472,128,unstructured
+unstructured,Permuted quadratic,STPF single spark,500,0.9921875,0.09375,0.0024560312719687,0.0008040847155845,128,unstructured
+unstructured,New iid,STPF,25,0.25,0.0,0.0380470913454531,0.0380502761232766,128,unstructured
+unstructured,New iid,STPF,50,0.3671875,0.0,0.0193118681904921,0.0193134847137892,128,unstructured
+unstructured,New iid,STPF,100,0.5546875,0.03125,0.009959757572914,0.0099605912664744,128,unstructured
+unstructured,New iid,STPF,200,0.8359375,0.046875,0.0045258556289921,0.0045262344712145,128,unstructured
+unstructured,New iid,STPF,500,1.0,0.0703125,0.0017205176527421,0.0017206616707543,128,unstructured
+unstructured,New iid,STPF no steep fork,25,0.2109375,0.0,0.0388165272012031,0.038819776385586,128,unstructured
+unstructured,New iid,STPF no steep fork,50,0.3828125,0.0,0.0190303694541093,0.019031962414214,128,unstructured
+unstructured,New iid,STPF no steep fork,100,0.6328125,0.0078125,0.0084431187080312,0.0084438254495,128,unstructured
+unstructured,New iid,STPF no steep fork,200,0.859375,0.015625,0.0041316034876171,0.0041319493284869,128,unstructured
+unstructured,New iid,STPF no steep fork,500,1.0,0.0625,0.0016091847053671,0.0016093194041202,128,unstructured
+unstructured,New iid,STPF single spark,25,0.25,0.0,0.0380470913454531,0.0380502761232766,128,unstructured
+unstructured,New iid,STPF single spark,50,0.375,0.0,0.0187688776842109,0.0187704487558305,128,unstructured
+unstructured,New iid,STPF single spark,100,0.609375,0.0078125,0.0095715159918203,0.0095723171871493,128,unstructured
+unstructured,New iid,STPF single spark,200,0.84375,0.0234375,0.004438993458414,0.0044393650297333,128,unstructured
+unstructured,New iid,STPF single spark,500,0.9921875,0.046875,0.0017621107087421,0.0017622582083514,128,unstructured
+original,Sphere,Hill climbing,25,0.828125,0.015625,0.26171875,0.005234375,128,prior structured
+original,Sphere,Hill climbing,50,1.0,0.2578125,0.017421875,0.0003484375,128,prior structured
+original,Sphere,Hill climbing,100,1.0,1.0,0.0,0.0,128,prior structured
+original,Sphere,Hill climbing,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Sphere,Hill climbing,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Sphere,DE,25,0.1015625,0.0,1.5591406250000002,0.0311828125,128,prior structured
+original,Sphere,DE,50,0.3359375,0.0078125,0.7644531250000001,0.0152890625,128,prior structured
+original,Sphere,DE,100,0.7421875,0.046875,0.247265625,0.0049453125,128,prior structured
+original,Sphere,DE,200,1.0,0.28125,0.018203125,0.0003640625,128,prior structured
+original,Sphere,DE,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Sphere,PSO,25,0.2890625,0.0,0.826640625,0.0165328125,128,prior structured
+original,Sphere,PSO,50,0.7421875,0.0078125,0.2164062499999999,0.0043281249999999,128,prior structured
+original,Sphere,PSO,100,0.9921875,0.1171875,0.0490625,0.00098125,128,prior structured
+original,Sphere,PSO,200,1.0,0.3515625,0.0103124999999999,0.0002062499999999,128,prior structured
+original,Sphere,PSO,500,1.0,0.671875,0.003515625,7.031250000000001e-05,128,prior structured
+original,Sphere,Adaptive directional,25,0.671875,0.0,0.5184375,0.01036875,128,prior structured
+original,Sphere,Adaptive directional,50,1.0,0.234375,0.020078125,0.0004015625,128,prior structured
+original,Sphere,Adaptive directional,100,1.0,1.0,0.0,0.0,128,prior structured
+original,Sphere,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Sphere,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Sphere,Random exact,25,0.2243782951117253,0.0024999999999999,1.2228967665568855,0.0244579353311377,0,prior structured
+original,Sphere,Random exact,50,0.3987963727056968,0.005,0.6227422415168744,0.0124548448303374,0,prior structured
+original,Sphere,Random exact,100,0.6394842172375761,0.01,0.3137827572112277,0.0062756551442245,0,prior structured
+original,Sphere,Random exact,200,0.8713744556343423,0.02,0.157037998222722,0.0031407599644544,0,prior structured
+original,Sphere,Random exact,500,0.9945240301183856,0.05,0.0623099271335441,0.0012461985426708,0,prior structured
+original,Rosenbrock,Hill climbing,25,0.3203125,0.0,2.30401,0.0006384067608755,128,prior structured
+original,Rosenbrock,Hill climbing,50,0.7265625,0.0078125,1.0552675,0.0002923988639512,128,prior structured
+original,Rosenbrock,Hill climbing,100,0.921875,0.015625,0.2416885,6.696827376004434e-05,128,prior structured
+original,Rosenbrock,Hill climbing,200,1.0,0.015625,0.081977,2.2714602382931567e-05,128,prior structured
+original,Rosenbrock,Hill climbing,500,1.0,0.0390625,0.0532485,1.4754364089775562e-05,128,prior structured
+original,Rosenbrock,DE,25,0.1328125,0.0,5.760752999999999,0.0015962186201163,128,prior structured
+original,Rosenbrock,DE,50,0.3828125,0.0,1.8116375,0.0005019776946522,128,prior structured
+original,Rosenbrock,DE,100,0.7109375,0.0234375,0.5905615,0.0001636357716819,128,prior structured
+original,Rosenbrock,DE,200,0.96875,0.078125,0.1507955,4.178318093654753e-05,128,prior structured
+original,Rosenbrock,DE,500,1.0,0.6484375,0.0078715,2.1810750900526463e-06,128,prior structured
+original,Rosenbrock,PSO,25,0.3046875,0.0078125,2.6953855,0.0007468510667775,128,prior structured
+original,Rosenbrock,PSO,50,0.6484375,0.0078125,0.7500805,0.0002078361041839,128,prior structured
+original,Rosenbrock,PSO,100,0.9375,0.0390625,0.2107945,5.840800775838182e-05,128,prior structured
+original,Rosenbrock,PSO,200,1.0,0.1171875,0.085351,2.364948739262953e-05,128,prior structured
+original,Rosenbrock,PSO,500,1.0,0.359375,0.019619,5.436131892490995e-06,128,prior structured
+original,Rosenbrock,Adaptive directional,25,0.3203125,0.0,2.194289,0.0006080047104461,128,prior structured
+original,Rosenbrock,Adaptive directional,50,0.7578125,0.0,0.7093495,0.0001965501523967,128,prior structured
+original,Rosenbrock,Adaptive directional,100,0.9140625,0.0,0.35434,9.818232197284566e-05,128,prior structured
+original,Rosenbrock,Adaptive directional,200,0.9921875,0.0078125,0.0899095,2.4912579661956223e-05,128,prior structured
+original,Rosenbrock,Adaptive directional,500,1.0,0.0234375,0.0599015,1.6597811027985595e-05,128,prior structured
+original,Rosenbrock,Random exact,25,0.2243782951117253,0.0024999999999999,3.5532727921407954,0.0009845588229816,0,prior structured
+original,Rosenbrock,Random exact,50,0.3987963727056968,0.005,1.493813343572403,0.0004139133675734,0,prior structured
+original,Rosenbrock,Random exact,100,0.6394842172375761,0.01,0.6701715869363885,0.0001856945378044,0,prior structured
+original,Rosenbrock,Random exact,200,0.8713744556343423,0.02,0.2983465773275532,8.266738080563958e-05,0,prior structured
+original,Rosenbrock,Random exact,500,0.9945240301183856,0.05,0.1037796291079718,2.875578528899192e-05,0,prior structured
+original,Rastrigin,Hill climbing,25,0.46875,0.0078125,8.13662603635075,0.1009651215206159,128,prior structured
+original,Rastrigin,Hill climbing,50,0.703125,0.0234375,5.4902015127199375,0.0681263782344172,128,prior structured
+original,Rastrigin,Hill climbing,100,0.90625,0.140625,2.823695921826133,0.0350384545892571,128,prior structured
+original,Rastrigin,Hill climbing,200,1.0,0.1953125,1.8009302504575238,0.0223472408311821,128,prior structured
+original,Rastrigin,Hill climbing,500,1.0,0.2578125,1.1281575138440938,0.0139989917160738,128,prior structured
+original,Rastrigin,DE,25,0.140625,0.0,13.212569561344882,0.163951088006384,128,prior structured
+original,Rastrigin,DE,50,0.2890625,0.0,9.176295153549969,0.1138660854201845,128,prior structured
+original,Rastrigin,DE,100,0.625,0.0,5.633742089640961,0.0699075331906882,128,prior structured
+original,Rastrigin,DE,200,0.9609375,0.046875,2.920669108157265,0.0362417677928409,128,prior structured
+original,Rastrigin,DE,500,1.0,0.34375,1.0063182264688593,0.0124871220048608,128,prior structured
+original,Rastrigin,PSO,25,0.234375,0.0,9.273061909323072,0.1150668370845892,128,prior structured
+original,Rastrigin,PSO,50,0.609375,0.0,5.83953359360161,0.0724611425261145,128,prior structured
+original,Rastrigin,PSO,100,0.8984375,0.0390625,3.508123995577961,0.0435313315298652,128,prior structured
+original,Rastrigin,PSO,200,1.0,0.140625,1.754372477699086,0.0217695184234809,128,prior structured
+original,Rastrigin,PSO,500,1.0,0.3984375,0.8154380129443749,0.0101185427106569,128,prior structured
+original,Rastrigin,Adaptive directional,25,0.4375,0.0078125,8.561395710746094,0.1062359698552941,128,prior structured
+original,Rastrigin,Adaptive directional,50,0.671875,0.0078125,5.489062385820203,0.0681122431266532,128,prior structured
+original,Rastrigin,Adaptive directional,100,0.953125,0.0859375,2.829800157290992,0.0351142003434243,128,prior structured
+original,Rastrigin,Adaptive directional,200,0.9921875,0.1640625,1.975045358023633,0.0245077866047558,128,prior structured
+original,Rastrigin,Adaptive directional,500,1.0,0.2734375,1.2235783930767266,0.0151830427741273,128,prior structured
+original,Rastrigin,Random exact,25,0.2243782951117253,0.0024999999999999,10.54423283331898,0.1308404422916294,0,prior structured
+original,Rastrigin,Random exact,50,0.3987963727056968,0.005,7.682020674680301,0.0953240504697991,0,prior structured
+original,Rastrigin,Random exact,100,0.6394842172375761,0.01,5.531904043530028,0.0686438532998985,0,prior structured
+original,Rastrigin,Random exact,200,0.8713744556343423,0.02,3.954463163770497,0.0490698296929418,0,prior structured
+original,Rastrigin,Random exact,500,0.9945240301183856,0.05,2.5308014891582054,0.0314040093222737,0,prior structured
+original,Ackley,Hill climbing,25,0.7421875,0.0078125,2.391424378097016,0.1672020101658374,128,prior structured
+original,Ackley,Hill climbing,50,1.0,0.25,0.6239971335564922,0.0436282142241059,128,prior structured
+original,Ackley,Hill climbing,100,1.0,0.9921875,0.0206057116570937,0.0014406963655297,128,prior structured
+original,Ackley,Hill climbing,200,1.0,0.9921875,0.0206057116570937,0.0014406963655297,128,prior structured
+original,Ackley,Hill climbing,500,1.0,0.9921875,0.0206057116570937,0.0014406963655297,128,prior structured
+original,Ackley,DE,25,0.15625,0.0,4.253806844713969,0.2974148218139975,128,prior structured
+original,Ackley,DE,50,0.359375,0.0,3.485309741428867,0.2436835553550757,128,prior structured
+original,Ackley,DE,100,0.8046875,0.0078125,2.462316697874133,0.1721586119637524,128,prior structured
+original,Ackley,DE,200,1.0,0.15625,0.8203744396083281,0.0573583913618614,128,prior structured
+original,Ackley,DE,500,1.0,0.9765625,0.0123847658364843,0.0008659097742163,128,prior structured
+original,Ackley,PSO,25,0.3046875,0.0,3.5815133373317503,0.2504098540277287,128,prior structured
+original,Ackley,PSO,50,0.8046875,0.0078125,2.2152113247572185,0.1548816637623607,128,prior structured
+original,Ackley,PSO,100,1.0,0.0703125,1.0865857586332108,0.0759711763102524,128,prior structured
+original,Ackley,PSO,200,1.0,0.296875,0.4507407034230859,0.031514587024439,128,prior structured
+original,Ackley,PSO,500,1.0,0.5625,0.2311822956143749,0.0161636491187045,128,prior structured
+original,Ackley,Adaptive directional,25,0.609375,0.0234375,2.785844243794914,0.1947787945283462,128,prior structured
+original,Ackley,Adaptive directional,50,1.0,0.2421875,0.7958281662398203,0.055642181438234,128,prior structured
+original,Ackley,Adaptive directional,100,1.0,1.0,0.0,0.0,128,prior structured
+original,Ackley,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Ackley,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Ackley,Random exact,25,0.2243782951117253,0.0024999999999999,4.031126413259246,0.2818456003471437,0,prior structured
+original,Ackley,Random exact,50,0.3987963727056968,0.005,3.2997808113415257,0.2307118677120796,0,prior structured
+original,Ackley,Random exact,100,0.6394842172375761,0.01,2.709600798822295,0.1894480563381072,0,prior structured
+original,Ackley,Random exact,200,0.8713744556343423,0.02,2.1788822805743915,0.1523416339498329,0,prior structured
+original,Ackley,Random exact,500,0.9945240301183856,0.05,1.4859992318195046,0.1038971003811652,0,prior structured
+original,Himmelblau,Hill climbing,25,0.3359375,0.0,4.54857421875,0.0056799228321679,128,prior structured
+original,Himmelblau,Hill climbing,50,0.9921875,0.0703125,0.42574453125,0.0005316382601276,128,prior structured
+original,Himmelblau,Hill climbing,100,1.0,0.40625,0.025071875,3.130790186312415e-05,128,prior structured
+original,Himmelblau,Hill climbing,200,1.0,0.4140625,0.02457421875,3.068646557100119e-05,128,prior structured
+original,Himmelblau,Hill climbing,500,1.0,0.421875,0.0241078125,3.0104051965981718e-05,128,prior structured
+original,Himmelblau,DE,25,0.109375,0.0,14.3439328125,0.0179116416632181,128,prior structured
+original,Himmelblau,DE,50,0.203125,0.0078125,8.28676640625,0.0103479005622638,128,prior structured
+original,Himmelblau,DE,100,0.5,0.0078125,3.1150414062500005,0.0038898331555355,128,prior structured
+original,Himmelblau,DE,200,0.8671875,0.0390625,1.13896640625,0.0014222569501591,128,prior structured
+original,Himmelblau,DE,500,1.0,0.484375,0.062328125,7.783074942789618e-05,128,prior structured
+original,Himmelblau,PSO,25,0.296875,0.0,7.655109375,0.0095591340122739,128,prior structured
+original,Himmelblau,PSO,50,0.6015625,0.0,2.93983203125,0.0036710446557524,128,prior structured
+original,Himmelblau,PSO,100,0.875,0.015625,1.163675,0.0014531112132846,128,prior structured
+original,Himmelblau,PSO,200,1.0,0.140625,0.2489460937499999,0.0003108654567052,128,prior structured
+original,Himmelblau,PSO,500,1.0,0.265625,0.1071648437499999,0.0001338195253167,128,prior structured
+original,Himmelblau,Adaptive directional,25,0.359375,0.0,5.84716796875,0.0073015105947532,128,prior structured
+original,Himmelblau,Adaptive directional,50,0.9609375,0.0625,0.5925703125,0.000739957948528,128,prior structured
+original,Himmelblau,Adaptive directional,100,1.0,0.3828125,0.02468984375,3.0830849513284074e-05,128,prior structured
+original,Himmelblau,Adaptive directional,200,1.0,0.390625,0.0240671875,3.0053322472747183e-05,128,prior structured
+original,Himmelblau,Adaptive directional,500,1.0,0.40625,0.023478125,2.9317744820846537e-05,128,prior structured
+original,Himmelblau,Random exact,25,0.2224146958588436,0.0024999999999999,8.647134409228663,0.0107979014525788,0,prior structured
+original,Himmelblau,Random exact,50,0.3957445776432892,0.005,4.559732386111598,0.0056938563257231,0,prior structured
+original,Himmelblau,Random exact,100,0.6358054847604084,0.01,2.376267864001289,0.0029673074345914,0,prior structured
+original,Himmelblau,Random exact,200,0.8687223825546381,0.02,1.208124879117337,0.0015086169324713,0,prior structured
+original,Himmelblau,Random exact,500,0.9942327551246828,0.05,0.4832895560372313,0.0006034962280199,0,prior structured
+original,Gaussian mixture,Hill climbing,25,0.6015625,0.0,0.2018193733878438,0.2018193675756478,128,prior structured
+original,Gaussian mixture,Hill climbing,50,0.9296875,0.0546875,0.0696135379947188,0.0696135359899186,128,prior structured
+original,Gaussian mixture,Hill climbing,100,0.9609375,0.3203125,0.0463006647996485,0.0463006634662357,128,prior structured
+original,Gaussian mixture,Hill climbing,200,0.984375,0.3671875,0.0399938501967891,0.0399938490450062,128,prior structured
+original,Gaussian mixture,Hill climbing,500,1.0,0.5234375,0.0285937637245234,0.0285937629010517,128,prior structured
+original,Gaussian mixture,DE,25,0.15625,0.0,0.5286518194978906,0.5286518042732473,128,prior structured
+original,Gaussian mixture,DE,50,0.2890625,0.0,0.3496384061560704,0.3496383960868342,128,prior structured
+original,Gaussian mixture,DE,100,0.6484375,0.0,0.1831597933715313,0.1831597880967126,128,prior structured
+original,Gaussian mixture,DE,200,0.9765625,0.0234375,0.0798005284324844,0.079800526134309,128,prior structured
+original,Gaussian mixture,DE,500,1.0,0.328125,0.0271513961027422,0.0271513953208092,128,prior structured
+original,Gaussian mixture,PSO,25,0.2734375,0.0,0.3761269708624376,0.3761269600303573,128,prior structured
+original,Gaussian mixture,PSO,50,0.6171875,0.0078125,0.1816921212895235,0.1816921160569722,128,prior structured
+original,Gaussian mixture,PSO,100,0.9140625,0.0234375,0.0931424794564688,0.0931424767740586,128,prior structured
+original,Gaussian mixture,PSO,200,1.0,0.078125,0.0479639931267657,0.0479639917454507,128,prior structured
+original,Gaussian mixture,PSO,500,1.0,0.2109375,0.0390647994871875,0.0390647983621604,128,prior structured
+original,Gaussian mixture,Adaptive directional,25,0.6171875,0.0,0.2334415891971407,0.2334415824742565,128,prior structured
+original,Gaussian mixture,Adaptive directional,50,0.84375,0.03125,0.0906211803923282,0.0906211777825289,128,prior structured
+original,Gaussian mixture,Adaptive directional,100,0.8828125,0.2734375,0.0604434607498203,0.0604434590091092,128,prior structured
+original,Gaussian mixture,Adaptive directional,200,0.9609375,0.390625,0.0423059739872344,0.0423059727688647,128,prior structured
+original,Gaussian mixture,Adaptive directional,500,1.0,0.5703125,0.0256188447969766,0.0256188440591795,128,prior structured
+original,Gaussian mixture,Random exact,25,0.2341251014351132,0.0024999999999999,0.3946764725043893,0.3946764611381019,0,prior structured
+original,Gaussian mixture,Random exact,50,0.4138302124129678,0.005,0.2638983249202992,0.2638983173202915,0,prior structured
+original,Gaussian mixture,Random exact,100,0.6573332460174224,0.01,0.171116515467316,0.1711165105393315,0,prior structured
+original,Gaussian mixture,Random exact,200,0.8838561143197409,0.02,0.1114249851189147,0.1114249819099866,0,prior structured
+original,Gaussian mixture,Random exact,500,0.9957743907812728,0.05,0.0653096898563831,0.0653096879755294,0,prior structured
+unstructured,Random,Hill climbing,25,0.2265625,0.0,0.0367069040240156,0.0367138687030633,128,unstructured
+unstructured,Random,Hill climbing,50,0.4140625,0.0078125,0.0214029952021171,0.0214070561545784,128,unstructured
+unstructured,Random,Hill climbing,100,0.671875,0.03125,0.0082639658966562,0.0082655338815261,128,unstructured
+unstructured,Random,Hill climbing,200,0.8828125,0.046875,0.0039477091582187,0.0039484581869911,128,unstructured
+unstructured,Random,Hill climbing,500,1.0,0.078125,0.0011477317905078,0.0011479495583573,128,unstructured
+unstructured,Random,DE,25,0.2109375,0.0,0.0381405601079921,0.0381477968054723,128,unstructured
+unstructured,Random,DE,50,0.3203125,0.0,0.0229723683573906,0.0229767270789126,128,unstructured
+unstructured,Random,DE,100,0.59375,0.0,0.0112220726513359,0.0112242019002155,128,unstructured
+unstructured,Random,DE,200,0.8359375,0.0078125,0.0056407102501406,0.0056417805048389,128,unstructured
+unstructured,Random,DE,500,0.984375,0.03125,0.0019759297683984,0.001976304676526,128,unstructured
+unstructured,Random,PSO,25,0.25,0.0,0.038145662048789,0.038152899714299,128,unstructured
+unstructured,Random,PSO,50,0.4140625,0.015625,0.0184110928596484,0.0184145861358071,128,unstructured
+unstructured,Random,PSO,100,0.6171875,0.015625,0.0095283978290625,0.0095302057241842,128,unstructured
+unstructured,Random,PSO,200,0.9375,0.0390625,0.003481234652914,0.0034818951739438,128,unstructured
+unstructured,Random,PSO,500,1.0,0.109375,0.001284234262289,0.0012844779297869,128,unstructured
+unstructured,Random,Adaptive directional,25,0.2421875,0.0,0.0345063514695703,0.0345128986211071,128,unstructured
+unstructured,Random,Adaptive directional,50,0.40625,0.0078125,0.0165060617277499,0.0165091935479166,128,unstructured
+unstructured,Random,Adaptive directional,100,0.609375,0.03125,0.0092787837686093,0.0092805443025639,128,unstructured
+unstructured,Random,Adaptive directional,200,0.8671875,0.03125,0.0042344892180625,0.0042352926597887,128,unstructured
+unstructured,Random,Adaptive directional,500,0.9921875,0.078125,0.001505344652914,0.0015056302733618,128,unstructured
+unstructured,Random,Random exact,25,0.2224146958588436,0.0024999999999999,0.0369239335163374,0.0369309393740353,0,unstructured
+unstructured,Random,Random exact,50,0.3957445776432892,0.005,0.0185684476734935,0.0185719708057733,0,unstructured
+unstructured,Random,Random exact,100,0.6358054847604084,0.01,0.0090064878194244,0.0090081966886052,0,unstructured
+unstructured,Random,Random exact,200,0.8687223825546381,0.02,0.0041663876325445,0.0041671781528409,0,unstructured
+unstructured,Random,Random exact,500,0.9942327551246828,0.05,0.0013872203903481,0.0013874835981845,0,unstructured
+original,Symmetry,Hill climbing,25,0.4296875,0.0078125,2.14002734375,0.0024263348568594,128,prior structured
+original,Symmetry,Hill climbing,50,0.9765625,0.25,0.2517890625,0.000285475127551,128,prior structured
+original,Symmetry,Hill climbing,100,1.0,0.9921875,0.00118828125,1.3472576530612246e-06,128,prior structured
+original,Symmetry,Hill climbing,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Symmetry,Hill climbing,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Symmetry,DE,25,0.1015625,0.0,7.95500078125,0.0090192752621882,128,prior structured
+original,Symmetry,DE,50,0.25,0.0,3.71313125,0.0042098993764172,128,prior structured
+original,Symmetry,DE,100,0.5390625,0.0390625,1.45610546875,0.0016509132298752,128,prior structured
+original,Symmetry,DE,200,0.9453125,0.1171875,0.4056828124999999,0.0004599578373015,128,prior structured
+original,Symmetry,DE,500,1.0,0.8203125,0.02733046875,3.0986926020408165e-05,128,prior structured
+original,Symmetry,PSO,25,0.3828125,0.015625,2.58929609375,0.0029357098568594,128,prior structured
+original,Symmetry,PSO,50,0.671875,0.046875,1.1872703125,0.0013461114654195,128,prior structured
+original,Symmetry,PSO,100,0.9453125,0.078125,0.4772804687499999,0.0005411343183106,128,prior structured
+original,Symmetry,PSO,200,1.0,0.25,0.1697648437499999,0.0001924771471088,128,prior structured
+original,Symmetry,PSO,500,1.0,0.53125,0.072296875,8.196924603174603e-05,128,prior structured
+original,Symmetry,Adaptive directional,25,0.3515625,0.0078125,2.4612507812500004,0.0027905337655895,128,prior structured
+original,Symmetry,Adaptive directional,50,0.9765625,0.15625,0.2950429687499999,0.000334515837585,128,prior structured
+original,Symmetry,Adaptive directional,100,1.0,1.0,0.0,0.0,128,prior structured
+original,Symmetry,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Symmetry,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Symmetry,Random exact,25,0.2302405727668033,0.0099640515858255,4.337081140274795,0.0049173255558671,0,prior structured
+original,Symmetry,Random exact,50,0.4078614123553844,0.019853455286631,2.347403747388129,0.0026614554959049,0,prior structured
+original,Symmetry,Random exact,100,0.6503011219236106,0.0394098131419822,1.2199912719289356,0.0013832100588763,0,prior structured
+original,Symmetry,Random exact,200,0.8790150312864797,0.0776431368977395,0.6215640276918419,0.000704721119832,0,prior structured
+original,Symmetry,Random exact,500,0.9953126754621132,0.1855194770048736,0.2525514249803577,0.0002863394841047,0,prior structured
+original,Vertical,Hill climbing,25,0.15625,0.0078125,0.0558647484375,0.0022345877029122,128,prior structured
+original,Vertical,Hill climbing,50,0.53125,0.1484375,0.006719594140625,0.0002687834968415,128,prior structured
+original,Vertical,Hill climbing,100,0.9765625,0.921875,0.0002343771874999,9.375078124921872e-06,128,prior structured
+original,Vertical,Hill climbing,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Vertical,Hill climbing,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Vertical,DE,25,0.1484375,0.0,0.10016750046875,0.0040066960120539,128,prior structured
+original,Vertical,DE,50,0.3515625,0.0078125,0.018527046328125,0.0007410811120438,128,prior structured
+original,Vertical,DE,100,0.84375,0.015625,0.001569135390625,6.276535285964714e-05,128,prior structured
+original,Vertical,DE,200,1.0,0.15625,2.0375e-07,8.149991850008148e-09,128,prior structured
+original,Vertical,DE,500,1.0,0.984375,1.5625e-10,6.24999375000625e-12,128,prior structured
+original,Vertical,PSO,25,0.2734375,0.0,0.06000758984375,0.0024003011934488,128,prior structured
+original,Vertical,PSO,50,0.65625,0.0078125,0.00437905140625,0.0001751618810881,128,prior structured
+original,Vertical,PSO,100,0.9375,0.0390625,0.0006276628125,2.510648739351261e-05,128,prior structured
+original,Vertical,PSO,200,1.0,0.171875,8.575e-07,3.42999657000343e-08,128,prior structured
+original,Vertical,PSO,500,1.0,0.4921875,1.71328125e-07,6.853118146881852e-09,128,prior structured
+original,Vertical,Adaptive directional,25,0.2265625,0.015625,0.1090660257812499,0.0043626366686133,128,prior structured
+original,Vertical,Adaptive directional,50,0.6015625,0.21875,0.007422151484375,0.0002968857624892,128,prior structured
+original,Vertical,Adaptive directional,100,1.0,0.9609375,1.25e-09,4.9999950000050004e-11,128,prior structured
+original,Vertical,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Vertical,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Vertical,Random exact,25,0.2224146958588436,0.0024999999999999,0.0718775225844399,0.0028750980282795,0,prior structured
+original,Vertical,Random exact,50,0.3957445776432892,0.005,0.0195323679841283,0.0007812939380711,0,prior structured
+original,Vertical,Random exact,100,0.6358054847604084,0.01,0.0053962206330779,0.0002158486094745,0,prior structured
+original,Vertical,Random exact,200,0.8687223825546381,0.02,0.0013824613961766,5.529840054866729e-05,0,prior structured
+original,Vertical,Random exact,500,0.9942327551246828,0.05,5.935973315076411e-05,2.3743869516436128e-06,0,prior structured
+original,Horizontal,Hill climbing,25,0.2265625,0.015625,0.0543025325,0.0021720991279008,128,prior structured
+original,Horizontal,Hill climbing,50,0.578125,0.1640625,0.00789119640625,0.0003156475406024,128,prior structured
+original,Horizontal,Hill climbing,100,1.0,0.9296875,2.5e-09,9.99999000001e-11,128,prior structured
+original,Horizontal,Hill climbing,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Horizontal,Hill climbing,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Horizontal,DE,25,0.1640625,0.0078125,0.12383892875,0.0049535521964478,128,prior structured
+original,Horizontal,DE,50,0.4296875,0.015625,0.0245420153125,0.0009816796308203,128,prior structured
+original,Horizontal,DE,100,0.875,0.03125,0.0023501496875,9.40058934941065e-05,128,prior structured
+original,Horizontal,DE,200,1.0,0.234375,3.240625e-07,1.2962487037512964e-08,128,prior structured
+original,Horizontal,DE,500,1.0,0.9921875,7.8125e-11,3.124996875003125e-12,128,prior structured
+original,Horizontal,PSO,25,0.3203125,0.0078125,0.039537666015625,0.0015815050591199,128,prior structured
+original,Horizontal,PSO,50,0.6640625,0.0078125,0.0071141660156249,0.0002845663560586,128,prior structured
+original,Horizontal,PSO,100,0.9296875,0.03125,0.000940430546875,3.761718425781574e-05,128,prior structured
+original,Horizontal,PSO,200,1.0,0.1484375,1.249609375e-06,4.9984325015674994e-08,128,prior structured
+original,Horizontal,PSO,500,1.0,0.4765625,3.828124999999999e-08,1.5312484687515306e-09,128,prior structured
+original,Horizontal,Adaptive directional,25,0.2421875,0.015625,0.045471884921875,0.0018188735780014,128,prior structured
+original,Horizontal,Adaptive directional,50,0.6328125,0.1875,0.005078343515625,0.0002031335374914,128,prior structured
+original,Horizontal,Adaptive directional,100,1.0,0.984375,3.90625e-10,1.5624984375015625e-11,128,prior structured
+original,Horizontal,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Horizontal,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Horizontal,Random exact,25,0.2224146958588436,0.0024999999999999,0.0718775225844399,0.0028750980282795,0,prior structured
+original,Horizontal,Random exact,50,0.3957445776432892,0.005,0.0195323679841283,0.0007812939380711,0,prior structured
+original,Horizontal,Random exact,100,0.6358054847604084,0.01,0.0053962206330779,0.0002158486094745,0,prior structured
+original,Horizontal,Random exact,200,0.8687223825546381,0.02,0.0013824613961766,5.529840054866729e-05,0,prior structured
+original,Horizontal,Random exact,500,0.9942327551246828,0.05,5.935973315076411e-05,2.3743869516436128e-06,0,prior structured
+original,Diagonal sum,Hill climbing,25,0.359375,0.0078125,5.06312428125,0.0005165924895182,128,prior structured
+original,Diagonal sum,Hill climbing,50,0.59375,0.140625,0.828207953125,8.450237137731573e-05,128,prior structured
+original,Diagonal sum,Hill climbing,100,1.0,0.9453125,1.2499999999999997e-07,1.2753797379400724e-11,128,prior structured
+original,Diagonal sum,Hill climbing,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal sum,Hill climbing,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal sum,DE,25,0.4921875,0.0,6.3140086328125,0.0006442206940374,128,prior structured
+original,Diagonal sum,DE,50,0.9921875,0.0078125,0.0331540937499999,3.3827247518812483e-06,128,prior structured
+original,Diagonal sum,DE,100,1.0,0.03125,0.0009150859375,9.336656505291169e-08,128,prior structured
+original,Diagonal sum,DE,200,1.0,0.2265625,3.23203125e-05,3.297653734911301e-09,128,prior structured
+original,Diagonal sum,DE,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal sum,PSO,25,0.265625,0.0078125,7.204088859374999,0.0007350359169253,128,prior structured
+original,Diagonal sum,PSO,50,0.6640625,0.0078125,0.7977524609375,8.139498596572135e-05,128,prior structured
+original,Diagonal sum,PSO,100,0.9296875,0.0234375,0.0711380781249999,7.258245074929834e-06,128,prior structured
+original,Diagonal sum,PSO,200,0.9921875,0.0703125,0.00837878125,8.548902267905757e-07,128,prior structured
+original,Diagonal sum,PSO,500,1.0,0.2421875,0.00011203125,1.1430590901287904e-08,128,prior structured
+original,Diagonal sum,Adaptive directional,25,0.234375,0.015625,23.68001746875,0.0024160811578968,128,prior structured
+original,Diagonal sum,Adaptive directional,50,0.5546875,0.1328125,0.812556984375,8.290549710348508e-05,128,prior structured
+original,Diagonal sum,Adaptive directional,100,1.0,0.9453125,5.46875e-08,5.579786353487819e-12,128,prior structured
+original,Diagonal sum,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal sum,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal sum,Random exact,25,0.2224146958588436,0.0024999999999999,7.599961299174865,0.0007754269320077,0,prior structured
+original,Diagonal sum,Random exact,50,0.3957445776432892,0.005,2.006140828651328,0.0002046873091452,0,prior structured
+original,Diagonal sum,Random exact,100,0.6358054847604084,0.01,0.5453224457221675,5.563945583343821e-05,0,prior structured
+original,Diagonal sum,Random exact,200,0.8687223825546381,0.02,0.138539439270966,1.4135231500141542e-05,0,prior structured
+original,Diagonal sum,Random exact,500,0.9942327551246828,0.05,0.0059360278943606,6.056551760251672e-07,0,prior structured
+original,Diagonal difference,Hill climbing,25,0.6875,0.0,0.6963439296875,7.104823508488034e-05,128,prior structured
+original,Diagonal difference,Hill climbing,50,0.8046875,0.078125,0.1954422578125,1.994104764410579e-05,128,prior structured
+original,Diagonal difference,Hill climbing,100,1.0,0.875,1.71875e-07,1.7536471396676e-11,128,prior structured
+original,Diagonal difference,Hill climbing,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal difference,Hill climbing,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal difference,DE,25,0.6875,0.0,0.665940375,6.794614887609711e-05,128,prior structured
+original,Diagonal difference,DE,50,1.0,0.0,0.00183028125,1.8674428967853036e-07,128,prior structured
+original,Diagonal difference,DE,100,1.0,0.0,0.000773078125,7.887745411757625e-08,128,prior structured
+original,Diagonal difference,DE,200,1.0,0.171875,3.3765625e-05,3.445119517110621e-09,128,prior structured
+original,Diagonal difference,DE,500,1.0,0.9921875,7.8125e-09,7.971123362125455e-13,128,prior structured
+original,Diagonal difference,PSO,25,0.5,0.0,1.2516440859375,0.0001277057205053,128,prior structured
+original,Diagonal difference,PSO,50,0.875,0.0,0.1265714218749999,1.291413014893119e-05,128,prior structured
+original,Diagonal difference,PSO,100,0.9765625,0.0078125,0.0247365,2.5238744710043698e-06,128,prior structured
+original,Diagonal difference,PSO,200,1.0,0.0390625,0.000734859375,7.497798056882446e-08,128,prior structured
+original,Diagonal difference,PSO,500,1.0,0.1796875,0.0001671171874999,1.7051029983922558e-08,128,prior structured
+original,Diagonal difference,Adaptive directional,25,0.203125,0.015625,6.46132596875,0.0006592515376615,128,prior structured
+original,Diagonal difference,Adaptive directional,50,0.5859375,0.1875,0.7969579843749999,8.131392522091488e-05,128,prior structured
+original,Diagonal difference,Adaptive directional,100,1.0,0.9375,1.484375e-07,1.5145134388038367e-11,128,prior structured
+original,Diagonal difference,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal difference,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+original,Diagonal difference,Random exact,25,0.2224146958588436,0.0024999999999999,7.599961299174865,0.0007754269320077,0,prior structured
+original,Diagonal difference,Random exact,50,0.3957445776432892,0.005,2.006140828651328,0.0002046873091452,0,prior structured
+original,Diagonal difference,Random exact,100,0.6358054847604084,0.01,0.5453224457221675,5.563945583343821e-05,0,prior structured
+original,Diagonal difference,Random exact,200,0.8687223825546381,0.02,0.138539439270966,1.4135231500141542e-05,0,prior structured
+original,Diagonal difference,Random exact,500,0.9942327551246828,0.05,0.0059360278943606,6.056551760251672e-07,0,prior structured
+shifted,Sphere shifted,Hill climbing,25,0.7890625,0.0078125,0.2260937499999999,0.004521875,128,prior structured
+shifted,Sphere shifted,Hill climbing,50,1.0,0.21875,0.0165625,0.00033125,128,prior structured
+shifted,Sphere shifted,Hill climbing,100,1.0,1.0,0.0,0.0,128,prior structured
+shifted,Sphere shifted,Hill climbing,200,1.0,1.0,0.0,0.0,128,prior structured
+shifted,Sphere shifted,Hill climbing,500,1.0,1.0,0.0,0.0,128,prior structured
+shifted,Sphere shifted,DE,25,0.09375,0.0,1.7021093749999998,0.0340421874999999,128,prior structured
+shifted,Sphere shifted,DE,50,0.2734375,0.0078125,0.955625,0.0191124999999999,128,prior structured
+shifted,Sphere shifted,DE,100,0.84375,0.0234375,0.1978125,0.00395625,128,prior structured
+shifted,Sphere shifted,DE,200,1.0,0.25,0.015,0.0003,128,prior structured
+shifted,Sphere shifted,DE,500,1.0,1.0,0.0,0.0,128,prior structured
+shifted,Sphere shifted,PSO,25,0.4140625,0.0,0.652109375,0.0130421875,128,prior structured
+shifted,Sphere shifted,PSO,50,0.921875,0.0390625,0.1221875,0.00244375,128,prior structured
+shifted,Sphere shifted,PSO,100,1.0,0.125,0.03375,0.000675,128,prior structured
+shifted,Sphere shifted,PSO,200,1.0,0.359375,0.0096875,0.00019375,128,prior structured
+shifted,Sphere shifted,PSO,500,1.0,0.6953125,0.003125,6.25e-05,128,prior structured
+shifted,Sphere shifted,Adaptive directional,25,0.6796875,0.0078125,0.925078125,0.0185015625,128,prior structured
+shifted,Sphere shifted,Adaptive directional,50,0.9375,0.234375,0.2474999999999999,0.0049499999999999,128,prior structured
+shifted,Sphere shifted,Adaptive directional,100,0.9921875,0.96875,0.00375,7.500000000000001e-05,128,prior structured
+shifted,Sphere shifted,Adaptive directional,200,1.0,1.0,0.0,0.0,128,prior structured
+shifted,Sphere shifted,Adaptive directional,500,1.0,1.0,0.0,0.0,128,prior structured
+shifted,Sphere shifted,Random exact,25,0.2243782951117253,0.0024999999999999,1.2228967665568855,0.0244579353311377,0,prior structured
+shifted,Sphere shifted,Random exact,50,0.3987963727056968,0.005,0.6227422415168744,0.0124548448303374,0,prior structured
+shifted,Sphere shifted,Random exact,100,0.6394842172375761,0.01,0.3137827572112277,0.0062756551442245,0,prior structured
+shifted,Sphere shifted,Random exact,200,0.8713744556343423,0.02,0.157037998222722,0.0031407599644544,0,prior structured
+shifted,Sphere shifted,Random exact,500,0.9945240301183856,0.05,0.0623099271335441,0.0012461985426708,0,prior structured
+shifted,Rosenbrock shifted,Hill climbing,25,0.2890625,0.03125,1.820412,0.0005044089775561,128,prior structured
+shifted,Rosenbrock shifted,Hill climbing,50,0.765625,0.0625,0.6556155,0.0001816612635078,128,prior structured
+shifted,Rosenbrock shifted,Hill climbing,100,0.9375,0.078125,0.1974705,5.471612635078969e-05,128,prior structured
+shifted,Rosenbrock shifted,Hill climbing,200,1.0,0.0859375,0.076994,2.1333887503463567e-05,128,prior structured
+shifted,Rosenbrock shifted,Hill climbing,500,1.0,0.1640625,0.0496835,1.3766555832640622e-05,128,prior structured
+shifted,Rosenbrock shifted,DE,25,0.2109375,0.03125,4.3428355000000005,0.0012033348573011,128,prior structured
+shifted,Rosenbrock shifted,DE,50,0.4296875,0.03125,1.6071064999999998,0.0004453052091992,128,prior structured
+shifted,Rosenbrock shifted,DE,100,0.796875,0.0390625,0.5118615,0.0001418291770573,128,prior structured
+shifted,Rosenbrock shifted,DE,200,0.9765625,0.046875,0.153447,4.251787198669992e-05,128,prior structured
+shifted,Rosenbrock shifted,DE,500,1.0,0.4453125,0.0080295,2.224854530340815e-06,128,prior structured
+shifted,Rosenbrock shifted,PSO,25,0.28125,0.0,2.142907,0.0005937675256303,128,prior structured
+shifted,Rosenbrock shifted,PSO,50,0.6328125,0.015625,0.8879259999999999,0.0002460310335272,128,prior structured
+shifted,Rosenbrock shifted,PSO,100,0.8828125,0.046875,0.379369,0.0001051174840676,128,prior structured
+shifted,Rosenbrock shifted,PSO,200,0.9921875,0.1015625,0.1004105,2.7822249930728737e-05,128,prior structured
+shifted,Rosenbrock shifted,PSO,500,1.0,0.2265625,0.0240235,6.65655306178997e-06,128,prior structured
+shifted,Rosenbrock shifted,Adaptive directional,25,0.3984375,0.0078125,2.005198,0.0005556104183984,128,prior structured
+shifted,Rosenbrock shifted,Adaptive directional,50,0.7578125,0.0234375,0.8726309999999999,0.0002417930174563,128,prior structured
+shifted,Rosenbrock shifted,Adaptive directional,100,0.9765625,0.03125,0.128905,3.5717650318647833e-05,128,prior structured
+shifted,Rosenbrock shifted,Adaptive directional,200,1.0,0.03125,0.0732185,2.028775284012192e-05,128,prior structured
+shifted,Rosenbrock shifted,Adaptive directional,500,1.0,0.0546875,0.0499219999999999,1.3832640620670544e-05,128,prior structured
+shifted,Rosenbrock shifted,Random exact,25,0.2243782951117253,0.0024999999999999,3.5532727921407954,0.0009845588229816,0,prior structured
+shifted,Rosenbrock shifted,Random exact,50,0.3987963727056968,0.005,1.493813343572403,0.0004139133675734,0,prior structured
+shifted,Rosenbrock shifted,Random exact,100,0.6394842172375761,0.01,0.6701715869363885,0.0001856945378044,0,prior structured
+shifted,Rosenbrock shifted,Random exact,200,0.8713744556343423,0.02,0.2983465773275532,8.266738080563958e-05,0,prior structured
+shifted,Rosenbrock shifted,Random exact,500,0.9945240301183856,0.05,0.1037796291079718,2.875578528899192e-05,0,prior structured
+shifted,Rastrigin shifted,Hill climbing,25,0.546875,0.0078125,6.793148229543047,0.0842942803859008,128,prior structured
+shifted,Rastrigin shifted,Hill climbing,50,0.7890625,0.046875,4.215285355021868,0.0523062994676764,128,prior structured
+shifted,Rastrigin shifted,Hill climbing,100,0.96875,0.1875,2.591642088138953,0.0321589633341743,128,prior structured
+shifted,Rastrigin shifted,Hill climbing,200,0.9921875,0.21875,1.905154627834,0.0236405320406115,128,prior structured
+shifted,Rastrigin shifted,Hill climbing,500,1.0,0.3046875,1.1555847883470314,0.0143393291103201,128,prior structured
+shifted,Rastrigin shifted,DE,25,0.3359375,0.0,8.697888666960711,0.1079296728532382,128,prior structured
+shifted,Rastrigin shifted,DE,50,0.453125,0.0,7.024002496341359,0.0871588865502635,128,prior structured
+shifted,Rastrigin shifted,DE,100,0.78125,0.03125,4.515635896769258,0.0560332655111974,128,prior structured
+shifted,Rastrigin shifted,DE,200,0.984375,0.0625,2.7237532818271406,0.0337982942638951,128,prior structured
+shifted,Rastrigin shifted,DE,500,1.0,0.2890625,1.1340203041463592,0.0140717414446067,128,prior structured
+shifted,Rastrigin shifted,PSO,25,0.3828125,0.0,8.735336534899492,0.1083943529946427,128,prior structured
+shifted,Rastrigin shifted,PSO,50,0.65625,0.0078125,5.538089407962641,0.0687206057607832,128,prior structured
+shifted,Rastrigin shifted,PSO,100,0.9140625,0.0234375,3.2553894767503984,0.0403952194249363,128,prior structured
+shifted,Rastrigin shifted,PSO,200,0.9921875,0.109375,2.06522345291918,0.0256267814152522,128,prior structured
+shifted,Rastrigin shifted,PSO,500,1.0,0.296875,1.0678573594196017,0.0132507439298315,128,prior structured
+shifted,Rastrigin shifted,Adaptive directional,25,0.4296875,0.0078125,8.423139152124266,0.1045203828073074,128,prior structured
+shifted,Rastrigin shifted,Adaptive directional,50,0.6015625,0.015625,5.954743982930453,0.0738907560916214,128,prior structured
+shifted,Rastrigin shifted,Adaptive directional,100,0.921875,0.140625,3.18081207924193,0.0394698093140999,128,prior structured
+shifted,Rastrigin shifted,Adaptive directional,200,0.9921875,0.203125,2.081419835538289,0.0258277578066984,128,prior structured
+shifted,Rastrigin shifted,Adaptive directional,500,1.0,0.2890625,1.1781854808649688,0.0146197747958327,128,prior structured
+shifted,Rastrigin shifted,Random exact,25,0.2243782951117253,0.0024999999999999,10.54423283331898,0.1308404422916294,0,prior structured
+shifted,Rastrigin shifted,Random exact,50,0.3987963727056968,0.005,7.682020674680301,0.0953240504697991,0,prior structured
+shifted,Rastrigin shifted,Random exact,100,0.6394842172375761,0.01,5.531904043530028,0.0686438532998985,0,prior structured
+shifted,Rastrigin shifted,Random exact,200,0.8713744556343423,0.02,3.954463163770497,0.0490698296929418,0,prior structured
+shifted,Rastrigin shifted,Random exact,500,0.9945240301183856,0.05,2.5308014891582054,0.0314040093222737,0,prior structured
+shifted,Ackley shifted,Hill climbing,25,0.6328125,0.0078125,2.684959783872406,0.1877252223359606,128,prior structured
+shifted,Ackley shifted,Hill climbing,50,1.0,0.203125,0.8334635861810625,0.0582735495572705,128,prior structured
+shifted,Ackley shifted,Hill climbing,100,1.0,0.890625,0.2720025068210469,0.0190176893432926,128,prior structured
+shifted,Ackley shifted,Hill climbing,200,1.0,0.9296875,0.1689739485355781,0.0118142075156437,128,prior structured
+shifted,Ackley shifted,Hill climbing,500,1.0,0.9765625,0.0618171349712812,0.0043220890965893,128,prior structured
+shifted,Ackley shifted,DE,25,0.2109375,0.0,3.823373661862414,0.2673200824302127,128,prior structured
+shifted,Ackley shifted,DE,50,0.375,0.0,3.193100729134484,0.2232530810772005,128,prior structured
+shifted,Ackley shifted,DE,100,0.828125,0.03125,2.208954862653383,0.1544442286296135,128,prior structured
+shifted,Ackley shifted,DE,200,0.984375,0.28125,0.7818546225800311,0.0546651885588204,128,prior structured
+shifted,Ackley shifted,DE,500,1.0,0.9765625,0.0123847658364843,0.0008659097742163,128,prior structured
+shifted,Ackley shifted,PSO,25,0.4375,0.015625,3.195125718912625,0.2233946629580961,128,prior structured
+shifted,Ackley shifted,PSO,50,0.8515625,0.046875,2.0677632785845548,0.1445724898905476,128,prior structured
+shifted,Ackley shifted,PSO,100,0.9453125,0.0859375,1.2140263830273046,0.0848814846480967,128,prior structured
+shifted,Ackley shifted,PSO,200,0.96875,0.3125,0.5792547815880312,0.0404999483850552,128,prior structured
+shifted,Ackley shifted,PSO,500,0.9921875,0.484375,0.303894572582625,0.0212474974662324,128,prior structured
+shifted,Ackley shifted,Adaptive directional,25,0.375,0.015625,3.537037652936344,0.2473002328736904,128,prior structured
+shifted,Ackley shifted,Adaptive directional,50,0.9609375,0.125,1.628784228890828,0.1138802463047868,128,prior structured
+shifted,Ackley shifted,Adaptive directional,100,1.0,0.625,0.9606448375783516,0.0671657232274056,128,prior structured
+shifted,Ackley shifted,Adaptive directional,200,1.0,0.7578125,0.6222996049916406,0.043509527557299,128,prior structured
+shifted,Ackley shifted,Adaptive directional,500,1.0,0.9140625,0.2266628282280312,0.0158476600208276,128,prior structured
+shifted,Ackley shifted,Random exact,25,0.2243782951117253,0.0024999999999999,4.031126413259246,0.2818456003471437,0,prior structured
+shifted,Ackley shifted,Random exact,50,0.3987963727056968,0.005,3.2997808113415257,0.2307118677120796,0,prior structured
+shifted,Ackley shifted,Random exact,100,0.6394842172375761,0.01,2.709600798822295,0.1894480563381072,0,prior structured
+shifted,Ackley shifted,Random exact,200,0.8713744556343423,0.02,2.1788822805743915,0.1523416339498329,0,prior structured
+shifted,Ackley shifted,Random exact,500,0.9945240301183856,0.05,1.4859992318195046,0.1038971003811652,0,prior structured
+shifted,Himmelblau shifted,Hill climbing,25,0.46875,0.046875,3.4315101562500008,0.0042850159078325,128,prior structured
+shifted,Himmelblau shifted,Hill climbing,50,0.9921875,0.296875,0.527546875,0.0006587614923374,128,prior structured
+shifted,Himmelblau shifted,Hill climbing,100,1.0,0.453125,0.0479359375,5.985885088238724e-05,128,prior structured
+shifted,Himmelblau shifted,Hill climbing,200,1.0,0.453125,0.0350109375,4.371906749638681e-05,128,prior structured
+shifted,Himmelblau shifted,Hill climbing,500,1.0,0.4609375,0.0322257812499999,4.024117050828892e-05,128,prior structured
+shifted,Himmelblau shifted,DE,25,0.3203125,0.0234375,6.6243015625,0.0082719375088815,128,prior structured
+shifted,Himmelblau shifted,DE,50,0.5859375,0.0703125,3.2116617187500003,0.0040104854506564,128,prior structured
+shifted,Himmelblau shifted,DE,100,0.890625,0.21875,0.96638515625,0.0012067502583614,128,prior structured
+shifted,Himmelblau shifted,DE,200,0.9921875,0.5859375,0.149284375,0.000186415278562,128,prior structured
+shifted,Himmelblau shifted,DE,500,1.0,0.9140625,0.00594140625,7.419188385549643e-06,128,prior structured
+shifted,Himmelblau shifted,PSO,25,0.4296875,0.0234375,4.83750859375,0.006040722694858,128,prior structured
+shifted,Himmelblau shifted,PSO,50,0.796875,0.125,1.48665859375,0.0018564292202755,128,prior structured
+shifted,Himmelblau shifted,PSO,100,0.96875,0.265625,0.44775,0.0005591170608186,128,prior structured
+shifted,Himmelblau shifted,PSO,200,1.0,0.40625,0.13418203125,0.0001675565894521,128,prior structured
+shifted,Himmelblau shifted,PSO,500,1.0,0.4453125,0.07226953125,9.024484176269164e-05,128,prior structured
+shifted,Himmelblau shifted,Adaptive directional,25,0.328125,0.0078125,6.02333984375,0.007521500993299,128,prior structured
+shifted,Himmelblau shifted,Adaptive directional,50,0.953125,0.078125,1.34535078125,0.0016799744825966,128,prior structured
+shifted,Himmelblau shifted,Adaptive directional,100,1.0,0.234375,0.0497640625,6.214167807794098e-05,128,prior structured
+shifted,Himmelblau shifted,Adaptive directional,200,1.0,0.2578125,0.04651484375,5.808429418635637e-05,128,prior structured
+shifted,Himmelblau shifted,Adaptive directional,500,1.0,0.2890625,0.04279921875,5.344449668975229e-05,128,prior structured
+shifted,Himmelblau shifted,Random exact,25,0.2224146958588436,0.0024999999999999,8.647134409228663,0.0107979014525788,0,prior structured
+shifted,Himmelblau shifted,Random exact,50,0.3957445776432892,0.005,4.559732386111598,0.0056938563257231,0,prior structured
+shifted,Himmelblau shifted,Random exact,100,0.6358054847604084,0.01,2.376267864001289,0.0029673074345914,0,prior structured
+shifted,Himmelblau shifted,Random exact,200,0.8687223825546381,0.02,1.208124879117337,0.0015086169324713,0,prior structured
+shifted,Himmelblau shifted,Random exact,500,0.9942327551246828,0.05,0.4832895560372313,0.0006034962280199,0,prior structured
+shifted,Gaussian mixture shifted,Hill climbing,25,0.9921875,0.0234375,0.1016234696973516,0.1016234667706974,128,prior structured
+shifted,Gaussian mixture shifted,Hill climbing,50,0.9921875,0.1015625,0.0653150254644454,0.065315023583438,128,prior structured
+shifted,Gaussian mixture shifted,Hill climbing,100,0.9921875,0.234375,0.0565597012813985,0.0565596996525357,128,prior structured
+shifted,Gaussian mixture shifted,Hill climbing,200,1.0,0.328125,0.0480135927462891,0.0480135913635457,128,prior structured
+shifted,Gaussian mixture shifted,Hill climbing,500,1.0,0.4921875,0.0349534680434609,0.034953467036836,128,prior structured
+shifted,Gaussian mixture shifted,DE,25,0.8671875,0.0234375,0.1254476461563829,0.1254476425436162,128,prior structured
+shifted,Gaussian mixture shifted,DE,50,0.9765625,0.0234375,0.0880966356111016,0.0880966330740067,128,prior structured
+shifted,Gaussian mixture shifted,DE,100,1.0,0.03125,0.0686777942191094,0.0686777922412577,128,prior structured
+shifted,Gaussian mixture shifted,DE,200,1.0,0.125,0.0422996497869609,0.0422996485687734,128,prior structured
+shifted,Gaussian mixture shifted,DE,500,1.0,0.546875,0.013165792768039,0.0131657923888774,128,prior structured
+shifted,Gaussian mixture shifted,PSO,25,0.734375,0.015625,0.1610801486737813,0.1610801440348342,128,prior structured
+shifted,Gaussian mixture shifted,PSO,50,0.9921875,0.015625,0.0973220499142891,0.0973220471115114,128,prior structured
+shifted,Gaussian mixture shifted,PSO,100,1.0,0.03125,0.0771770188977031,0.0771770166750822,128,prior structured
+shifted,Gaussian mixture shifted,PSO,200,1.0,0.03125,0.066263176473336,0.0662631745650228,128,prior structured
+shifted,Gaussian mixture shifted,PSO,500,1.0,0.046875,0.0555983076813594,0.0555983060801838,128,prior structured
+shifted,Gaussian mixture shifted,Adaptive directional,25,0.625,0.015625,0.2170015754646094,0.2170015692151812,128,prior structured
+shifted,Gaussian mixture shifted,Adaptive directional,50,0.84375,0.0546875,0.095539324355586,0.0955393216041491,128,prior structured
+shifted,Gaussian mixture shifted,Adaptive directional,100,0.90625,0.1328125,0.0723585642308985,0.0723585621470443,128,prior structured
+shifted,Gaussian mixture shifted,Adaptive directional,200,0.96875,0.1875,0.0556541363165782,0.0556541347137947,128,prior structured
+shifted,Gaussian mixture shifted,Adaptive directional,500,1.0,0.390625,0.0371915177217188,0.0371915166506403,128,prior structured
+shifted,Gaussian mixture shifted,Random exact,25,0.2341251014351132,0.0024999999999999,0.3946764725043893,0.3946764611381019,0,prior structured
+shifted,Gaussian mixture shifted,Random exact,50,0.4138302124129678,0.005,0.2638983249202992,0.2638983173202915,0,prior structured
+shifted,Gaussian mixture shifted,Random exact,100,0.6573332460174224,0.01,0.171116515467316,0.1711165105393315,0,prior structured
+shifted,Gaussian mixture shifted,Random exact,200,0.8838561143197409,0.02,0.1114249851189147,0.1114249819099866,0,prior structured
+shifted,Gaussian mixture shifted,Random exact,500,0.9957743907812728,0.05,0.0653096898563831,0.0653096879755294,0,prior structured
+unstructured,Random 1,Hill climbing,25,0.1640625,0.0,0.0401602049987031,0.0401732790213202,128,unstructured
+unstructured,Random 1,Hill climbing,50,0.3515625,0.0,0.0230207263938984,0.0230282207156416,128,unstructured
+unstructured,Random 1,Hill climbing,100,0.6171875,0.0,0.0112077577731953,0.0112114064218667,128,unstructured
+unstructured,Random 1,Hill climbing,200,0.875,0.0234375,0.0055585534749843,0.0055603630437814,128,unstructured
+unstructured,Random 1,Hill climbing,500,0.9765625,0.03125,0.0024032003344843,0.0024039826884471,128,unstructured
+unstructured,Random 1,DE,25,0.234375,0.0,0.0363348354278593,0.0363466641139974,128,unstructured
+unstructured,Random 1,DE,50,0.5625,0.0078125,0.0157840700256953,0.0157892084777652,128,unstructured
+unstructured,Random 1,DE,100,0.8359375,0.0078125,0.007943971139,0.0079465572726699,128,unstructured
+unstructured,Random 1,DE,200,0.9609375,0.0234375,0.0053022142417812,0.0053039403601842,128,unstructured
+unstructured,Random 1,DE,500,1.0,0.03125,0.0029000486905156,0.0029009927918261,128,unstructured
+unstructured,Random 1,PSO,25,0.2265625,0.0,0.0338861351636484,0.0338971666834713,128,unstructured
+unstructured,Random 1,PSO,50,0.40625,0.0,0.0188698637950468,0.0188760068171267,128,unstructured
+unstructured,Random 1,PSO,100,0.65625,0.0,0.0098496245139921,0.0098528310268491,128,unstructured
+unstructured,Random 1,PSO,200,0.90625,0.015625,0.0047927773130937,0.0047943375859806,128,unstructured
+unstructured,Random 1,PSO,500,1.0,0.046875,0.0020635976037265,0.0020642694011375,128,unstructured
+unstructured,Random 1,Adaptive directional,25,0.1796875,0.0,0.0442719232584843,0.044286335837454,128,unstructured
+unstructured,Random 1,Adaptive directional,50,0.375,0.0,0.0220487811580703,0.0220559590662395,128,unstructured
+unstructured,Random 1,Adaptive directional,100,0.6015625,0.0,0.0125713145910859,0.0125754071411935,128,unstructured
+unstructured,Random 1,Adaptive directional,200,0.875,0.0078125,0.005324198992289,0.0053259322677552,128,unstructured
+unstructured,Random 1,Adaptive directional,500,1.0,0.0390625,0.002118973095539,0.0021196629202592,128,unstructured
+unstructured,Random 1,Random exact,25,0.2224146958588436,0.0024999999999999,0.0396380080232895,0.0396509120463992,0,unstructured
+unstructured,Random 1,Random exact,50,0.3957445776432892,0.005,0.020514600098962,0.0205212785595347,0,unstructured
+unstructured,Random 1,Random exact,100,0.6358054847604084,0.01,0.0104091761101298,0.010412564783168,0,unstructured
+unstructured,Random 1,Random exact,200,0.8687223825546381,0.02,0.005164736708516,0.0051664180715603,0,unstructured
+unstructured,Random 1,Random exact,500,0.9942327551246828,0.05,0.0020044863194049,0.0020051388733318,0,unstructured
+unstructured,Random 2,Hill climbing,25,0.25,0.0078125,0.0358946518261562,0.0359019234912077,128,unstructured
+unstructured,Random 2,Hill climbing,50,0.3671875,0.0078125,0.0195837451551484,0.0195877124992506,128,unstructured
+unstructured,Random 2,Hill climbing,100,0.6171875,0.0234375,0.0098770012545234,0.0098790021722418,128,unstructured
+unstructured,Random 2,Hill climbing,200,0.8359375,0.03125,0.0055292497345859,0.0055303698694809,128,unstructured
+unstructured,Random 2,Hill climbing,500,0.9921875,0.046875,0.0023413118046484,0.002341786115844,128,unstructured
+unstructured,Random 2,DE,25,0.2421875,0.0,0.0369143160945625,0.0369217943267945,128,unstructured
+unstructured,Random 2,DE,50,0.3984375,0.0,0.016612694835664,0.0166160602939232,128,unstructured
+unstructured,Random 2,DE,100,0.6171875,0.015625,0.0096770526448828,0.0096790130563073,128,unstructured
+unstructured,Random 2,DE,200,0.8828125,0.015625,0.0057741944513281,0.005775364207987,128,unstructured
+unstructured,Random 2,DE,500,1.0,0.015625,0.0025779016280625,0.0025784238684582,128,unstructured
+unstructured,Random 2,PSO,25,0.28125,0.0,0.034762963857914,0.0347700062616291,128,unstructured
+unstructured,Random 2,PSO,50,0.4296875,0.0,0.0186630248664765,0.0186668056878182,128,unstructured
+unstructured,Random 2,PSO,100,0.6328125,0.0078125,0.0100131499574453,0.0100151784566477,128,unstructured
+unstructured,Random 2,PSO,200,0.8515625,0.015625,0.0052543043195078,0.0052553687549918,128,unstructured
+unstructured,Random 2,PSO,500,0.984375,0.0390625,0.0026161827988828,0.002616712794413,128,unstructured
+unstructured,Random 2,Adaptive directional,25,0.15625,0.0,0.0383084532789375,0.0383162139403929,128,unstructured
+unstructured,Random 2,Adaptive directional,50,0.4375,0.0,0.0188817438263515,0.0188855689565508,128,unstructured
+unstructured,Random 2,Adaptive directional,100,0.6640625,0.015625,0.0089621042459218,0.0089639198205804,128,unstructured
+unstructured,Random 2,Adaptive directional,200,0.8828125,0.046875,0.0041840816875624,0.0041849293135745,128,unstructured
+unstructured,Random 2,Adaptive directional,500,1.0,0.0703125,0.0018684470231093,0.0018688255396912,128,unstructured
+unstructured,Random 2,Random exact,25,0.2224146958588436,0.0024999999999999,0.0380153947899228,0.0380230960825569,0,unstructured
+unstructured,Random 2,Random exact,50,0.3957445776432892,0.005,0.0193297568145635,0.0193336727048126,0,unstructured
+unstructured,Random 2,Random exact,100,0.6358054847604084,0.01,0.0099195678348842,0.0099215773758905,0,unstructured
+unstructured,Random 2,Random exact,200,0.8687223825546381,0.02,0.0051984776512548,0.0051995307771756,0,unstructured
+unstructured,Random 2,Random exact,500,0.9942327551246828,0.05,0.0022634700533082,0.0022639285950475,0,unstructured
+unstructured,Random 3,Hill climbing,25,0.265625,0.0,0.0396708226602109,0.0396767798696189,128,unstructured
+unstructured,Random 3,Hill climbing,50,0.4453125,0.0,0.0196325768929765,0.0196355250388411,128,unstructured
+unstructured,Random 3,Hill climbing,100,0.7109375,0.0,0.0087543975087031,0.0087557121217034,128,unstructured
+unstructured,Random 3,Hill climbing,200,0.84375,0.015625,0.005599618937539,0.0056004598100085,128,unstructured
+unstructured,Random 3,Hill climbing,500,0.9765625,0.0390625,0.002065509918625,0.0020658200880214,128,unstructured
+unstructured,Random 3,DE,25,0.3125,0.0,0.0331876679413671,0.033192651601257,128,unstructured
+unstructured,Random 3,DE,50,0.515625,0.0,0.0149206327283828,0.0149228733003625,128,unstructured
+unstructured,Random 3,DE,100,0.75,0.0,0.007727033945039,0.0077281942829455,128,unstructured
+unstructured,Random 3,DE,200,0.953125,0.0,0.0032263817461484,0.0032268662390427,128,unstructured
+unstructured,Random 3,DE,500,1.0,0.015625,0.0012970826130703,0.0012972773907993,128,unstructured
+unstructured,Random 3,PSO,25,0.2890625,0.0,0.0333501371556562,0.0333551452129008,128,unstructured
+unstructured,Random 3,PSO,50,0.46875,0.0,0.0167869871088593,0.0167895079438416,128,unstructured
+unstructured,Random 3,PSO,100,0.7109375,0.0,0.0077435154739687,0.0077446782868407,128,unstructured
+unstructured,Random 3,PSO,200,0.90625,0.0,0.0039965886728984,0.0039971888246988,128,unstructured
+unstructured,Random 3,PSO,500,1.0,0.0,0.0016405160023515,0.0016407623521045,128,unstructured
+unstructured,Random 3,Adaptive directional,25,0.203125,0.0,0.036635069262914,0.0366405706053275,128,unstructured
+unstructured,Random 3,Adaptive directional,50,0.359375,0.0,0.0196879441404296,0.0196909006005732,128,unstructured
+unstructured,Random 3,Adaptive directional,100,0.5703125,0.0,0.0111121419472968,0.0111138106133872,128,unstructured
+unstructured,Random 3,Adaptive directional,200,0.8359375,0.0078125,0.0052204034952656,0.0052211874224627,128,unstructured
+unstructured,Random 3,Adaptive directional,500,0.9765625,0.0390625,0.0020510757385312,0.0020513837404043,128,unstructured
+unstructured,Random 3,Random exact,25,0.2224146958588436,0.0024999999999999,0.0374571904980805,0.0374628152951649,0,unstructured
+unstructured,Random 3,Random exact,50,0.3957445776432892,0.005,0.0187686192209799,0.0187714376297626,0,unstructured
+unstructured,Random 3,Random exact,100,0.6358054847604084,0.01,0.0094746917774258,0.0094761145541471,0,unstructured
+unstructured,Random 3,Random exact,200,0.8687223825546381,0.02,0.0047734046108305,0.0047741214139858,0,unstructured
+unstructured,Random 3,Random exact,500,0.9942327551246828,0.05,0.0017094567841629,0.0017097134864785,0,unstructured
+unstructured,Random 4,Hill climbing,25,0.1796875,0.0078125,0.0378290298157031,0.0378357587728243,128,unstructured
+unstructured,Random 4,Hill climbing,50,0.3671875,0.0078125,0.0198926161237187,0.0198961545850955,128,unstructured
+unstructured,Random 4,Hill climbing,100,0.6171875,0.0078125,0.0096486044929921,0.0096503207687261,128,unstructured
+unstructured,Random 4,Hill climbing,200,0.8671875,0.046875,0.0044068331622187,0.0044076170414652,128,unstructured
+unstructured,Random 4,Hill climbing,500,0.9921875,0.1171875,0.0020100714805937,0.0020104290283518,128,unstructured
+unstructured,Random 4,DE,25,0.1875,0.0078125,0.0332825899854765,0.0332885102303781,128,unstructured
+unstructured,Random 4,DE,50,0.3515625,0.0078125,0.0182652215400781,0.018268470523548,128,unstructured
+unstructured,Random 4,DE,100,0.6171875,0.015625,0.0095873973225156,0.0095891027108325,128,unstructured
+unstructured,Random 4,DE,200,0.8828125,0.0234375,0.0045304471974765,0.0045312530649566,128,unstructured
+unstructured,Random 4,DE,500,1.0,0.03125,0.0019782554958984,0.0019786073842886,128,unstructured
+unstructured,Random 4,PSO,25,0.2109375,0.0078125,0.039654923190539,0.0396619769341612,128,unstructured
+unstructured,Random 4,PSO,50,0.390625,0.0078125,0.0173269097443437,0.0173299918226651,128,unstructured
+unstructured,Random 4,PSO,100,0.5703125,0.0078125,0.0091388284578046,0.0091404540555303,128,unstructured
+unstructured,Random 4,PSO,200,0.859375,0.015625,0.0043614633372812,0.0043622391462281,128,unstructured
+unstructured,Random 4,PSO,500,1.0,0.015625,0.0018513244539765,0.0018516537641103,128,unstructured
+unstructured,Random 4,Adaptive directional,25,0.2890625,0.0,0.0365991656138359,0.0366056758050115,128,unstructured
+unstructured,Random 4,Adaptive directional,50,0.4765625,0.0078125,0.0189944844564296,0.0189978631598241,128,unstructured
+unstructured,Random 4,Adaptive directional,100,0.7421875,0.015625,0.008069327994375,0.008070763351357,128,unstructured
+unstructured,Random 4,Adaptive directional,200,0.8671875,0.0234375,0.0044380190217812,0.0044388084483101,128,unstructured
+unstructured,Random 4,Adaptive directional,500,0.9921875,0.0625,0.0021161629547031,0.0021165393738144,128,unstructured
+unstructured,Random 4,Random exact,25,0.2224146958588436,0.0024999999999999,0.0385153977713296,0.0385222488183,0,unstructured
+unstructured,Random 4,Random exact,50,0.3957445776432892,0.005,0.0192780167102274,0.0192814458478092,0,unstructured
+unstructured,Random 4,Random exact,100,0.6358054847604084,0.01,0.009559688017316,0.0095613884767535,0,unstructured
+unstructured,Random 4,Random exact,200,0.8687223825546381,0.02,0.0048738839119813,0.0048747508693423,0,unstructured
+unstructured,Random 4,Random exact,500,0.9942327551246828,0.05,0.0020863005436391,0.0020866716508805,0,unstructured
+stress,Rotated narrow quadratic,Hill climbing,25,0.421875,0.0078125,0.2827832976231407,0.0009360656598391,128,stress
+stress,Rotated narrow quadratic,Hill climbing,50,0.8671875,0.0390625,0.056013039486289,0.0001854136478605,128,stress
+stress,Rotated narrow quadratic,Hill climbing,100,1.0,0.5625,0.0035422456894687,1.1725496436652236e-05,128,stress
+stress,Rotated narrow quadratic,Hill climbing,200,1.0,0.640625,0.00201726354475,6.6775200195958215e-06,128,stress
+stress,Rotated narrow quadratic,Hill climbing,500,1.0,0.65625,0.0018503315990156,6.124944025025159e-06,128,stress
+stress,Rotated narrow quadratic,DE,25,0.125,0.0,0.7402251300892735,0.0024502837708255,128,stress
+stress,Rotated narrow quadratic,DE,50,0.2890625,0.0078125,0.3646566472814062,0.0012070817761206,128,stress
+stress,Rotated narrow quadratic,DE,100,0.75,0.0234375,0.088384409754664,0.0002925689442477,128,stress
+stress,Rotated narrow quadratic,DE,200,0.9921875,0.1796875,0.0084829915319609,2.8080290216988508e-05,128,stress
+stress,Rotated narrow quadratic,DE,500,1.0,0.9921875,1.3064993375e-05,4.324757419252385e-08,128,stress
+stress,Rotated narrow quadratic,PSO,25,0.21875,0.0078125,0.5589921691669375,0.0018503687384446,128,stress
+stress,Rotated narrow quadratic,PSO,50,0.703125,0.0078125,0.1394034486282421,0.0004614515150677,128,stress
+stress,Rotated narrow quadratic,PSO,100,0.9140625,0.015625,0.0433549841858437,0.0001435131148846,128,stress
+stress,Rotated narrow quadratic,PSO,200,1.0,0.2109375,0.0076947913483203,2.5471200036676128e-05,128,stress
+stress,Rotated narrow quadratic,PSO,500,1.0,0.5703125,0.0015310223449453,5.067970610695717e-06,128,stress
+stress,Rotated narrow quadratic,Adaptive directional,25,0.359375,0.0078125,0.4311001734521796,0.0014270222877769,128,stress
+stress,Rotated narrow quadratic,Adaptive directional,50,0.8515625,0.0625,0.0675937149275546,0.0002237478517877,128,stress
+stress,Rotated narrow quadratic,Adaptive directional,100,1.0,0.4453125,0.0042661157028593,1.4121641709083672e-05,128,stress
+stress,Rotated narrow quadratic,Adaptive directional,200,1.0,0.5234375,0.0033280328541171,1.1016411845183195e-05,128,stress
+stress,Rotated narrow quadratic,Adaptive directional,500,1.0,0.5546875,0.0028178298135703,9.327544257119669e-06,128,stress
+stress,Rotated narrow quadratic,Random exact,25,0.2224146958588436,0.0024999999999999,0.5221631304590474,0.0017284577249261,0,stress
+stress,Rotated narrow quadratic,Random exact,50,0.3957445776432892,0.005,0.2542924085837487,0.0008417554828512,0,stress
+stress,Rotated narrow quadratic,Random exact,100,0.6358054847604084,0.01,0.1274579324427631,0.000421909619969,0,stress
+stress,Rotated narrow quadratic,Random exact,200,0.8687223825546381,0.02,0.063460534616951,0.0002100662511161,0,stress
+stress,Rotated narrow quadratic,Random exact,500,0.9942327551246828,0.05,0.0247634694222175,8.197172018096396e-05,0,stress
+stress,Noisy quadratic,Hill climbing,25,0.453125,0.015625,0.2181578317704531,0.0657243111078286,128,stress
+stress,Noisy quadratic,Hill climbing,50,0.8984375,0.046875,0.1393203549659921,0.0419729802002834,128,stress
+stress,Noisy quadratic,Hill climbing,100,0.953125,0.1171875,0.113394875167625,0.0341624226509193,128,stress
+stress,Noisy quadratic,Hill climbing,200,1.0,0.125,0.1020263721856328,0.0307374389097675,128,stress
+stress,Noisy quadratic,Hill climbing,500,1.0,0.171875,0.0851903060994531,0.0256652449101299,128,stress
+stress,Noisy quadratic,DE,25,0.1328125,0.0,0.2898680324857734,0.0873284107780971,128,stress
+stress,Noisy quadratic,DE,50,0.328125,0.0,0.2347800068455625,0.070732066259497,128,stress
+stress,Noisy quadratic,DE,100,0.7421875,0.015625,0.1655510763512656,0.0498754977441985,128,stress
+stress,Noisy quadratic,DE,200,1.0,0.1015625,0.1021951425580859,0.0307882842833893,128,stress
+stress,Noisy quadratic,DE,500,1.0,0.3984375,0.0461224377858671,0.0138952859289481,128,stress
+stress,Noisy quadratic,PSO,25,0.3671875,0.015625,0.225542096460125,0.0679489651843195,128,stress
+stress,Noisy quadratic,PSO,50,0.828125,0.03125,0.1548789678301562,0.0466603164466692,128,stress
+stress,Noisy quadratic,PSO,100,0.9921875,0.078125,0.1223848054103437,0.0368708148608851,128,stress
+stress,Noisy quadratic,PSO,200,1.0,0.2109375,0.0765534509480234,0.0230632234729023,128,stress
+stress,Noisy quadratic,PSO,500,1.0,0.4375,0.0427402518804531,0.0128763363140388,128,stress
+stress,Noisy quadratic,Adaptive directional,25,0.46875,0.03125,0.2048508584774375,0.0617153252945942,128,stress
+stress,Noisy quadratic,Adaptive directional,50,0.859375,0.078125,0.1376459729950078,0.0414685399027189,128,stress
+stress,Noisy quadratic,Adaptive directional,100,0.9296875,0.15625,0.1064567145389374,0.0320721661427057,128,stress
+stress,Noisy quadratic,Adaptive directional,200,0.984375,0.1796875,0.0942921880030078,0.028407364746219,128,stress
+stress,Noisy quadratic,Adaptive directional,500,1.0,0.2265625,0.0723099385243515,0.0217847824081927,128,stress
+stress,Noisy quadratic,Random exact,25,0.2224146958588436,0.0024999999999999,0.2585227968892072,0.0778850458556561,0,stress
+stress,Noisy quadratic,Random exact,50,0.3957445776432892,0.005,0.214971417097373,0.0647643414033606,0,stress
+stress,Noisy quadratic,Random exact,100,0.6358054847604084,0.01,0.180956905324436,0.0545168048569867,0,stress
+stress,Noisy quadratic,Random exact,200,0.8687223825546381,0.02,0.1520924285128929,0.0458208170094236,0,stress
+stress,Noisy quadratic,Random exact,500,0.9942327551246828,0.05,0.1169582323328935,0.0352359536491777,0,stress
+stress,Needle plus broad decoy,Hill climbing,25,0.7109375,0.0,0.3600547472774688,0.2864053007118019,128,stress
+stress,Needle plus broad decoy,Hill climbing,50,1.0,0.015625,0.2583201884954844,0.2054806160046658,128,stress
+stress,Needle plus broad decoy,Hill climbing,100,1.0,0.03125,0.2493423253337813,0.1983391809367497,128,stress
+stress,Needle plus broad decoy,Hill climbing,200,1.0,0.046875,0.2453206749251719,0.1951401618893828,128,stress
+stress,Needle plus broad decoy,Hill climbing,500,1.0,0.1328125,0.2232015976778203,0.1775455571288647,128,stress
+stress,Needle plus broad decoy,DE,25,0.1875,0.0,0.6110314422236016,0.4860445398309231,128,stress
+stress,Needle plus broad decoy,DE,50,0.2890625,0.0,0.4824391796956094,0.383755913178936,128,stress
+stress,Needle plus broad decoy,DE,100,0.7890625,0.0,0.3129151377163828,0.2489081307567688,128,stress
+stress,Needle plus broad decoy,DE,200,1.0,0.0,0.2625828272423126,0.2088713290596732,128,stress
+stress,Needle plus broad decoy,DE,500,1.0,0.0390625,0.2395991377489922,0.1905889690836546,128,stress
+stress,Needle plus broad decoy,PSO,25,0.4375,0.015625,0.4155460373254766,0.3305458091574186,128,stress
+stress,Needle plus broad decoy,PSO,50,0.90625,0.0234375,0.2892603153149922,0.2300919185713101,128,stress
+stress,Needle plus broad decoy,PSO,100,1.0,0.0234375,0.260917942137211,0.2075469973496131,128,stress
+stress,Needle plus broad decoy,PSO,200,1.0,0.0234375,0.2525801949307344,0.2009147420773624,128,stress
+stress,Needle plus broad decoy,PSO,500,1.0,0.0390625,0.2439118826907813,0.1940195390769299,128,stress
+stress,Needle plus broad decoy,Adaptive directional,25,0.7265625,0.0,0.3771441137181329,0.2999990254756661,128,stress
+stress,Needle plus broad decoy,Adaptive directional,50,1.0,0.0078125,0.2602359330354453,0.2070044936793897,128,stress
+stress,Needle plus broad decoy,Adaptive directional,100,1.0,0.0078125,0.2553748009466954,0.2031377095078001,128,stress
+stress,Needle plus broad decoy,Adaptive directional,200,1.0,0.015625,0.2522876952248438,0.200682073387789,128,stress
+stress,Needle plus broad decoy,Adaptive directional,500,1.0,0.171875,0.2131474716562969,0.1695480095104473,128,stress
+stress,Needle plus broad decoy,Random exact,25,0.2224146958588436,0.0024999999999999,0.5149628936137457,0.4096268790123903,0,stress
+stress,Needle plus broad decoy,Random exact,50,0.3957445776432892,0.005,0.403337615835943,0.3208346286928774,0,stress
+stress,Needle plus broad decoy,Random exact,100,0.6358054847604084,0.01,0.3307736232177044,0.2631136507476544,0,stress
+stress,Needle plus broad decoy,Random exact,200,0.8687223825546381,0.02,0.2851643893790471,0.2268338171068858,0,stress
+stress,Needle plus broad decoy,Random exact,500,0.9942327551246828,0.05,0.2423048847687463,0.1927412536867667,0,stress
+stress,Rippled valley,Hill climbing,25,0.3671875,0.0,0.2179766500442734,0.0088770136188572,128,stress
+stress,Rippled valley,Hill climbing,50,0.8828125,0.0546875,0.0977974066991015,0.0039827610479403,128,stress
+stress,Rippled valley,Hill climbing,100,1.0,0.5,0.0522112920076171,0.0021262843984234,128,stress
+stress,Rippled valley,Hill climbing,200,1.0,0.734375,0.0282766899969609,0.0011515571147104,128,stress
+stress,Rippled valley,Hill climbing,500,1.0,0.9609375,0.0036790467618281,0.000149827737065,128,stress
+stress,Rippled valley,DE,25,0.1484375,0.0,0.3517359970451797,0.0143243105872955,128,stress
+stress,Rippled valley,DE,50,0.3828125,0.0078125,0.205354398745539,0.0083629773830643,128,stress
+stress,Rippled valley,DE,100,0.8046875,0.0234375,0.091322784515164,0.0037190845977696,128,stress
+stress,Rippled valley,DE,200,1.0,0.171875,0.0188392637576484,0.0007672216309036,128,stress
+stress,Rippled valley,DE,500,1.0,0.984375,0.0009482591676406,3.861748285260076e-05,128,stress
+stress,Rippled valley,PSO,25,0.2578125,0.0078125,0.244706821390164,0.0099655893677903,128,stress
+stress,Rippled valley,PSO,50,0.7734375,0.0234375,0.0840020079898828,0.0034209488437687,128,stress
+stress,Rippled valley,PSO,100,0.9765625,0.09375,0.0323515313998046,0.001317503433366,128,stress
+stress,Rippled valley,PSO,200,1.0,0.3203125,0.0060729770318671,0.000247319608811,128,stress
+stress,Rippled valley,PSO,500,1.0,0.5859375,0.0013304259231875,5.418107414999456e-05,128,stress
+stress,Rippled valley,Adaptive directional,25,0.40625,0.0234375,0.1964085881164297,0.0079986627522532,128,stress
+stress,Rippled valley,Adaptive directional,50,0.921875,0.078125,0.0860758656425156,0.0035054058836501,128,stress
+stress,Rippled valley,Adaptive directional,100,0.9921875,0.5546875,0.0485171548516484,0.0019758421109729,128,stress
+stress,Rippled valley,Adaptive directional,200,1.0,0.7890625,0.0239509623021249,0.0009753935501693,128,stress
+stress,Rippled valley,Adaptive directional,500,1.0,0.9609375,0.0046055388589921,0.0001875587645059,128,stress
+stress,Rippled valley,Random exact,25,0.2224146958588436,0.0024999999999999,0.2773449403483641,0.0112947639671199,0,stress
+stress,Rippled valley,Random exact,50,0.3957445776432892,0.005,0.1825776222086065,0.0074354020878621,0,stress
+stress,Rippled valley,Random exact,100,0.6358054847604084,0.01,0.1196770190900348,0.0048737996850153,0,stress
+stress,Rippled valley,Random exact,200,0.8687223825546381,0.02,0.0760817371848895,0.0030983989202486,0,stress
+stress,Rippled valley,Random exact,500,0.9942327551246828,0.05,0.0360670316566052,0.0014688157247228,0,stress
+stress,Step bowl,Hill climbing,25,0.9921875,0.9921875,0.0009765625,0.0003255208333333,128,stress
+stress,Step bowl,Hill climbing,50,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Hill climbing,100,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Hill climbing,200,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Hill climbing,500,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,DE,25,0.8359375,0.8359375,0.0205078125,0.0068359375,128,stress
+stress,Step bowl,DE,50,0.9453125,0.9453125,0.0068359375,0.0022786458333333,128,stress
+stress,Step bowl,DE,100,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,DE,200,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,DE,500,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,PSO,25,0.953125,0.953125,0.005859375,0.001953125,128,stress
+stress,Step bowl,PSO,50,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,PSO,100,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,PSO,200,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,PSO,500,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Adaptive directional,25,0.9296875,0.9296875,0.0087890625,0.0029296875,128,stress
+stress,Step bowl,Adaptive directional,50,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Adaptive directional,100,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Adaptive directional,200,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Adaptive directional,500,1.0,1.0,0.0,0.0,128,stress
+stress,Step bowl,Random exact,25,0.9211485008708108,0.9211485008708108,0.0104682135715169,0.0034894045238389,0,stress
+stress,Step bowl,Random exact,50,0.993824021511351,0.993824021511351,0.0007747135344479,0.0002582378448159,0,stress
+stress,Step bowl,Random exact,100,0.9999628727238336,0.9999628727238336,4.640964893420167e-06,1.5469882978067224e-06,0,stress
+stress,Step bowl,Random exact,200,0.9999999987640242,0.9999999987640242,1.5449697661111222e-10,5.1498992203704066e-11,0,stress
+stress,Step bowl,Random exact,500,1.0,1.0,2.8919592760606726e-24,9.639864253535575e-25,0,stress
+stress,Periodic grating,Hill climbing,25,0.15625,0.0,0.02776655252875,0.0256875864443691,128,stress
+stress,Periodic grating,Hill climbing,50,0.28125,0.0078125,0.019455053449875,0.0179983945344324,128,stress
+stress,Periodic grating,Hill climbing,100,0.671875,0.03125,0.0081239151045234,0.0075156529172315,128,stress
+stress,Periodic grating,Hill climbing,200,0.8984375,0.0546875,0.0040908153721953,0.0037845236059613,128,stress
+stress,Periodic grating,Hill climbing,500,1.0,0.0859375,0.0020351050865234,0.0018827305903142,128,stress
+stress,Periodic grating,DE,25,0.1953125,0.0,0.0268362054049062,0.0248268972341309,128,stress
+stress,Periodic grating,DE,50,0.3203125,0.0,0.0180107751255703,0.016662253712957,128,stress
+stress,Periodic grating,DE,100,0.515625,0.0,0.0110736294664921,0.0102445132098736,128,stress
+stress,Periodic grating,DE,200,0.8125,0.0078125,0.0057766041485156,0.0053440922587077,128,stress
+stress,Periodic grating,DE,500,0.984375,0.0546875,0.0022104967336484,0.002044990132347,128,stress
+stress,Periodic grating,PSO,25,0.234375,0.0,0.0211266393395312,0.0195448237137579,128,stress
+stress,Periodic grating,PSO,50,0.53125,0.0078125,0.0116897599838906,0.0108145121649221,128,stress
+stress,Periodic grating,PSO,100,0.7890625,0.015625,0.006341133718039,0.0058663537855041,128,stress
+stress,Periodic grating,PSO,200,0.953125,0.0390625,0.0028478124805546,0.0026345881144537,128,stress
+stress,Periodic grating,PSO,500,1.0,0.2109375,0.0006943876780078,0.0006423967644619,128,stress
+stress,Periodic grating,Adaptive directional,25,0.203125,0.0,0.0269259042815234,0.0249098800835387,128,stress
+stress,Periodic grating,Adaptive directional,50,0.28125,0.0,0.0164317348645234,0.0152014409900673,128,stress
+stress,Periodic grating,Adaptive directional,100,0.59375,0.0078125,0.0084272183246484,0.0077962469044666,128,stress
+stress,Periodic grating,Adaptive directional,200,0.8828125,0.0234375,0.0044367507865703,0.0041045577856358,128,stress
+stress,Periodic grating,Adaptive directional,500,0.9921875,0.0546875,0.0021943413584296,0.002030044359117,128,stress
+stress,Periodic grating,Random exact,25,0.2224146958588436,0.0024999999999999,0.0226671556750333,0.0209699969143632,0,stress
+stress,Periodic grating,Random exact,50,0.3957445776432892,0.005,0.0131690809087636,0.0121830718410755,0,stress
+stress,Periodic grating,Random exact,100,0.6358054847604084,0.01,0.0079579043193141,0.0073620718635034,0,stress
+stress,Periodic grating,Random exact,200,0.8687223825546381,0.02,0.0048034190131923,0.0044437724489616,0,stress
+stress,Periodic grating,Random exact,500,0.9942327551246828,0.05,0.0023454805817439,0.0021698673299377,0,stress
+unstructured,Permuted quadratic,Hill climbing,25,0.1796875,0.0,0.0564111761551015,0.0184685614764609,128,unstructured
+unstructured,Permuted quadratic,Hill climbing,50,0.359375,0.015625,0.0273285570345703,0.0089471478890675,128,unstructured
+unstructured,Permuted quadratic,Hill climbing,100,0.5859375,0.015625,0.0129747602281015,0.0042478312498961,128,unstructured
+unstructured,Permuted quadratic,Hill climbing,200,0.7734375,0.0234375,0.0079484555143515,0.002602259859041,128,unstructured
+unstructured,Permuted quadratic,Hill climbing,500,0.984375,0.0390625,0.0028994490354765,0.0009492560944365,128,unstructured
+unstructured,Permuted quadratic,DE,25,0.1953125,0.0,0.0550200553511015,0.0180131198097384,128,unstructured
+unstructured,Permuted quadratic,DE,50,0.328125,0.0078125,0.033341655187875,0.0109157874473522,128,unstructured
+unstructured,Permuted quadratic,DE,100,0.5390625,0.015625,0.017564948729414,0.0057506217304907,128,unstructured
+unstructured,Permuted quadratic,DE,200,0.8671875,0.015625,0.007269538822289,0.0023799880413027,128,unstructured
+unstructured,Permuted quadratic,DE,500,0.9921875,0.015625,0.0031484032238203,0.0010307616762313,128,unstructured
+unstructured,Permuted quadratic,PSO,25,0.1796875,0.0,0.0614253328738125,0.0201101557122824,128,unstructured
+unstructured,Permuted quadratic,PSO,50,0.3203125,0.0,0.0303458193036953,0.009934975080522,128,unstructured
+unstructured,Permuted quadratic,PSO,100,0.5625,0.0,0.0137373099679609,0.0044974838490677,128,unstructured
+unstructured,Permuted quadratic,PSO,200,0.828125,0.0,0.0067856277417109,0.002221559478916,128,unstructured
+unstructured,Permuted quadratic,PSO,500,0.9921875,0.0,0.0027276234564609,0.0008930017936832,128,unstructured
+unstructured,Permuted quadratic,Adaptive directional,25,0.21875,0.0,0.0469194151102734,0.0153610359057424,128,unstructured
+unstructured,Permuted quadratic,Adaptive directional,50,0.4609375,0.0078125,0.0232404537797968,0.0076087360453698,128,unstructured
+unstructured,Permuted quadratic,Adaptive directional,100,0.7265625,0.015625,0.0103907445664765,0.003401845483323,128,unstructured
+unstructured,Permuted quadratic,Adaptive directional,200,0.8359375,0.03125,0.0062143531268359,0.0020345288040768,128,unstructured
+unstructured,Permuted quadratic,Adaptive directional,500,1.0,0.0390625,0.0023264526575546,0.0007616617283424,128,unstructured
+unstructured,Permuted quadratic,Random exact,25,0.2224146958588436,0.0024999999999999,0.0498488299929192,0.0163201025754649,0,unstructured
+unstructured,Permuted quadratic,Random exact,50,0.3957445776432892,0.005,0.0253538098271174,0.0083006316721207,0,unstructured
+unstructured,Permuted quadratic,Random exact,100,0.6358054847604084,0.01,0.0127425972571879,0.0041718229764808,0,unstructured
+unstructured,Permuted quadratic,Random exact,200,0.8687223825546381,0.02,0.006342965291832,0.0020766353836191,0,unstructured
+unstructured,Permuted quadratic,Random exact,500,0.9942327551246828,0.05,0.0024726123298355,0.0008095132194277,0,unstructured
+unstructured,New iid,Hill climbing,25,0.1875,0.0,0.0381599913637109,0.038163185591967,128,unstructured
+unstructured,New iid,Hill climbing,50,0.3671875,0.0,0.0185220573548906,0.0185236077661158,128,unstructured
+unstructured,New iid,Hill climbing,100,0.625,0.0078125,0.0076188755205468,0.0076195132677422,128,unstructured
+unstructured,New iid,Hill climbing,200,0.890625,0.0234375,0.0041969417085781,0.0041972930186627,128,unstructured
+unstructured,New iid,Hill climbing,500,0.984375,0.0390625,0.0016392265005,0.0016393637139379,128,unstructured
+unstructured,New iid,DE,25,0.171875,0.0078125,0.0402611577191484,0.040264527828077,128,unstructured
+unstructured,New iid,DE,50,0.375,0.03125,0.0192093227131562,0.0192109306527599,128,unstructured
+unstructured,New iid,DE,100,0.5703125,0.1171875,0.0097097482894609,0.0097105610556916,128,unstructured
+unstructured,New iid,DE,200,0.828125,0.171875,0.0045125989136484,0.0045129766462013,128,unstructured
+unstructured,New iid,DE,500,0.984375,0.359375,0.0014874680396093,0.0014875925499216,128,unstructured
+unstructured,New iid,PSO,25,0.234375,0.0,0.0325904743697109,0.0325932023948071,128,unstructured
+unstructured,New iid,PSO,50,0.390625,0.0,0.0157514553824375,0.0157527738770718,128,unstructured
+unstructured,New iid,PSO,100,0.5859375,0.0,0.0098755317784062,0.0098763584217445,128,unstructured
+unstructured,New iid,PSO,200,0.84375,0.015625,0.0043771165322265,0.0043774829240628,128,unstructured
+unstructured,New iid,PSO,500,1.0,0.0234375,0.0016434640242109,0.0016436015923559,128,unstructured
+unstructured,New iid,Adaptive directional,25,0.2109375,0.0078125,0.0360892217406484,0.0360922426326273,128,unstructured
+unstructured,New iid,Adaptive directional,50,0.390625,0.015625,0.0181926624303515,0.018194185269176,128,unstructured
+unstructured,New iid,Adaptive directional,100,0.609375,0.015625,0.0085054353702578,0.0085061473280182,128,unstructured
+unstructured,New iid,Adaptive directional,200,0.84375,0.015625,0.004478936350875,0.0044793112656624,128,unstructured
+unstructured,New iid,Adaptive directional,500,1.0,0.015625,0.0015080308122421,0.0015081570437862,128,unstructured
+unstructured,New iid,Random exact,25,0.2224146958588436,0.0024999999999999,0.0362109530040385,0.0362139840856802,0,unstructured
+unstructured,New iid,Random exact,50,0.3957445776432892,0.005,0.0177425811534786,0.0177440663177051,0,unstructured
+unstructured,New iid,Random exact,100,0.6358054847604084,0.01,0.0085553086987156,0.0085560248311834,0,unstructured
+unstructured,New iid,Random exact,200,0.8687223825546381,0.02,0.0041151922151562,0.0041155366823005,0,unstructured
+unstructured,New iid,Random exact,500,0.9942327551246828,0.05,0.001549190890463,0.0015493205673612,0,unstructured

@@ -1,0 +1,1281 @@
+group,suite,instance,method,budget,p_opt,p_top,mean_regret,normalized_mean_regret,trials
+original,prior structured,Sphere,F02A radius replay,25,0.0,0.640625,0.509140625,0.0101828125,128
+original,prior structured,Sphere,F02A radius replay,50,0.2890625,0.96875,0.066953125,0.0013390625,128
+original,prior structured,Sphere,F02A radius replay,100,0.6484375,1.0,0.0121875,0.00024375000000000002,128
+original,prior structured,Sphere,F02A radius replay,200,0.90625,1.0,0.002734375,5.46875e-05,128
+original,prior structured,Sphere,F02A radius replay,500,0.9921875,1.0,7.8125e-05,1.5625e-06,128
+original,prior structured,Sphere,F02B G-lattice,25,0.0,0.6484375,0.515234375,0.0103046875,128
+original,prior structured,Sphere,F02B G-lattice,50,0.3515625,0.9765625,0.040703125,0.0008140625,128
+original,prior structured,Sphere,F02B G-lattice,100,0.828125,1.0,0.00234375,4.6875e-05,128
+original,prior structured,Sphere,F02B G-lattice,200,0.953125,1.0,0.000546875,1.09375e-05,128
+original,prior structured,Sphere,F02B G-lattice,500,0.984375,1.0,0.00015625,3.125e-06,128
+original,prior structured,Sphere,F02B Q-compass,25,0.0,0.640625,0.509140625,0.0101828125,128
+original,prior structured,Sphere,F02B Q-compass,50,0.2890625,0.96875,0.0646875,0.00129375,128
+original,prior structured,Sphere,F02B Q-compass,100,0.640625,1.0,0.011328125,0.0002265625,128
+original,prior structured,Sphere,F02B Q-compass,200,0.9140625,1.0,0.0021875,4.375e-05,128
+original,prior structured,Sphere,F02B Q-compass,500,0.9921875,1.0,7.8125e-05,1.5625e-06,128
+original,prior structured,Sphere,F02B Q-lattice,25,0.0,0.6484375,0.51515625,0.010303125,128
+original,prior structured,Sphere,F02B Q-lattice,50,0.4140625,0.9765625,0.038046875,0.0007609375,128
+original,prior structured,Sphere,F02B Q-lattice,100,0.875,1.0,0.001484375,2.9687500000000003e-05,128
+original,prior structured,Sphere,F02B Q-lattice,200,0.96875,1.0,0.0003125,6.25e-06,128
+original,prior structured,Sphere,F02B Q-lattice,500,0.984375,1.0,0.00015625,3.125e-06,128
+original,prior structured,Sphere,F02B Q-lattice+peak,25,0.0,0.6484375,0.51515625,0.010303125,128
+original,prior structured,Sphere,F02B Q-lattice+peak,50,0.3828125,0.9765625,0.038359375,0.0007671875000000001,128
+original,prior structured,Sphere,F02B Q-lattice+peak,100,0.8203125,1.0,0.002265625,4.5312500000000004e-05,128
+original,prior structured,Sphere,F02B Q-lattice+peak,200,0.984375,1.0,0.00015625,3.125e-06,128
+original,prior structured,Sphere,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Rosenbrock,F02A radius replay,25,0.0078125,0.4296875,1.6740935000000001,0.00046386630645608203,128
+original,prior structured,Rosenbrock,F02A radius replay,50,0.0078125,0.6796875,0.8367249999999999,0.00023184400110834027,128
+original,prior structured,Rosenbrock,F02A radius replay,100,0.0390625,0.8515625,0.381563,0.00010572540870047104,128
+original,prior structured,Rosenbrock,F02A radius replay,200,0.0625,0.9453125,0.1246885,3.454932114159047e-05,128
+original,prior structured,Rosenbrock,F02A radius replay,500,0.1875,1.0,0.0284785,7.89096702687725e-06,128
+original,prior structured,Rosenbrock,F02B G-lattice,25,0.0078125,0.4375,1.647799,0.00045658049321141593,128
+original,prior structured,Rosenbrock,F02B G-lattice,50,0.015625,0.6953125,0.831274,0.00023033361041839844,128
+original,prior structured,Rosenbrock,F02B G-lattice,100,0.078125,0.859375,0.416347,0.00011536353560543087,128
+original,prior structured,Rosenbrock,F02B G-lattice,200,0.1328125,0.953125,0.152205,4.2173732335827096e-05,128
+original,prior structured,Rosenbrock,F02B G-lattice,500,0.34375,1.0,0.034933,9.679412579661956e-06,128
+original,prior structured,Rosenbrock,F02B Q-compass,25,0.0078125,0.4296875,1.6740935000000001,0.00046386630645608203,128
+original,prior structured,Rosenbrock,F02B Q-compass,50,0.0078125,0.6796875,0.836212,0.00023170185646993627,128
+original,prior structured,Rosenbrock,F02B Q-compass,100,0.046875,0.859375,0.362342,0.00010039955666389582,128
+original,prior structured,Rosenbrock,F02B Q-compass,200,0.078125,0.96875,0.108791,3.014436131892491e-05,128
+original,prior structured,Rosenbrock,F02B Q-compass,500,0.2109375,0.9921875,0.033519,9.28761429758936e-06,128
+original,prior structured,Rosenbrock,F02B Q-lattice,25,0.0078125,0.4375,1.6441675,0.0004555742587974508,128
+original,prior structured,Rosenbrock,F02B Q-lattice,50,0.0078125,0.6796875,0.832502,0.00023067387087835967,128
+original,prior structured,Rosenbrock,F02B Q-lattice,100,0.0390625,0.84375,0.370421,0.00010263812690495982,128
+original,prior structured,Rosenbrock,F02B Q-lattice,200,0.0859375,0.984375,0.118584,3.2857855361596007e-05,128
+original,prior structured,Rosenbrock,F02B Q-lattice,500,0.28125,1.0,0.0250515,6.94139650872818e-06,128
+original,prior structured,Rosenbrock,F02B Q-lattice+peak,25,0.0078125,0.4375,1.6441675,0.0004555742587974508,128
+original,prior structured,Rosenbrock,F02B Q-lattice+peak,50,0.0078125,0.6796875,0.8312080000000001,0.00023031532280410087,128
+original,prior structured,Rosenbrock,F02B Q-lattice+peak,100,0.0546875,0.8359375,0.370995,0.00010279717373233582,128
+original,prior structured,Rosenbrock,F02B Q-lattice+peak,200,0.1875,0.96875,0.1195595,3.312815184261568e-05,128
+original,prior structured,Rosenbrock,F02B Q-lattice+peak,500,0.453125,1.0,0.022398,6.206151288445553e-06,128
+original,prior structured,Rastrigin,F02A radius replay,25,0.0,0.421875,8.058204440857688,0.09999200982991957,128
+original,prior structured,Rastrigin,F02A radius replay,50,0.0703125,0.7734375,4.166534190668125,0.05170135987585338,128
+original,prior structured,Rastrigin,F02A radius replay,100,0.203125,0.953125,2.2749473369898907,0.028229186557921417,128
+original,prior structured,Rastrigin,F02A radius replay,200,0.359375,1.0,1.221067375556125,0.015151884258549114,128
+original,prior structured,Rastrigin,F02A radius replay,500,0.671875,1.0,0.41977229153719536,0.005208837205580695,128
+original,prior structured,Rastrigin,F02B G-lattice,25,0.0,0.421875,8.058047919255618,0.09999006759704528,128
+original,prior structured,Rastrigin,F02B G-lattice,50,0.0703125,0.7890625,4.121176710568422,0.051138531564747985,128
+original,prior structured,Rastrigin,F02B G-lattice,100,0.203125,0.953125,2.2935672157046016,0.028460235436010582,128
+original,prior structured,Rastrigin,F02B G-lattice,200,0.34375,1.0,1.2086781215690783,0.014998149463713565,128
+original,prior structured,Rastrigin,F02B G-lattice,500,0.640625,1.0,0.4585416908604141,0.0056899158610900545,128
+original,prior structured,Rastrigin,F02B Q-compass,25,0.0,0.421875,8.058204440857688,0.09999200982991957,128
+original,prior structured,Rastrigin,F02B Q-compass,50,0.0703125,0.7734375,4.136780698581719,0.05133215709687031,128
+original,prior structured,Rastrigin,F02B Q-compass,100,0.203125,0.953125,2.2705328109789846,0.028174407936763724,128
+original,prior structured,Rastrigin,F02B Q-compass,200,0.3671875,1.0,1.2026769049342265,0.014923682041454955,128
+original,prior structured,Rastrigin,F02B Q-compass,500,0.6875,1.0,0.40407019620630474,0.005013994287136492,128
+original,prior structured,Rastrigin,F02B Q-lattice,25,0.0,0.4140625,8.102844122961796,0.1005459311860379,128
+original,prior structured,Rastrigin,F02B Q-lattice,50,0.0703125,0.7890625,4.168366249099656,0.0517240933775955,128
+original,prior structured,Rastrigin,F02B Q-lattice,100,0.203125,0.9453125,2.2992135226584924,0.02853029888309484,128
+original,prior structured,Rastrigin,F02B Q-lattice,200,0.3671875,1.0,1.161661687952125,0.014414735661433097,128
+original,prior structured,Rastrigin,F02B Q-lattice,500,0.6953125,1.0,0.39476955105989847,0.004898585177361528,128
+original,prior structured,Rastrigin,F02B Q-lattice+peak,25,0.0,0.4140625,8.102844122961796,0.1005459311860379,128
+original,prior structured,Rastrigin,F02B Q-lattice+peak,50,0.0703125,0.7890625,4.168366249099656,0.0517240933775955,128
+original,prior structured,Rastrigin,F02B Q-lattice+peak,100,0.203125,0.9453125,2.2992135226584924,0.02853029888309484,128
+original,prior structured,Rastrigin,F02B Q-lattice+peak,200,0.359375,1.0,1.170518207690422,0.014524633742975987,128
+original,prior structured,Rastrigin,F02B Q-lattice+peak,500,0.71875,1.0,0.3697668105826016,0.004588333149142361,128
+original,prior structured,Ackley,F02A radius replay,25,0.0546875,0.734375,2.3320950000635077,0.1630538583948894,128
+original,prior structured,Ackley,F02A radius replay,50,0.5859375,0.984375,0.5394969751923906,0.0377201886694563,128
+original,prior structured,Ackley,F02A radius replay,100,0.890625,0.9921875,0.17428193586210156,0.012185327823297266,128
+original,prior structured,Ackley,F02A radius replay,200,0.9609375,1.0,0.04998480988492188,0.0034948045052408117,128
+original,prior structured,Ackley,F02A radius replay,500,0.9921875,1.0,0.004128255278828125,0.000288636591405438,128
+original,prior structured,Ackley,F02B G-lattice,25,0.0546875,0.734375,2.3220586272280705,0.16235214199179981,128
+original,prior structured,Ackley,F02B G-lattice,50,0.5625,0.984375,0.6338829872080938,0.04431940672757472,128
+original,prior structured,Ackley,F02B G-lattice,100,0.8515625,0.9921875,0.20667175581925,0.014449937591160507,128
+original,prior structured,Ackley,F02B G-lattice,200,0.953125,1.0,0.05033777911086719,0.003519483171497321,128
+original,prior structured,Ackley,F02B G-lattice,500,0.9921875,1.0,0.004128255278828125,0.000288636591405438,128
+original,prior structured,Ackley,F02B Q-compass,25,0.0546875,0.734375,2.3389595077916643,0.1635338064549071,128
+original,prior structured,Ackley,F02B Q-compass,50,0.5859375,0.984375,0.5520591711620781,0.038598503885051934,128
+original,prior structured,Ackley,F02B Q-compass,100,0.890625,0.9921875,0.17428193586210156,0.012185327823297266,128
+original,prior structured,Ackley,F02B Q-compass,200,0.9609375,1.0,0.04998480988492188,0.0034948045052408117,128
+original,prior structured,Ackley,F02B Q-compass,500,0.9921875,1.0,0.004128255278828125,0.000288636591405438,128
+original,prior structured,Ackley,F02B Q-lattice,25,0.0625,0.7421875,2.282210355490922,0.159566057180961,128
+original,prior structured,Ackley,F02B Q-lattice,50,0.5703125,0.984375,0.5539695361983125,0.03873207150990951,128
+original,prior structured,Ackley,F02B Q-lattice,100,0.8984375,0.9921875,0.17832275539102344,0.012467851140422079,128
+original,prior structured,Ackley,F02B Q-lattice,200,0.96875,1.0,0.02294605967157031,0.001604327252666388,128
+original,prior structured,Ackley,F02B Q-lattice,500,0.9921875,1.0,0.004128255278828125,0.000288636591405438,128
+original,prior structured,Ackley,F02B Q-lattice+peak,25,0.0625,0.7421875,2.282210355490922,0.159566057180961,128
+original,prior structured,Ackley,F02B Q-lattice+peak,50,0.5703125,0.984375,0.5539695361983125,0.03873207150990951,128
+original,prior structured,Ackley,F02B Q-lattice+peak,100,0.890625,0.9921875,0.18510876317322655,0.012942310693723225,128
+original,prior structured,Ackley,F02B Q-lattice+peak,200,0.9765625,1.0,0.018817804392742186,0.00131569066126095,128
+original,prior structured,Ackley,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Himmelblau,F02A radius replay,25,0.0078125,0.3984375,4.5909703125,0.005732863936194098,128
+original,prior structured,Himmelblau,F02A radius replay,50,0.0703125,0.90625,0.834865625,0.001042518401850512,128
+original,prior structured,Himmelblau,F02A radius replay,100,0.2109375,0.984375,0.20920234375,0.0002612364032470872,128
+original,prior structured,Himmelblau,F02A radius replay,200,0.5,1.0,0.03290546875,4.108991395278967e-05,128
+original,prior structured,Himmelblau,F02A radius replay,500,0.8046875,1.0,0.00631640625,7.887460630791435e-06,128
+original,prior structured,Himmelblau,F02B G-lattice,25,0.0078125,0.4140625,4.50022265625,0.005619544979547117,128
+original,prior structured,Himmelblau,F02B G-lattice,50,0.0859375,0.9375,0.62670703125,0.0007825853563526812,128
+original,prior structured,Himmelblau,F02B G-lattice,100,0.2421875,1.0,0.14876640625,0.00018576847752330684,128
+original,prior structured,Himmelblau,F02B G-lattice,200,0.484375,1.0,0.027061718749999998,3.3792671464438404e-05,128
+original,prior structured,Himmelblau,F02B G-lattice,500,0.78125,1.0,0.007153125,8.932293077987184e-06,128
+original,prior structured,Himmelblau,F02B Q-compass,25,0.0078125,0.3984375,4.5909703125,0.005732863936194098,128
+original,prior structured,Himmelblau,F02B Q-compass,50,0.0703125,0.8984375,0.881396875,0.0011006231829475978,128
+original,prior structured,Himmelblau,F02B Q-compass,100,0.2109375,0.9921875,0.19322421874999998,0.00024128410333107647,128
+original,prior structured,Himmelblau,F02B Q-compass,200,0.5390625,1.0,0.027222656249999998,3.3993638303021344e-05,128
+original,prior structured,Himmelblau,F02B Q-compass,500,0.7890625,1.0,0.00684296875,8.544992908485118e-06,128
+original,prior structured,Himmelblau,F02B Q-lattice,25,0.0078125,0.4140625,4.44107734375,0.005545688690800711,128
+original,prior structured,Himmelblau,F02B Q-lattice,50,0.09375,0.921875,0.66189453125,0.0008265249020312027,128
+original,prior structured,Himmelblau,F02B Q-lattice,100,0.2421875,1.0,0.113103125,0.00014123481143363484,128
+original,prior structured,Himmelblau,F02B Q-lattice,200,0.46875,1.0,0.02517890625,3.1441554566453576e-05,128
+original,prior structured,Himmelblau,F02B Q-lattice,500,0.8515625,1.0,0.0046429687499999995,5.797795736399938e-06,128
+original,prior structured,Himmelblau,F02B Q-lattice+peak,25,0.0078125,0.4140625,4.44107734375,0.005545688690800711,128
+original,prior structured,Himmelblau,F02B Q-lattice+peak,50,0.0859375,0.9296875,0.63581015625,0.0007939526651059257,128
+original,prior structured,Himmelblau,F02B Q-lattice+peak,100,0.2578125,1.0,0.0845078125,0.00010552710159959302,128
+original,prior structured,Himmelblau,F02B Q-lattice+peak,200,0.4921875,1.0,0.0210390625,2.6272024092419708e-05,128
+original,prior structured,Himmelblau,F02B Q-lattice+peak,500,0.8828125,1.0,0.00380859375,4.755889990736951e-06,128
+original,prior structured,Gaussian mixture,F02A radius replay,25,0.015625,0.515625,0.25173230863872664,0.2517323013890881,128
+original,prior structured,Gaussian mixture,F02A radius replay,50,0.0546875,0.8828125,0.08265888883897665,0.08265888645848336,128
+original,prior structured,Gaussian mixture,F02A radius replay,100,0.171875,0.9140625,0.061251491270726655,0.061251489506745,128
+original,prior structured,Gaussian mixture,F02A radius replay,200,0.4140625,1.0,0.03247086061234382,0.032470859677215524,128
+original,prior structured,Gaussian mixture,F02A radius replay,500,0.921875,1.0,0.003117239972070319,0.0031172398822969277,128
+original,prior structured,Gaussian mixture,F02B G-lattice,25,0.015625,0.53125,0.24942668391571102,0.24942667673247212,128
+original,prior structured,Gaussian mixture,F02B G-lattice,50,0.0546875,0.8828125,0.08031335984010166,0.08031335752715726,128
+original,prior structured,Gaussian mixture,F02B G-lattice,100,0.1484375,0.9140625,0.06160059412374228,0.061600592349706815,128
+original,prior structured,Gaussian mixture,F02B G-lattice,200,0.28125,0.9765625,0.0439825779741954,0.04398257670754117,128
+original,prior structured,Gaussian mixture,F02B G-lattice,500,0.8125,1.0,0.009051638023929706,0.00905163776325159,128
+original,prior structured,Gaussian mixture,F02B Q-compass,25,0.015625,0.515625,0.2511630611936641,0.2511630539604193,128
+original,prior structured,Gaussian mixture,F02B Q-compass,50,0.0546875,0.8828125,0.08207106671093758,0.08207106434737299,128
+original,prior structured,Gaussian mixture,F02B Q-compass,100,0.171875,0.9140625,0.06168080609235165,0.061680804316006164,128
+original,prior structured,Gaussian mixture,F02B Q-compass,200,0.390625,1.0,0.033249006690703194,0.033249005733165075,128
+original,prior structured,Gaussian mixture,F02B Q-compass,500,0.890625,1.0,0.005306293395937511,0.005306293243121572,128
+original,prior structured,Gaussian mixture,F02B Q-lattice,25,0.015625,0.53125,0.244125972641836,0.2441259656112523,128
+original,prior structured,Gaussian mixture,F02B Q-lattice,50,0.0546875,0.8828125,0.08193297728089072,0.08193297492130296,128
+original,prior structured,Gaussian mixture,F02B Q-lattice,100,0.15625,0.9140625,0.06133071606505478,0.061330714298791535,128
+original,prior structured,Gaussian mixture,F02B Q-lattice,200,0.3203125,0.984375,0.04108445458282821,0.04108445339963703,128
+original,prior structured,Gaussian mixture,F02B Q-lattice,500,0.828125,1.0,0.008893876876625018,0.008893876620490265,128
+original,prior structured,Gaussian mixture,F02B Q-lattice+peak,25,0.015625,0.53125,0.244125972641836,0.2441259656112523,128
+original,prior structured,Gaussian mixture,F02B Q-lattice+peak,50,0.0625,0.8828125,0.08198086493071884,0.08198086256975197,128
+original,prior structured,Gaussian mixture,F02B Q-lattice+peak,100,0.1640625,0.921875,0.060414389298859464,0.06041438755898551,128
+original,prior structured,Gaussian mixture,F02B Q-lattice+peak,200,0.3046875,0.9765625,0.04290294479356258,0.04290294355800071,128
+original,prior structured,Gaussian mixture,F02B Q-lattice+peak,500,0.8671875,1.0,0.006398491496781264,0.006398491312511112,128
+unstructured,unstructured,Random,F02A radius replay,25,0.0078125,0.2578125,0.032523768105226565,0.03252993908619864,128
+unstructured,unstructured,Random,F02A radius replay,50,0.015625,0.4609375,0.018598459774257812,0.018601988600960965,128
+unstructured,unstructured,Random,F02A radius replay,100,0.0234375,0.7109375,0.007777978325085937,0.0077794540998513345,128
+unstructured,unstructured,Random,F02A radius replay,200,0.0625,0.9609375,0.0031057737035,0.003106362985478824,128
+unstructured,unstructured,Random,F02A radius replay,500,0.15625,1.0,0.0010113114093984374,0.0010115032931753741,128
+unstructured,unstructured,Random,F02B G-lattice,25,0.0078125,0.2578125,0.032523768105226565,0.03252993908619864,128
+unstructured,unstructured,Random,F02B G-lattice,50,0.015625,0.4609375,0.018598459774257812,0.018601988600960965,128
+unstructured,unstructured,Random,F02B G-lattice,100,0.0234375,0.7109375,0.007777978325085937,0.0077794540998513345,128
+unstructured,unstructured,Random,F02B G-lattice,200,0.0625,0.96875,0.003011534737398437,0.003012106138704126,128
+unstructured,unstructured,Random,F02B G-lattice,500,0.1484375,1.0,0.000965126032125,0.0009653091528003359,128
+unstructured,unstructured,Random,F02B Q-compass,25,0.0078125,0.2578125,0.032523768105226565,0.03252993908619864,128
+unstructured,unstructured,Random,F02B Q-compass,50,0.015625,0.4609375,0.018598459774257812,0.018601988600960965,128
+unstructured,unstructured,Random,F02B Q-compass,100,0.0234375,0.7109375,0.007777978325085937,0.0077794540998513345,128
+unstructured,unstructured,Random,F02B Q-compass,200,0.0625,0.9609375,0.0031057737035,0.003106362985478824,128
+unstructured,unstructured,Random,F02B Q-compass,500,0.15625,1.0,0.000984258952703125,0.0009844457036124622,128
+unstructured,unstructured,Random,F02B Q-lattice,25,0.0078125,0.2578125,0.032523768105226565,0.03252993908619864,128
+unstructured,unstructured,Random,F02B Q-lattice,50,0.015625,0.4609375,0.018598459774257812,0.018601988600960965,128
+unstructured,unstructured,Random,F02B Q-lattice,100,0.0234375,0.7109375,0.007735550494859375,0.0077370182194710455,128
+unstructured,unstructured,Random,F02B Q-lattice,200,0.0625,0.953125,0.003098719546484375,0.0030993074900245356,128
+unstructured,unstructured,Random,F02B Q-lattice,500,0.15625,1.0,0.000908056353390625,0.0009082286458033681,128
+unstructured,unstructured,Random,F02B Q-lattice+peak,25,0.0078125,0.2578125,0.032523768105226565,0.03252993908619864,128
+unstructured,unstructured,Random,F02B Q-lattice+peak,50,0.015625,0.4609375,0.018598459774257812,0.018601988600960965,128
+unstructured,unstructured,Random,F02B Q-lattice+peak,100,0.0234375,0.7109375,0.007735550494859375,0.0077370182194710455,128
+unstructured,unstructured,Random,F02B Q-lattice+peak,200,0.0625,0.953125,0.003098719546484375,0.0030993074900245356,128
+unstructured,unstructured,Random,F02B Q-lattice+peak,500,0.15625,1.0,0.000908056353390625,0.0009082286458033681,128
+original,prior structured,Symmetry,F02A radius replay,25,0.0234375,0.40625,2.04001953125,0.0023129473143424033,128
+original,prior structured,Symmetry,F02A radius replay,50,0.2734375,0.9453125,0.4175734375,0.0004734392715419501,128
+original,prior structured,Symmetry,F02A radius replay,100,0.734375,1.0,0.0849265625,9.628861961451247e-05,128
+original,prior structured,Symmetry,F02A radius replay,200,0.96875,1.0,0.01082890625,1.2277671485260771e-05,128
+original,prior structured,Symmetry,F02A radius replay,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Symmetry,F02B G-lattice,25,0.0234375,0.4140625,1.96721796875,0.002230405860260771,128
+original,prior structured,Symmetry,F02B G-lattice,50,0.2890625,0.9453125,0.389709375,0.00044184736394557825,128
+original,prior structured,Symmetry,F02B G-lattice,100,0.828125,1.0,0.0543796875,6.165497448979592e-05,128
+original,prior structured,Symmetry,F02B G-lattice,200,0.984375,1.0,0.00368984375,4.183496315192744e-06,128
+original,prior structured,Symmetry,F02B G-lattice,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Symmetry,F02B Q-compass,25,0.0234375,0.40625,2.04001953125,0.0023129473143424033,128
+original,prior structured,Symmetry,F02B Q-compass,50,0.2734375,0.9453125,0.4175734375,0.0004734392715419501,128
+original,prior structured,Symmetry,F02B Q-compass,100,0.75,1.0,0.08136171875,9.22468466553288e-05,128
+original,prior structured,Symmetry,F02B Q-compass,200,0.96875,1.0,0.01082890625,1.2277671485260771e-05,128
+original,prior structured,Symmetry,F02B Q-compass,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Symmetry,F02B Q-lattice,25,0.03125,0.421875,1.98250703125,0.0022477403982426305,128
+original,prior structured,Symmetry,F02B Q-lattice,50,0.3125,0.96875,0.36904453125,0.00041841783588435373,128
+original,prior structured,Symmetry,F02B Q-lattice,100,0.859375,1.0,0.04639921875,5.260682397959184e-05,128
+original,prior structured,Symmetry,F02B Q-lattice,200,0.9921875,1.0,0.00118828125,1.3472576530612246e-06,128
+original,prior structured,Symmetry,F02B Q-lattice,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Symmetry,F02B Q-lattice+peak,25,0.03125,0.421875,1.98250703125,0.0022477403982426305,128
+original,prior structured,Symmetry,F02B Q-lattice+peak,50,0.296875,0.96875,0.372859375,0.00042274305555555555,128
+original,prior structured,Symmetry,F02B Q-lattice+peak,100,0.84375,1.0,0.03962578125,4.492718962585034e-05,128
+original,prior structured,Symmetry,F02B Q-lattice+peak,200,1.0,1.0,0.0,0.0,128
+original,prior structured,Symmetry,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Vertical,F02A radius replay,25,0.0234375,0.203125,0.053362610390625,0.0021345022811227188,128
+original,prior structured,Vertical,F02A radius replay,50,0.21875,0.6484375,0.004377518046875,0.00017510054677445322,128
+original,prior structured,Vertical,F02A radius replay,100,0.5078125,1.0,1.842734375e-06,7.370930129069871e-08,128
+original,prior structured,Vertical,F02A radius replay,200,0.875,1.0,3.015625e-08,1.2062487937512062e-09,128
+original,prior structured,Vertical,F02A radius replay,500,0.9765625,1.0,2.3437500000000003e-10,9.374990625009374e-12,128
+original,prior structured,Vertical,F02B G-lattice,25,0.0234375,0.2109375,0.052112659765625,0.002084504306120694,128
+original,prior structured,Vertical,F02B G-lattice,50,0.25,0.734375,0.00328349765625,0.00013133977491022508,128
+original,prior structured,Vertical,F02B G-lattice,100,0.671875,1.0,1.491484375e-06,5.965931534068465e-08,128
+original,prior structured,Vertical,F02B G-lattice,200,0.890625,1.0,8.8203125e-08,3.528121471878528e-09,128
+original,prior structured,Vertical,F02B G-lattice,500,0.9765625,1.0,4.687500000000001e-10,1.8749981250018748e-11,128
+original,prior structured,Vertical,F02B Q-compass,25,0.0234375,0.203125,0.053362610390625,0.0021345022811227188,128
+original,prior structured,Vertical,F02B Q-compass,50,0.21875,0.6484375,0.004377518046875,0.00017510054677445322,128
+original,prior structured,Vertical,F02B Q-compass,100,0.515625,1.0,1.991328125e-06,7.965304534695466e-08,128
+original,prior structured,Vertical,F02B Q-compass,200,0.875,1.0,6.718749999999999e-08,2.6874973125026874e-09,128
+original,prior structured,Vertical,F02B Q-compass,500,0.96875,1.0,3.125e-10,1.24999875000125e-11,128
+original,prior structured,Vertical,F02B Q-lattice,25,0.0234375,0.2109375,0.052112659765625,0.002084504306120694,128
+original,prior structured,Vertical,F02B Q-lattice,50,0.28125,0.9765625,0.000862334609375,3.4493349881650125e-05,128
+original,prior structured,Vertical,F02B Q-lattice,100,0.890625,1.0,2.33203125e-07,9.328115671884328e-09,128
+original,prior structured,Vertical,F02B Q-lattice,200,0.984375,1.0,7.8125e-10,3.124996875003125e-11,128
+original,prior structured,Vertical,F02B Q-lattice,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Vertical,F02B Q-lattice+peak,25,0.0234375,0.2109375,0.052112659765625,0.002084504306120694,128
+original,prior structured,Vertical,F02B Q-lattice+peak,50,0.2734375,0.9765625,0.000862276640625,3.449103113396887e-05,128
+original,prior structured,Vertical,F02B Q-lattice+peak,100,0.9375,1.0,1.1460937499999999e-07,4.584370415629584e-09,128
+original,prior structured,Vertical,F02B Q-lattice+peak,200,0.9921875,1.0,7.03125e-10,2.8124971875028125e-11,128
+original,prior structured,Vertical,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Horizontal,F02A radius replay,25,0.0390625,0.2890625,0.058518517734375,0.0023407383686366314,128
+original,prior structured,Horizontal,F02A radius replay,50,0.296875,0.7421875,0.00461193125,0.0001844770655229345,128
+original,prior structured,Horizontal,F02A radius replay,100,0.6171875,1.0,7.2859375e-07,2.9143720856279142e-08,128
+original,prior structured,Horizontal,F02A radius replay,200,0.9140625,1.0,3.34375e-08,1.3374986625013373e-09,128
+original,prior structured,Horizontal,F02A radius replay,500,0.984375,1.0,2.03125e-09,8.124991875008125e-11,128
+original,prior structured,Horizontal,F02B G-lattice,25,0.0390625,0.296875,0.058206016484375,0.0023282383311366687,128
+original,prior structured,Horizontal,F02B G-lattice,50,0.328125,0.8359375,0.00211214171875,8.448558426441574e-05,128
+original,prior structured,Horizontal,F02B G-lattice,100,0.7109375,1.0,9.6375e-07,3.854996145003855e-08,128
+original,prior structured,Horizontal,F02B G-lattice,200,0.8984375,1.0,4.6796875e-08,1.871873128126872e-09,128
+original,prior structured,Horizontal,F02B G-lattice,500,0.984375,1.0,1.3281250000000001e-09,5.312494687505312e-11,128
+original,prior structured,Horizontal,F02B Q-compass,25,0.0390625,0.2890625,0.058518517734375,0.0023407383686366314,128
+original,prior structured,Horizontal,F02B Q-compass,50,0.296875,0.7421875,0.00461193125,0.0001844770655229345,128
+original,prior structured,Horizontal,F02B Q-compass,100,0.6171875,1.0,6.48984375e-07,2.5959349040650957e-08,128
+original,prior structured,Horizontal,F02B Q-compass,200,0.921875,1.0,2.0234374999999998e-08,8.093741906258093e-10,128
+original,prior structured,Horizontal,F02B Q-compass,500,0.9765625,1.0,2.03125e-09,8.124991875008125e-11,128
+original,prior structured,Horizontal,F02B Q-lattice,25,0.0390625,0.296875,0.058206016484375,0.0023282383311366687,128
+original,prior structured,Horizontal,F02B Q-lattice,50,0.421875,0.984375,0.00015881953125,6.3527748972251035e-06,128
+original,prior structured,Horizontal,F02B Q-lattice,100,0.875,1.0,3.384375e-07,1.3537486462513536e-08,128
+original,prior structured,Horizontal,F02B Q-lattice,200,0.984375,1.0,3.90625e-09,1.5624984375015624e-10,128
+original,prior structured,Horizontal,F02B Q-lattice,500,0.9921875,1.0,7.8125e-11,3.124996875003125e-12,128
+original,prior structured,Horizontal,F02B Q-lattice+peak,25,0.0390625,0.296875,0.058206016484375,0.0023282383311366687,128
+original,prior structured,Horizontal,F02B Q-lattice+peak,50,0.3984375,0.984375,0.000158790078125,6.351596773403227e-06,128
+original,prior structured,Horizontal,F02B Q-lattice+peak,100,0.9296875,1.0,7.8125e-08,3.124996875003125e-09,128
+original,prior structured,Horizontal,F02B Q-lattice+peak,200,0.9921875,1.0,1.125e-08,4.4999955000045e-10,128
+original,prior structured,Horizontal,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Diagonal sum,F02A radius replay,25,0.0234375,0.2421875,5.531490921875,0.0005643801153887064,128
+original,prior structured,Diagonal sum,F02A radius replay,50,0.2421875,0.703125,0.41437146874999997,4.2278478017937446e-05,128
+original,prior structured,Diagonal sum,F02A radius replay,100,0.5546875,1.0,0.000149296875,1.5232816745021744e-08,128
+original,prior structured,Diagonal sum,F02A radius replay,200,0.8984375,1.0,1.2117187499999999e-05,1.236321233465658e-09,128
+original,prior structured,Diagonal sum,F02A radius replay,500,0.984375,1.0,1.328125e-07,1.3550909715613274e-11,128
+original,prior structured,Diagonal sum,F02B G-lattice,25,0.0234375,0.2421875,5.531491046875,0.0005643801281425037,128
+original,prior structured,Diagonal sum,F02B G-lattice,50,0.234375,0.7265625,0.43781358593749997,4.4670286119965784e-05,128
+original,prior structured,Diagonal sum,F02B G-lattice,100,0.6171875,1.0,9.77265625e-05,9.971078213682733e-09,128
+original,prior structured,Diagonal sum,F02B G-lattice,200,0.953125,1.0,2.875e-06,2.9333733972621674e-10,128
+original,prior structured,Diagonal sum,F02B G-lattice,500,0.9921875,1.0,7.8125e-09,7.971123362125455e-13,128
+original,prior structured,Diagonal sum,F02B Q-compass,25,0.0234375,0.2421875,5.531490921875,0.0005643801153887064,128
+original,prior structured,Diagonal sum,F02B Q-compass,50,0.2421875,0.71875,0.39873971874999997,4.068356464045387e-05,128
+original,prior structured,Diagonal sum,F02B Q-compass,100,0.546875,1.0,0.0001361953125,1.3896059357193307e-08,128
+original,prior structured,Diagonal sum,F02B Q-compass,200,0.9296875,1.0,9.3828125e-06,9.573319157912673e-10,128
+original,prior structured,Diagonal sum,F02B Q-compass,500,0.9765625,1.0,2.34375e-07,2.391337008637637e-11,128
+original,prior structured,Diagonal sum,F02B Q-lattice,25,0.0234375,0.2421875,5.531490921875,0.0005643801153887064,128
+original,prior structured,Diagonal sum,F02B Q-lattice,50,0.25,0.84375,0.2502823359375,2.5536401601519842e-05,128
+original,prior structured,Diagonal sum,F02B Q-lattice,100,0.75,1.0,6.0703125e-05,6.193562852371479e-09,128
+original,prior structured,Diagonal sum,F02B Q-lattice,200,0.953125,1.0,4.6953125e-06,4.790645140637399e-10,128
+original,prior structured,Diagonal sum,F02B Q-lattice,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Diagonal sum,F02B Q-lattice+peak,25,0.0234375,0.2421875,5.531490921875,0.0005643801153887064,128
+original,prior structured,Diagonal sum,F02B Q-lattice+peak,50,0.2578125,0.84375,0.2502658828125,2.553472288293978e-05,128
+original,prior structured,Diagonal sum,F02B Q-lattice+peak,100,0.859375,1.0,3.89296875e-05,3.972010771347115e-09,128
+original,prior structured,Diagonal sum,F02B Q-lattice+peak,200,0.96875,1.0,3.015625e-06,3.0768536177804257e-10,128
+original,prior structured,Diagonal sum,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Diagonal difference,F02A radius replay,25,0.046875,0.2890625,4.812752078125,0.0004910469187335683,128
+original,prior structured,Diagonal difference,F02A radius replay,50,0.28125,0.6953125,0.3284440703125,3.351127298585017e-05,128
+original,prior structured,Diagonal difference,F02A radius replay,100,0.5234375,1.0,0.000167484375,1.708849426372455e-08,128
+original,prior structured,Diagonal difference,F02A radius replay,200,0.9140625,1.0,1.59296875e-05,1.6253120535373805e-09,128
+original,prior structured,Diagonal difference,F02A radius replay,500,0.984375,1.0,1.5625e-08,1.594224672425091e-12,128
+original,prior structured,Diagonal difference,F02B G-lattice,25,0.046875,0.296875,4.687754921875,0.00047829341150305794,128
+original,prior structured,Diagonal difference,F02B G-lattice,50,0.2734375,0.71875,0.30498859375,3.111810182172691e-05,128
+original,prior structured,Diagonal difference,F02B G-lattice,100,0.6640625,1.0,9.465625e-05,9.657813065551201e-09,128
+original,prior structured,Diagonal difference,F02B G-lattice,200,0.96875,1.0,9.609375e-07,9.80448173541431e-11,128
+original,prior structured,Diagonal difference,F02B G-lattice,500,0.9921875,1.0,7.8125e-09,7.971123362125455e-13,128
+original,prior structured,Diagonal difference,F02B Q-compass,25,0.046875,0.2890625,4.812752078125,0.0004910469187335683,128
+original,prior structured,Diagonal difference,F02B Q-compass,50,0.2734375,0.7109375,0.3128137421875,3.191650468281178e-05,128
+original,prior structured,Diagonal difference,F02B Q-compass,100,0.546875,1.0,0.0001356484375,1.3840261493658429e-08,128
+original,prior structured,Diagonal difference,F02B Q-compass,200,0.890625,1.0,1.0320312500000001e-05,1.0529853961367728e-09,128
+original,prior structured,Diagonal difference,F02B Q-compass,500,0.9765625,1.0,8.593750000000001e-08,8.768235698338e-12,128
+original,prior structured,Diagonal difference,F02B Q-lattice,25,0.046875,0.296875,4.687754921875,0.00047829341150305794,128
+original,prior structured,Diagonal difference,F02B Q-lattice,50,0.328125,0.84375,0.1799428828125,1.8359640538047e-05,128
+original,prior structured,Diagonal difference,F02B Q-lattice,100,0.7890625,1.0,3.140625e-05,3.204391591574433e-09,128
+original,prior structured,Diagonal difference,F02B Q-lattice,200,0.96875,1.0,1.28125e-06,1.3072642313885745e-10,128
+original,prior structured,Diagonal difference,F02B Q-lattice,500,1.0,1.0,0.0,0.0,128
+original,prior structured,Diagonal difference,F02B Q-lattice+peak,25,0.046875,0.296875,4.687754921875,0.00047829341150305794,128
+original,prior structured,Diagonal difference,F02B Q-lattice+peak,50,0.3125,0.84375,0.179938515625,1.8359194952251057e-05,128
+original,prior structured,Diagonal difference,F02B Q-lattice+peak,100,0.84375,1.0,2.0171875e-05,2.058144052100793e-09,128
+original,prior structured,Diagonal difference,F02B Q-lattice+peak,200,0.9921875,1.0,6.328125e-07,6.456609923321619e-11,128
+original,prior structured,Diagonal difference,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+shifted,prior structured,Sphere shifted,F02A radius replay,25,0.03125,0.6328125,0.45375,0.009075,128
+shifted,prior structured,Sphere shifted,F02A radius replay,50,0.296875,0.9765625,0.052734375,0.0010546875,128
+shifted,prior structured,Sphere shifted,F02A radius replay,100,0.5859375,1.0,0.012968750000000001,0.000259375,128
+shifted,prior structured,Sphere shifted,F02A radius replay,200,0.8828125,1.0,0.002109375,4.21875e-05,128
+shifted,prior structured,Sphere shifted,F02A radius replay,500,0.953125,1.0,0.00078125,1.5625e-05,128
+shifted,prior structured,Sphere shifted,F02B G-lattice,25,0.03125,0.640625,0.44125,0.008825,128
+shifted,prior structured,Sphere shifted,F02B G-lattice,50,0.3828125,0.9921875,0.023359375,0.0004671875,128
+shifted,prior structured,Sphere shifted,F02B G-lattice,100,0.765625,1.0,0.003515625,7.031250000000001e-05,128
+shifted,prior structured,Sphere shifted,F02B G-lattice,200,0.9375,1.0,0.000703125,1.4062500000000001e-05,128
+shifted,prior structured,Sphere shifted,F02B G-lattice,500,0.984375,1.0,0.00015625,3.125e-06,128
+shifted,prior structured,Sphere shifted,F02B Q-compass,25,0.03125,0.6328125,0.45375,0.009075,128
+shifted,prior structured,Sphere shifted,F02B Q-compass,50,0.3046875,0.9765625,0.047578125,0.0009515625,128
+shifted,prior structured,Sphere shifted,F02B Q-compass,100,0.578125,1.0,0.013203125000000001,0.00026406250000000003,128
+shifted,prior structured,Sphere shifted,F02B Q-compass,200,0.875,1.0,0.002109375,4.21875e-05,128
+shifted,prior structured,Sphere shifted,F02B Q-compass,500,0.9453125,1.0,0.00078125,1.5625e-05,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice,25,0.03125,0.640625,0.44125,0.008825,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice,50,0.4609375,0.9921875,0.018671875,0.0003734375,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice,100,0.875,1.0,0.001953125,3.90625e-05,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice,200,0.9765625,1.0,0.000234375,4.6875000000000004e-06,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice,500,0.9921875,1.0,7.8125e-05,1.5625e-06,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice+peak,25,0.03125,0.640625,0.44125,0.008825,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice+peak,50,0.4296875,0.9921875,0.018515625,0.00037031250000000004,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice+peak,100,0.8125,1.0,0.001875,3.7500000000000003e-05,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice+peak,200,0.984375,1.0,0.00015625,3.125e-06,128
+shifted,prior structured,Sphere shifted,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+shifted,prior structured,Rosenbrock shifted,F02A radius replay,25,0.0,0.375,1.620334,0.0004489703518980327,128
+shifted,prior structured,Rosenbrock shifted,F02A radius replay,50,0.0078125,0.6953125,0.7156195,0.0001982874757550568,128
+shifted,prior structured,Rosenbrock shifted,F02A radius replay,100,0.0390625,0.859375,0.312961,8.671681906345248e-05,128
+shifted,prior structured,Rosenbrock shifted,F02A radius replay,200,0.0625,0.9765625,0.1193885,3.308077029648102e-05,128
+shifted,prior structured,Rosenbrock shifted,F02A radius replay,500,0.171875,1.0,0.023455,6.4990302022720975e-06,128
+shifted,prior structured,Rosenbrock shifted,F02B G-lattice,25,0.0,0.375,1.6172105,0.00044810487669714604,128
+shifted,prior structured,Rosenbrock shifted,F02B G-lattice,50,0.0078125,0.6875,0.743075,0.00020589498476032141,128
+shifted,prior structured,Rosenbrock shifted,F02B G-lattice,100,0.03125,0.890625,0.3058675,8.47513161540593e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B G-lattice,200,0.0703125,0.96875,0.1145285,3.173413688002217e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B G-lattice,500,0.25,1.0,0.0271005,7.509143807148795e-06,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-compass,25,0.0,0.375,1.620334,0.0004489703518980327,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-compass,50,0.0078125,0.6953125,0.7156195,0.0001982874757550568,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-compass,100,0.03125,0.859375,0.3090405,8.563050706566916e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-compass,200,0.046875,0.9609375,0.1262945,3.499431975616514e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-compass,500,0.1796875,1.0,0.022193,6.14934885009698e-06,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice,25,0.0,0.375,1.616579,0.0004479298974785259,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice,50,0.0078125,0.6953125,0.7340015,0.00020338085342200057,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice,100,0.0234375,0.859375,0.3278885,9.08530063729565e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice,200,0.109375,0.96875,0.12443800000000001,3.4479911332779165e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice,500,0.2578125,1.0,0.021509,5.9598226655583265e-06,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice+peak,25,0.0,0.375,1.616579,0.0004479298974785259,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice+peak,50,0.0078125,0.703125,0.706582,0.0001957833194790801,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice+peak,100,0.0234375,0.8828125,0.2780585,7.704585757827653e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice+peak,200,0.1015625,0.9921875,0.0871695,2.415336658354115e-05,128
+shifted,prior structured,Rosenbrock shifted,F02B Q-lattice+peak,500,0.296875,1.0,0.018418,5.103352729287891e-06,128
+shifted,prior structured,Rastrigin shifted,F02A radius replay,25,0.015625,0.40625,8.799482142149296,0.10919031793171322,128
+shifted,prior structured,Rastrigin shifted,F02A radius replay,50,0.0625,0.7890625,4.845564818038047,0.060127261410756964,128
+shifted,prior structured,Rastrigin shifted,F02A radius replay,100,0.1484375,0.9453125,2.895923584479102,0.035934707496091955,128
+shifted,prior structured,Rastrigin shifted,F02A radius replay,200,0.2890625,1.0,1.4830674346438126,0.018402969866517026,128
+shifted,prior structured,Rastrigin shifted,F02A radius replay,500,0.6015625,1.0,0.6400603181129922,0.007942329844101564,128
+shifted,prior structured,Rastrigin shifted,F02B G-lattice,25,0.015625,0.4140625,8.734221413534234,0.108380515764856,128
+shifted,prior structured,Rastrigin shifted,F02B G-lattice,50,0.0625,0.796875,4.807698177155196,0.05965738483277067,128
+shifted,prior structured,Rastrigin shifted,F02B G-lattice,100,0.1484375,0.9375,3.0083392315992032,0.03732964188555423,128
+shifted,prior structured,Rastrigin shifted,F02B G-lattice,200,0.265625,0.9921875,1.6578781620525236,0.020572147392567325,128
+shifted,prior structured,Rastrigin shifted,F02B G-lattice,500,0.5390625,1.0,0.6420600192255548,0.007967143577082874,128
+shifted,prior structured,Rastrigin shifted,F02B Q-compass,25,0.015625,0.40625,8.799482142149296,0.10919031793171322,128
+shifted,prior structured,Rastrigin shifted,F02B Q-compass,50,0.0625,0.7890625,4.845564818038047,0.060127261410756964,128
+shifted,prior structured,Rastrigin shifted,F02B Q-compass,100,0.1484375,0.9453125,2.922329317563367,0.036262368867990225,128
+shifted,prior structured,Rastrigin shifted,F02B Q-compass,200,0.296875,1.0,1.384958180120172,0.01718555950981357,128
+shifted,prior structured,Rastrigin shifted,F02B Q-compass,500,0.609375,1.0,0.562220017587211,0.006976431280412434,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice,25,0.015625,0.4140625,8.734221413534234,0.108380515764856,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice,50,0.0625,0.796875,4.806888285240141,0.05964733511004079,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice,100,0.1484375,0.9453125,2.937976478176875,0.03645653011685892,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice,200,0.265625,0.9921875,1.556768617158086,0.01931750727004554,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice,500,0.625,1.0,0.48354443133771097,0.006000167889309222,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice+peak,25,0.015625,0.4140625,8.734221413534234,0.108380515764856,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice+peak,50,0.0625,0.796875,4.8090899267290155,0.059674654664789405,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice+peak,100,0.1484375,0.9453125,2.94101937694168,0.03649428859834632,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice+peak,200,0.2578125,0.9921875,1.5930941899606328,0.019768261164341515,128
+shifted,prior structured,Rastrigin shifted,F02B Q-lattice+peak,500,0.5859375,1.0,0.5698754850948516,0.007071425840043531,128
+shifted,prior structured,Ackley shifted,F02A radius replay,25,0.0546875,0.578125,2.7212626246479843,0.19026342007618657,128
+shifted,prior structured,Ackley shifted,F02A radius replay,50,0.4140625,0.953125,1.1819799940445157,0.08264088665739532,128
+shifted,prior structured,Ackley shifted,F02A radius replay,100,0.703125,0.984375,0.5057453917526875,0.03536036803323403,128
+shifted,prior structured,Ackley shifted,F02A radius replay,200,0.84375,1.0,0.19237842104291406,0.013450585770352195,128
+shifted,prior structured,Ackley shifted,F02A radius replay,500,0.984375,1.0,0.00825651055765625,0.000577273182810876,128
+shifted,prior structured,Ackley shifted,F02B G-lattice,25,0.03125,0.609375,2.6894943877332422,0.18804226973573704,128
+shifted,prior structured,Ackley shifted,F02B G-lattice,50,0.4296875,0.9609375,1.0855123172404375,0.07589612415292282,128
+shifted,prior structured,Ackley shifted,F02B G-lattice,100,0.671875,0.984375,0.6218902851516719,0.043480909006501325,128
+shifted,prior structured,Ackley shifted,F02B G-lattice,200,0.828125,1.0,0.2842504085076172,0.019874029941416762,128
+shifted,prior structured,Ackley shifted,F02B G-lattice,500,0.9921875,1.0,0.004128255278828125,0.000288636591405438,128
+shifted,prior structured,Ackley shifted,F02B Q-compass,25,0.0546875,0.578125,2.7212626246479843,0.19026342007618657,128
+shifted,prior structured,Ackley shifted,F02B Q-compass,50,0.421875,0.953125,1.1798793099523828,0.08249401243208215,128
+shifted,prior structured,Ackley shifted,F02B Q-compass,100,0.703125,0.984375,0.49577733693751563,0.03466342824379094,128
+shifted,prior structured,Ackley shifted,F02B Q-compass,200,0.84375,1.0,0.19050307802865624,0.013319466791802731,128
+shifted,prior structured,Ackley shifted,F02B Q-compass,500,0.984375,1.0,0.00825651055765625,0.000577273182810876,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice,25,0.03125,0.609375,2.6934731691992266,0.1883204555170715,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice,50,0.453125,0.9609375,1.0680556207253438,0.07467559852187557,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice,100,0.6875,0.984375,0.5716802127960391,0.03997035475049994,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice,200,0.8515625,1.0,0.2726458824911094,0.019062672453070896,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice,500,1.0,1.0,0.0,0.0,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice+peak,25,0.03125,0.609375,2.6934731691992266,0.1883204555170715,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice+peak,50,0.453125,0.9609375,1.0680556207253438,0.07467559852187557,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice+peak,100,0.6953125,0.984375,0.5510745011389453,0.038529658384970154,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice+peak,200,0.8671875,1.0,0.2479119155551875,0.01733333949613567,128
+shifted,prior structured,Ackley shifted,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+shifted,prior structured,Himmelblau shifted,F02A radius replay,25,0.0390625,0.4765625,4.2634203125,0.005323843739050234,128
+shifted,prior structured,Himmelblau shifted,F02A radius replay,50,0.09375,0.9609375,0.64020546875,0.0007994412060470306,128
+shifted,prior structured,Himmelblau shifted,F02A radius replay,100,0.203125,0.9921875,0.20866796875,0.00026056911529761764,128
+shifted,prior structured,Himmelblau shifted,F02A radius replay,200,0.3671875,1.0,0.0401375,5.012073931571314e-05,128
+shifted,prior structured,Himmelblau shifted,F02A radius replay,500,0.6015625,1.0,0.01436796875,1.7941655963003747e-05,128
+shifted,prior structured,Himmelblau shifted,F02B G-lattice,25,0.0390625,0.453125,4.35007421875,0.005432050723686659,128
+shifted,prior structured,Himmelblau shifted,F02B G-lattice,50,0.09375,0.9765625,0.58304296875,0.00072806090679734,128
+shifted,prior structured,Himmelblau shifted,F02B G-lattice,100,0.2265625,1.0,0.15934921875,0.00019898351051090126,128
+shifted,prior structured,Himmelblau shifted,F02B G-lattice,200,0.34375,1.0,0.05181171875,6.469863965039668e-05,128
+shifted,prior structured,Himmelblau shifted,F02B G-lattice,500,0.6328125,1.0,0.012846093749999999,1.604125110106414e-05,128
+shifted,prior structured,Himmelblau shifted,F02B Q-compass,25,0.0390625,0.4765625,4.2634203125,0.005323843739050234,128
+shifted,prior structured,Himmelblau shifted,F02B Q-compass,50,0.09375,0.9609375,0.64654921875,0.0008073628115290375,128
+shifted,prior structured,Himmelblau shifted,F02B Q-compass,100,0.1953125,0.9921875,0.20658359375,0.0002579663020678153,128
+shifted,prior structured,Himmelblau shifted,F02B Q-compass,200,0.3359375,1.0,0.0378515625,4.7266229754093386e-05,128
+shifted,prior structured,Himmelblau shifted,F02B Q-compass,500,0.578125,1.0,0.014735937499999999,1.8401148103647255e-05,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice,25,0.0390625,0.46875,4.3256078125,0.005401498886386164,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice,50,0.1484375,0.9765625,0.52523984375,0.0006558806424620281,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice,100,0.2734375,1.0,0.12184296875,0.00015214848144930136,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice,200,0.453125,1.0,0.0274421875,3.426777267992331e-05,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice,500,0.7421875,1.0,0.00817265625,1.0205408244738306e-05,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice+peak,25,0.0390625,0.46875,4.3256078125,0.005401498886386164,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice+peak,50,0.1328125,0.984375,0.4626640625,0.0005777406382388369,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice+peak,100,0.265625,1.0,0.1072765625,0.0001339590314231905,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice+peak,200,0.484375,1.0,0.02765390625,3.45321513850494e-05,128
+shifted,prior structured,Himmelblau shifted,F02B Q-lattice+peak,500,0.71875,1.0,0.008446875,1.0547832324071367e-05,128
+shifted,prior structured,Gaussian mixture shifted,F02A radius replay,25,0.0234375,0.625,0.2147104957160079,0.21471048953256047,128
+shifted,prior structured,Gaussian mixture shifted,F02A radius replay,50,0.0625,0.9140625,0.08288326497927352,0.08288326259231844,128
+shifted,prior structured,Gaussian mixture shifted,F02A radius replay,100,0.09375,0.9609375,0.0637300146259298,0.06373001279056914,128
+shifted,prior structured,Gaussian mixture shifted,F02A radius replay,200,0.1796875,1.0,0.04896354286346104,0.04896354145336,128
+shifted,prior structured,Gaussian mixture shifted,F02A radius replay,500,0.5546875,1.0,0.025451770408148493,0.025451769675162977,128
+shifted,prior structured,Gaussian mixture shifted,F02B G-lattice,25,0.0234375,0.6328125,0.2077447129395079,0.20774470695666805,128
+shifted,prior structured,Gaussian mixture shifted,F02B G-lattice,50,0.0703125,0.921875,0.07947855254995322,0.07947855026105044,128
+shifted,prior structured,Gaussian mixture shifted,F02B G-lattice,100,0.09375,0.9609375,0.06303090370344541,0.06303090188821847,128
+shifted,prior structured,Gaussian mixture shifted,F02B G-lattice,200,0.1796875,1.0,0.04929559480948448,0.04929559338982068,128
+shifted,prior structured,Gaussian mixture shifted,F02B G-lattice,500,0.4765625,1.0,0.030879452777492253,0.030879451888194916,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-compass,25,0.0234375,0.625,0.2147104957160079,0.21471048953256047,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-compass,50,0.0625,0.921875,0.08084586503735165,0.08084586270907164,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-compass,100,0.09375,0.9609375,0.06318736480885948,0.06318736298912661,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-compass,200,0.1875,1.0,0.0487904953273126,0.048790493922195165,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-compass,500,0.5546875,1.0,0.02514850082601568,0.02514850010176402,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice,25,0.0234375,0.625,0.21121904456430476,0.21121903848140766,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice,50,0.0703125,0.9140625,0.08132482738324227,0.08132482504116864,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice,100,0.1015625,0.953125,0.06456801174123449,0.06456800988174036,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice,200,0.171875,1.0,0.04987928093933604,0.04987927950286267,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice,500,0.5703125,1.0,0.025467210091843804,0.02546720935841364,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice+peak,25,0.0234375,0.625,0.21121904456430476,0.21121903848140766,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice+peak,50,0.0703125,0.9140625,0.0816283562011954,0.08162835385038043,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice+peak,100,0.09375,0.9453125,0.06695057916389854,0.06695057723578886,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice+peak,200,0.1328125,0.9921875,0.05441008998649229,0.05441008841953615,128
+shifted,prior structured,Gaussian mixture shifted,F02B Q-lattice+peak,500,0.453125,1.0,0.032812515749453194,0.032812514804485576,128
+unstructured,unstructured,Random 1,F02A radius replay,25,0.0,0.1953125,0.040773601386960935,0.04078687509875425,128
+unstructured,unstructured,Random 1,F02A radius replay,50,0.0078125,0.359375,0.02181432034205469,0.021821421922276638,128
+unstructured,unstructured,Random 1,F02A radius replay,100,0.0078125,0.5546875,0.011742971804070312,0.011746794689908748,128
+unstructured,unstructured,Random 1,F02A radius replay,200,0.015625,0.8359375,0.0059369130772890626,0.0059388458198099394,128
+unstructured,unstructured,Random 1,F02A radius replay,500,0.0390625,0.9921875,0.0025107636836640625,0.002511581054521294,128
+unstructured,unstructured,Random 1,F02B G-lattice,25,0.0,0.1953125,0.040773601386960935,0.04078687509875425,128
+unstructured,unstructured,Random 1,F02B G-lattice,50,0.0078125,0.3515625,0.02238140670078906,0.022388692894109483,128
+unstructured,unstructured,Random 1,F02B G-lattice,100,0.0078125,0.546875,0.01209206819559375,0.012096004728613977,128
+unstructured,unstructured,Random 1,F02B G-lattice,200,0.0234375,0.84375,0.005799329561976562,0.005801217514636656,128
+unstructured,unstructured,Random 1,F02B G-lattice,500,0.0546875,0.9921875,0.0024546757808828123,0.002455474892507813,128
+unstructured,unstructured,Random 1,F02B Q-compass,25,0.0,0.1953125,0.040773601386960935,0.04078687509875425,128
+unstructured,unstructured,Random 1,F02B Q-compass,50,0.0078125,0.359375,0.02181432034205469,0.021821421922276638,128
+unstructured,unstructured,Random 1,F02B Q-compass,100,0.0078125,0.5546875,0.011742971804070312,0.011746794689908748,128
+unstructured,unstructured,Random 1,F02B Q-compass,200,0.015625,0.8359375,0.006009506671859375,0.006011463046986144,128
+unstructured,unstructured,Random 1,F02B Q-compass,500,0.0390625,1.0,0.002447871420828125,0.002448668317316095,128
+unstructured,unstructured,Random 1,F02B Q-lattice,25,0.0,0.1953125,0.040773601386960935,0.04078687509875425,128
+unstructured,unstructured,Random 1,F02B Q-lattice,50,0.0078125,0.3515625,0.02238140670078906,0.022388692894109483,128
+unstructured,unstructured,Random 1,F02B Q-lattice,100,0.0078125,0.546875,0.01209206819559375,0.012096004728613977,128
+unstructured,unstructured,Random 1,F02B Q-lattice,200,0.015625,0.8359375,0.005901714140640625,0.005903635424263475,128
+unstructured,unstructured,Random 1,F02B Q-lattice,500,0.046875,0.9921875,0.0024061997691953124,0.002406983099614186,128
+unstructured,unstructured,Random 1,F02B Q-lattice+peak,25,0.0,0.1953125,0.040773601386960935,0.04078687509875425,128
+unstructured,unstructured,Random 1,F02B Q-lattice+peak,50,0.0078125,0.3515625,0.02238140670078906,0.022388692894109483,128
+unstructured,unstructured,Random 1,F02B Q-lattice+peak,100,0.0078125,0.546875,0.01209206819559375,0.012096004728613977,128
+unstructured,unstructured,Random 1,F02B Q-lattice+peak,200,0.015625,0.8359375,0.005901714140640625,0.005903635424263475,128
+unstructured,unstructured,Random 1,F02B Q-lattice+peak,500,0.046875,0.9921875,0.0024061997691953124,0.002406983099614186,128
+unstructured,unstructured,Random 2,F02A radius replay,25,0.0,0.265625,0.03518992935939062,0.03519705825928152,128
+unstructured,unstructured,Random 2,F02A radius replay,50,0.0078125,0.46875,0.01690300358533594,0.01690642785536458,128
+unstructured,unstructured,Random 2,F02A radius replay,100,0.0234375,0.640625,0.010069346272617187,0.010071386156267171,128
+unstructured,unstructured,Random 2,F02A radius replay,200,0.0390625,0.859375,0.0050210147420625,0.005022031916921857,128
+unstructured,unstructured,Random 2,F02A radius replay,500,0.0703125,1.0,0.001966554565484375,0.00196695295703794,128
+unstructured,unstructured,Random 2,F02B G-lattice,25,0.0,0.265625,0.03518992935939062,0.03519705825928152,128
+unstructured,unstructured,Random 2,F02B G-lattice,50,0.0078125,0.46875,0.01690300358533594,0.01690642785536458,128
+unstructured,unstructured,Random 2,F02B G-lattice,100,0.0234375,0.640625,0.010198132618726563,0.010200198592368355,128
+unstructured,unstructured,Random 2,F02B G-lattice,200,0.0390625,0.8671875,0.0049741771832890625,0.004975184869630718,128
+unstructured,unstructured,Random 2,F02B G-lattice,500,0.0625,1.0,0.00188819578415625,0.001888578301511775,128
+unstructured,unstructured,Random 2,F02B Q-compass,25,0.0,0.265625,0.03518992935939062,0.03519705825928152,128
+unstructured,unstructured,Random 2,F02B Q-compass,50,0.0078125,0.46875,0.01690300358533594,0.01690642785536458,128
+unstructured,unstructured,Random 2,F02B Q-compass,100,0.0234375,0.640625,0.010069346272617187,0.010071386156267171,128
+unstructured,unstructured,Random 2,F02B Q-compass,200,0.0390625,0.8515625,0.005068415891054687,0.005069442668605838,128
+unstructured,unstructured,Random 2,F02B Q-compass,500,0.0625,1.0,0.00201251302515625,0.0020129207271365225,128
+unstructured,unstructured,Random 2,F02B Q-lattice,25,0.0,0.265625,0.03518992935939062,0.03519705825928152,128
+unstructured,unstructured,Random 2,F02B Q-lattice,50,0.0078125,0.46875,0.01690300358533594,0.01690642785536458,128
+unstructured,unstructured,Random 2,F02B Q-lattice,100,0.0234375,0.640625,0.010071211319890624,0.010073251581368457,128
+unstructured,unstructured,Random 2,F02B Q-lattice,200,0.0390625,0.859375,0.004968224789210937,0.004969231269695625,128
+unstructured,unstructured,Random 2,F02B Q-lattice,500,0.0625,1.0,0.0019158417078749999,0.00191622982583917,128
+unstructured,unstructured,Random 2,F02B Q-lattice+peak,25,0.0,0.265625,0.03518992935939062,0.03519705825928152,128
+unstructured,unstructured,Random 2,F02B Q-lattice+peak,50,0.0078125,0.46875,0.01690300358533594,0.01690642785536458,128
+unstructured,unstructured,Random 2,F02B Q-lattice+peak,100,0.0234375,0.640625,0.010071211319890624,0.010073251581368457,128
+unstructured,unstructured,Random 2,F02B Q-lattice+peak,200,0.0390625,0.859375,0.004968224789210937,0.004969231269695625,128
+unstructured,unstructured,Random 2,F02B Q-lattice+peak,500,0.0625,1.0,0.0019158417078749999,0.00191622982583917,128
+unstructured,unstructured,Random 3,F02A radius replay,25,0.0,0.1953125,0.03712708519823438,0.037132660424720874,128
+unstructured,unstructured,Random 3,F02A radius replay,50,0.0,0.359375,0.020585988245273436,0.020589079561122853,128
+unstructured,unstructured,Random 3,F02A radius replay,100,0.0078125,0.6640625,0.009208251940882813,0.009209634707395215,128
+unstructured,unstructured,Random 3,F02A radius replay,200,0.03125,0.8828125,0.004554960149523437,0.004555644149744166,128
+unstructured,unstructured,Random 3,F02A radius replay,500,0.0390625,0.9921875,0.0017156983873203126,0.0017159560269125608,128
+unstructured,unstructured,Random 3,F02B G-lattice,25,0.0,0.1953125,0.036693920232882815,0.036699430412712,128
+unstructured,unstructured,Random 3,F02B G-lattice,50,0.0,0.3515625,0.020581700875976564,0.02058479154800881,128
+unstructured,unstructured,Random 3,F02B G-lattice,100,0.0078125,0.6640625,0.009247162180320312,0.009248550789828369,128
+unstructured,unstructured,Random 3,F02B G-lattice,200,0.03125,0.8828125,0.004425743753460937,0.004426408349770209,128
+unstructured,unstructured,Random 3,F02B G-lattice,500,0.0390625,0.9921875,0.00176050920009375,0.0017607735687472461,128
+unstructured,unstructured,Random 3,F02B Q-compass,25,0.0,0.1953125,0.03712708519823438,0.037132660424720874,128
+unstructured,unstructured,Random 3,F02B Q-compass,50,0.0,0.359375,0.020585988245273436,0.020589079561122853,128
+unstructured,unstructured,Random 3,F02B Q-compass,100,0.0078125,0.6640625,0.009208251940882813,0.009209634707395215,128
+unstructured,unstructured,Random 3,F02B Q-compass,200,0.03125,0.8828125,0.004554960149523437,0.004555644149744166,128
+unstructured,unstructured,Random 3,F02B Q-compass,500,0.0390625,0.9921875,0.0017187654547578125,0.00171902355491936,128
+unstructured,unstructured,Random 3,F02B Q-lattice,25,0.0,0.1953125,0.036223802895218746,0.036229242479400084,128
+unstructured,unstructured,Random 3,F02B Q-lattice,50,0.0,0.359375,0.02053977757199219,0.02054286194856888,128
+unstructured,unstructured,Random 3,F02B Q-lattice,100,0.0078125,0.6640625,0.009308125543078125,0.009309523307211517,128
+unstructured,unstructured,Random 3,F02B Q-lattice,200,0.03125,0.8828125,0.004494631525320312,0.004495306466231867,128
+unstructured,unstructured,Random 3,F02B Q-lattice,500,0.0390625,0.9921875,0.0017429822425703125,0.001743243979270417,128
+unstructured,unstructured,Random 3,F02B Q-lattice+peak,25,0.0,0.1953125,0.036223802895218746,0.036229242479400084,128
+unstructured,unstructured,Random 3,F02B Q-lattice+peak,50,0.0,0.359375,0.02053977757199219,0.02054286194856888,128
+unstructured,unstructured,Random 3,F02B Q-lattice+peak,100,0.0078125,0.6640625,0.009308125543078125,0.009309523307211517,128
+unstructured,unstructured,Random 3,F02B Q-lattice+peak,200,0.03125,0.8828125,0.004494631525320312,0.004495306466231867,128
+unstructured,unstructured,Random 3,F02B Q-lattice+peak,500,0.0390625,0.9921875,0.0017429822425703125,0.001743243979270417,128
+unstructured,unstructured,Random 4,F02A radius replay,25,0.0,0.25,0.03665246189740625,0.036658981568825195,128
+unstructured,unstructured,Random 4,F02A radius replay,50,0.0078125,0.40625,0.02187444319234375,0.021878334177415523,128
+unstructured,unstructured,Random 4,F02A radius replay,100,0.0078125,0.734375,0.007885426134640624,0.007886828779503613,128
+unstructured,unstructured,Random 4,F02A radius replay,200,0.0234375,0.953125,0.003593187151375,0.0035938263007898284,128
+unstructured,unstructured,Random 4,F02A radius replay,500,0.0625,1.0,0.0018899813602031251,0.0018903175465551072,128
+unstructured,unstructured,Random 4,F02B G-lattice,25,0.0,0.25,0.03724718832016406,0.03725381378040755,128
+unstructured,unstructured,Random 4,F02B G-lattice,50,0.0078125,0.40625,0.021959896478835936,0.0219638026641786,128
+unstructured,unstructured,Random 4,F02B G-lattice,100,0.0078125,0.734375,0.007885426134640624,0.007886828779503613,128
+unstructured,unstructured,Random 4,F02B G-lattice,200,0.0234375,0.953125,0.0035877205632890625,0.003588358740317419,128
+unstructured,unstructured,Random 4,F02B G-lattice,500,0.0625,1.0,0.001868237788171875,0.001868570106817903,128
+unstructured,unstructured,Random 4,F02B Q-compass,25,0.0,0.25,0.03665246189740625,0.036658981568825195,128
+unstructured,unstructured,Random 4,F02B Q-compass,50,0.0078125,0.40625,0.02141460224871094,0.021418411438135096,128
+unstructured,unstructured,Random 4,F02B Q-compass,100,0.0078125,0.734375,0.007885426134640624,0.007886828779503613,128
+unstructured,unstructured,Random 4,F02B Q-compass,200,0.0234375,0.953125,0.003593187151375,0.0035938263007898284,128
+unstructured,unstructured,Random 4,F02B Q-compass,500,0.0625,1.0,0.0018703458525,0.0018706785461245709,128
+unstructured,unstructured,Random 4,F02B Q-lattice,25,0.0,0.25,0.03706504697961719,0.03707164004089944,128
+unstructured,unstructured,Random 4,F02B Q-lattice,50,0.0078125,0.40625,0.021959896478835936,0.0219638026641786,128
+unstructured,unstructured,Random 4,F02B Q-lattice,100,0.0078125,0.734375,0.007892211513632813,0.007893615365466332,128
+unstructured,unstructured,Random 4,F02B Q-lattice,200,0.0234375,0.953125,0.0036068807990234375,0.003607522384238716,128
+unstructured,unstructured,Random 4,F02B Q-lattice,500,0.0625,1.0,0.001870192437484375,0.0018705251038197695,128
+unstructured,unstructured,Random 4,F02B Q-lattice+peak,25,0.0,0.25,0.03706504697961719,0.03707164004089944,128
+unstructured,unstructured,Random 4,F02B Q-lattice+peak,50,0.0078125,0.40625,0.021959896478835936,0.0219638026641786,128
+unstructured,unstructured,Random 4,F02B Q-lattice+peak,100,0.0078125,0.734375,0.007892211513632813,0.007893615365466332,128
+unstructured,unstructured,Random 4,F02B Q-lattice+peak,200,0.0234375,0.953125,0.0036068807990234375,0.003607522384238716,128
+unstructured,unstructured,Random 4,F02B Q-lattice+peak,500,0.0625,1.0,0.001870192437484375,0.0018705251038197695,128
+stress,stress,Rotated narrow quadratic,F02A radius replay,25,0.0078125,0.53125,0.22375538210435938,0.0007406722078444839,128
+stress,stress,Rotated narrow quadratic,F02A radius replay,50,0.0625,0.7578125,0.12060943781296875,0.0003992398205203803,128
+stress,stress,Rotated narrow quadratic,F02A radius replay,100,0.1875,0.8828125,0.04254948984842188,0.00014084677781734162,128
+stress,stress,Rotated narrow quadratic,F02A radius replay,200,0.2578125,0.984375,0.010910998878117188,3.611744912162403e-05,128
+stress,stress,Rotated narrow quadratic,F02A radius replay,500,0.3828125,1.0,0.0030431384555859374,1.0073358046082842e-05,128
+stress,stress,Rotated narrow quadratic,F02B G-lattice,25,0.0078125,0.53125,0.2273707478833672,0.0007526397454675753,128
+stress,stress,Rotated narrow quadratic,F02B G-lattice,50,0.0703125,0.75,0.12220261708038281,0.00040451354218191005,128
+stress,stress,Rotated narrow quadratic,F02B G-lattice,100,0.21875,0.8671875,0.048507325783539064,0.00016056833023113038,128
+stress,stress,Rotated narrow quadratic,F02B G-lattice,200,0.421875,0.984375,0.010935904499898437,3.6199891392728175e-05,128
+stress,stress,Rotated narrow quadratic,F02B G-lattice,500,0.65625,1.0,0.0019247219673671876,6.371190072164343e-06,128
+stress,stress,Rotated narrow quadratic,F02B Q-compass,25,0.0078125,0.53125,0.22375538210435938,0.0007406722078444839,128
+stress,stress,Rotated narrow quadratic,F02B Q-compass,50,0.0625,0.75,0.12183884807722656,0.00040330939867403473,128
+stress,stress,Rotated narrow quadratic,F02B Q-compass,100,0.1953125,0.8828125,0.04153397102380469,0.000137485220375179,128
+stress,stress,Rotated narrow quadratic,F02B Q-compass,200,0.25,0.984375,0.011130874401023437,3.6845278269107854e-05,128
+stress,stress,Rotated narrow quadratic,F02B Q-compass,500,0.421875,1.0,0.0028864299564453125,9.554623573844103e-06,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice,25,0.0078125,0.53125,0.2273707478833672,0.0007526397454675753,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice,50,0.109375,0.75,0.11525084175132032,0.00038150186428173756,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice,100,0.4765625,0.8828125,0.035997357412796874,0.0001191579927184411,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice,200,0.71875,0.9921875,0.0066204417918125005,2.1914901857246184e-05,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice,500,0.8984375,1.0,0.0009601061116875,3.1781309876018783e-06,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice+peak,25,0.0078125,0.53125,0.2273707478833672,0.0007526397454675753,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice+peak,50,0.1484375,0.7578125,0.10812949699057031,0.0003579288798146806,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice+peak,100,0.6015625,0.9453125,0.020712116110828124,6.85609821969931e-05,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice+peak,200,0.8515625,0.9921875,0.002899790837765625,9.598850592533864e-06,128
+stress,stress,Rotated narrow quadratic,F02B Q-lattice+peak,500,0.96875,1.0,0.0001459034792578125,4.829678334337166e-07,128
+stress,stress,Noisy quadratic,F02A radius replay,25,0.0078125,0.578125,0.19700765769095313,0.05935240774820762,128
+stress,stress,Noisy quadratic,F02A radius replay,50,0.0625,0.859375,0.14154023973735155,0.04264176387929373,128
+stress,stress,Noisy quadratic,F02A radius replay,100,0.125,0.96875,0.10707633342875,0.03225883844482683,128
+stress,stress,Noisy quadratic,F02A radius replay,200,0.2578125,1.0,0.06796701067417968,0.020476390502996874,128
+stress,stress,Noisy quadratic,F02A radius replay,500,0.609375,1.0,0.028224861040328123,0.008503291094044525,128
+stress,stress,Noisy quadratic,F02B G-lattice,25,0.0078125,0.6015625,0.19520222832976564,0.0588084868627876,128
+stress,stress,Noisy quadratic,F02B G-lattice,50,0.0625,0.859375,0.14051085610210157,0.04233164193802111,128
+stress,stress,Noisy quadratic,F02B G-lattice,100,0.125,0.953125,0.10418815854463281,0.03138871930641667,128
+stress,stress,Noisy quadratic,F02B G-lattice,200,0.2421875,1.0,0.06882098591228906,0.020733667235958448,128
+stress,stress,Noisy quadratic,F02B G-lattice,500,0.625,1.0,0.02728931499873437,0.008221439562085299,128
+stress,stress,Noisy quadratic,F02B Q-compass,25,0.0078125,0.578125,0.19700765769095313,0.05935240774820762,128
+stress,stress,Noisy quadratic,F02B Q-compass,50,0.0625,0.859375,0.14154023973735155,0.04264176387929373,128
+stress,stress,Noisy quadratic,F02B Q-compass,100,0.125,0.96875,0.107063713900625,0.032255036565307815,128
+stress,stress,Noisy quadratic,F02B Q-compass,200,0.2578125,1.0,0.06817152643865625,0.02053800487467369,128
+stress,stress,Noisy quadratic,F02B Q-compass,500,0.6171875,1.0,0.02782104889973437,0.008381634793456482,128
+stress,stress,Noisy quadratic,F02B Q-lattice,25,0.0078125,0.5859375,0.19615177401664063,0.05909455606153603,128
+stress,stress,Noisy quadratic,F02B Q-lattice,50,0.0625,0.8515625,0.14101496093584376,0.04248351337282109,128
+stress,stress,Noisy quadratic,F02B Q-lattice,100,0.125,0.9609375,0.10392724801592187,0.03131011490967721,128
+stress,stress,Noisy quadratic,F02B Q-lattice,200,0.2578125,1.0,0.06701006397239843,0.02018809160384179,128
+stress,stress,Noisy quadratic,F02B Q-lattice,500,0.640625,1.0,0.026756065021210935,0.00806078758302699,128
+stress,stress,Noisy quadratic,F02B Q-lattice+peak,25,0.0078125,0.5859375,0.19615177401664063,0.05909455606153603,128
+stress,stress,Noisy quadratic,F02B Q-lattice+peak,50,0.0625,0.8515625,0.14101496093584376,0.04248351337282109,128
+stress,stress,Noisy quadratic,F02B Q-lattice+peak,100,0.125,0.9609375,0.10392724801592187,0.03131011490967721,128
+stress,stress,Noisy quadratic,F02B Q-lattice+peak,200,0.2578125,1.0,0.06701006397239843,0.02018809160384179,128
+stress,stress,Noisy quadratic,F02B Q-lattice+peak,500,0.640625,1.0,0.026756065021210935,0.00806078758302699,128
+stress,stress,Needle plus broad decoy,F02A radius replay,25,0.0,0.625,0.35832298084970315,0.2850277682996974,128
+stress,stress,Needle plus broad decoy,F02A radius replay,50,0.0078125,0.9765625,0.26752413390851565,0.21280188804367273,128
+stress,stress,Needle plus broad decoy,F02A radius replay,100,0.03125,1.0,0.251330269333461,0.19992048962197506,128
+stress,stress,Needle plus broad decoy,F02A radius replay,200,0.046875,1.0,0.24537267585220315,0.1951815259909709,128
+stress,stress,Needle plus broad decoy,F02A radius replay,500,0.1953125,1.0,0.20500133818666408,0.16306817325318307,128
+stress,stress,Needle plus broad decoy,F02B G-lattice,25,0.0,0.6640625,0.3463125498719141,0.2754740792513451,128
+stress,stress,Needle plus broad decoy,F02B G-lattice,50,0.015625,0.984375,0.26203835182463286,0.20843822646372112,128
+stress,stress,Needle plus broad decoy,F02B G-lattice,100,0.03125,1.0,0.2500126526905703,0.19887239237097798,128
+stress,stress,Needle plus broad decoy,F02B G-lattice,200,0.0390625,1.0,0.24741722713664066,0.19680786290186508,128
+stress,stress,Needle plus broad decoy,F02B G-lattice,500,0.2109375,1.0,0.20266334225316407,0.16120841599832034,128
+stress,stress,Needle plus broad decoy,F02B Q-compass,25,0.0,0.6328125,0.3570613789769766,0.2840242279590437,128
+stress,stress,Needle plus broad decoy,F02B Q-compass,50,0.0078125,0.9765625,0.2669864176886016,0.21237416204692752,128
+stress,stress,Needle plus broad decoy,F02B Q-compass,100,0.03125,1.0,0.25132120956750786,0.19991328303738815,128
+stress,stress,Needle plus broad decoy,F02B Q-compass,200,0.0390625,1.0,0.24614782516551564,0.19579811797831312,128
+stress,stress,Needle plus broad decoy,F02B Q-compass,500,0.1953125,1.0,0.20369178596087503,0.16202649083721457,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice,25,0.0,0.671875,0.344226374749461,0.2738146326871724,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice,50,0.015625,0.984375,0.26083765280873444,0.2074831312585807,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice,100,0.03125,1.0,0.2499062834192344,0.19878778100736225,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice,200,0.0390625,1.0,0.2473847348047344,0.19678201689883137,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice,500,0.1640625,1.0,0.21257809558739846,0.16909509970863518,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice+peak,25,0.0,0.671875,0.344226374749461,0.2738146326871724,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice+peak,50,0.015625,0.984375,0.26094409836526566,0.2075678033032025,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice+peak,100,0.03125,1.0,0.24977173960921098,0.1986807582263545,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice+peak,200,0.03125,1.0,0.24936826078603128,0.19835981127437732,128
+stress,stress,Needle plus broad decoy,F02B Q-lattice+peak,500,0.15625,1.0,0.21479625704769534,0.1708595347143319,128
+stress,stress,Rippled valley,F02A radius replay,25,0.0078125,0.484375,0.15390872440289063,0.006267872463898817,128
+stress,stress,Rippled valley,F02A radius replay,50,0.140625,0.890625,0.0757542075854375,0.003085060405713562,128
+stress,stress,Rippled valley,F02A radius replay,100,0.4296875,1.0,0.04164998974228125,0.001696179504054221,128
+stress,stress,Rippled valley,F02A radius replay,200,0.65625,1.0,0.0189387226115625,0.0007712720537381115,128
+stress,stress,Rippled valley,F02A radius replay,500,0.921875,1.0,0.0014771366130624998,6.0155809479617237e-05,128
+stress,stress,Rippled valley,F02B G-lattice,25,0.0078125,0.515625,0.150072239279,0.006111633111259884,128
+stress,stress,Rippled valley,F02B G-lattice,50,0.140625,0.90625,0.07578768856720312,0.0030864239055702933,128
+stress,stress,Rippled valley,F02B G-lattice,100,0.375,0.9921875,0.05004137992932031,0.002037915579713523,128
+stress,stress,Rippled valley,F02B G-lattice,200,0.5625,1.0,0.023339963874140623,0.0009505108787216456,128
+stress,stress,Rippled valley,F02B G-lattice,500,0.8984375,1.0,0.0013698374975234374,5.578609506415973e-05,128
+stress,stress,Rippled valley,F02B Q-compass,25,0.0078125,0.484375,0.15441380517564063,0.006288441680360368,128
+stress,stress,Rippled valley,F02B Q-compass,50,0.140625,0.890625,0.0757542075854375,0.003085060405713562,128
+stress,stress,Rippled valley,F02B Q-compass,100,0.4296875,1.0,0.042484095854671874,0.0017301481484836116,128
+stress,stress,Rippled valley,F02B Q-compass,200,0.671875,1.0,0.01914373561519531,0.0007796211279390486,128
+stress,stress,Rippled valley,F02B Q-compass,500,0.9296875,1.0,0.00044909423684375,1.8289186735379937e-05,128
+stress,stress,Rippled valley,F02B Q-lattice,25,0.015625,0.5,0.15056641929919531,0.006131758398847109,128
+stress,stress,Rippled valley,F02B Q-lattice,50,0.140625,0.8984375,0.07451699348414062,0.003034675346467886,128
+stress,stress,Rippled valley,F02B Q-lattice,100,0.4453125,0.9921875,0.04621586115659375,0.0018821228274265675,128
+stress,stress,Rippled valley,F02B Q-lattice,200,0.609375,1.0,0.02214005364175,0.0009016450049128028,128
+stress,stress,Rippled valley,F02B Q-lattice,500,0.8828125,1.0,0.0007554477428984374,3.0765313168554194e-05,128
+stress,stress,Rippled valley,F02B Q-lattice+peak,25,0.015625,0.5,0.15056641929919531,0.006131758398847109,128
+stress,stress,Rippled valley,F02B Q-lattice+peak,50,0.1328125,0.90625,0.07425934056325781,0.0030241825322735653,128
+stress,stress,Rippled valley,F02B Q-lattice+peak,100,0.4453125,0.9921875,0.04612208993694531,0.0018783040312678645,128
+stress,stress,Rippled valley,F02B Q-lattice+peak,200,0.6640625,1.0,0.020956333491453125,0.0008534384658501698,128
+stress,stress,Rippled valley,F02B Q-lattice+peak,500,0.96875,1.0,0.0012685627332421874,5.166171999192784e-05,128
+stress,stress,Step bowl,F02A radius replay,25,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02A radius replay,50,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02A radius replay,100,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02A radius replay,200,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02A radius replay,500,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B G-lattice,25,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B G-lattice,50,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B G-lattice,100,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B G-lattice,200,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B G-lattice,500,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-compass,25,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-compass,50,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-compass,100,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-compass,200,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-compass,500,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice,25,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice,50,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice,100,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice,200,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice,500,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice+peak,25,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice+peak,50,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice+peak,100,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice+peak,200,1.0,1.0,0.0,0.0,128
+stress,stress,Step bowl,F02B Q-lattice+peak,500,1.0,1.0,0.0,0.0,128
+stress,stress,Periodic grating,F02A radius replay,25,0.0,0.1796875,0.02457379965991406,0.022733884675710157,128
+stress,stress,Periodic grating,F02A radius replay,50,0.0,0.28125,0.01725831545509375,0.01596613298240341,128
+stress,stress,Periodic grating,F02A radius replay,100,0.0,0.640625,0.008517656083382813,0.007879913313644354,128
+stress,stress,Periodic grating,F02A radius replay,200,0.0,0.8359375,0.005209607654296875,0.004819548513357427,128
+stress,stress,Periodic grating,F02A radius replay,500,0.0625,0.984375,0.0028849884183359373,0.0026689805769108325,128
+stress,stress,Periodic grating,F02B G-lattice,25,0.0,0.1796875,0.02457379965991406,0.022733884675710157,128
+stress,stress,Periodic grating,F02B G-lattice,50,0.0,0.28125,0.017239044778515625,0.015948305159884588,128
+stress,stress,Periodic grating,F02B G-lattice,100,0.0,0.6484375,0.008350217686359376,0.007725011537732752,128
+stress,stress,Periodic grating,F02B G-lattice,200,0.0078125,0.8515625,0.0048693036307578125,0.004504724085190657,128
+stress,stress,Periodic grating,F02B G-lattice,500,0.078125,0.9921875,0.0023171814828203126,0.0021436870704639034,128
+stress,stress,Periodic grating,F02B Q-compass,25,0.0,0.1796875,0.02457379965991406,0.022733884675710157,128
+stress,stress,Periodic grating,F02B Q-compass,50,0.0,0.28125,0.01725831545509375,0.01596613298240341,128
+stress,stress,Periodic grating,F02B Q-compass,100,0.0,0.640625,0.008517656083382813,0.007879913313644354,128
+stress,stress,Periodic grating,F02B Q-compass,200,0.0,0.8203125,0.005289314324648437,0.004893287303318067,128
+stress,stress,Periodic grating,F02B Q-compass,500,0.0625,0.96875,0.002839272182609375,0.002626687254543164,128
+stress,stress,Periodic grating,F02B Q-lattice,25,0.0,0.1796875,0.02457379965991406,0.022733884675710157,128
+stress,stress,Periodic grating,F02B Q-lattice,50,0.0,0.28125,0.01725831545509375,0.01596613298240341,128
+stress,stress,Periodic grating,F02B Q-lattice,100,0.0,0.65625,0.0083438143205625,0.007719087611373085,128
+stress,stress,Periodic grating,F02B Q-lattice,200,0.0078125,0.84375,0.005024436870546875,0.004648242028347282,128
+stress,stress,Periodic grating,F02B Q-lattice,500,0.0546875,0.9921875,0.002531609665125,0.002342060363776329,128
+stress,stress,Periodic grating,F02B Q-lattice+peak,25,0.0,0.1796875,0.02457379965991406,0.022733884675710157,128
+stress,stress,Periodic grating,F02B Q-lattice+peak,50,0.0,0.28125,0.01725831545509375,0.01596613298240341,128
+stress,stress,Periodic grating,F02B Q-lattice+peak,100,0.0,0.6484375,0.008504224259640624,0.007867487171323455,128
+stress,stress,Periodic grating,F02B Q-lattice+peak,200,0.0078125,0.8359375,0.005072711633242188,0.004692902313002112,128
+stress,stress,Periodic grating,F02B Q-lattice+peak,500,0.046875,0.984375,0.0026445596785703127,0.002446553466809734,128
+unstructured,unstructured,Permuted quadratic,F02A radius replay,25,0.0,0.1875,0.05706442582342969,0.018682430118834685,128
+unstructured,unstructured,Permuted quadratic,F02A radius replay,50,0.0,0.3671875,0.02397574227078125,0.00784946353279789,128
+unstructured,unstructured,Permuted quadratic,F02A radius replay,100,0.0,0.6796875,0.011648333077859375,0.0038135697606312825,128
+unstructured,unstructured,Permuted quadratic,F02A radius replay,200,0.0,0.84375,0.006376709008890625,0.00208768280286155,128
+unstructured,unstructured,Permuted quadratic,F02A radius replay,500,0.0234375,0.9921875,0.0028823270581015627,0.0009436504979342029,128
+unstructured,unstructured,Permuted quadratic,F02B G-lattice,25,0.0,0.1875,0.05637307417564062,0.018456087197461467,128
+unstructured,unstructured,Permuted quadratic,F02B G-lattice,50,0.0,0.3671875,0.024492749463929687,0.008018727493970786,128
+unstructured,unstructured,Permuted quadratic,F02B G-lattice,100,0.0,0.6796875,0.011795639475164063,0.003861796680187392,128
+unstructured,unstructured,Permuted quadratic,F02B G-lattice,200,0.0,0.8359375,0.006512600754625,0.0021321726580870192,128
+unstructured,unstructured,Permuted quadratic,F02B G-lattice,500,0.0234375,0.9921875,0.0029261682477734374,0.0009580037478013922,128
+unstructured,unstructured,Permuted quadratic,F02B Q-compass,25,0.0,0.1875,0.05706442582342969,0.018682430118834685,128
+unstructured,unstructured,Permuted quadratic,F02B Q-compass,50,0.0,0.3671875,0.02494018467461719,0.008165214152440644,128
+unstructured,unstructured,Permuted quadratic,F02B Q-compass,100,0.0,0.6796875,0.011648333077859375,0.0038135697606312825,128
+unstructured,unstructured,Permuted quadratic,F02B Q-compass,200,0.0,0.84375,0.0064759973468124996,0.0021201889992890806,128
+unstructured,unstructured,Permuted quadratic,F02B Q-compass,500,0.0234375,0.9921875,0.0028684254154140625,0.0009390992128857937,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice,25,0.0,0.1875,0.056453104274609374,0.018482288402674914,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice,50,0.0,0.3671875,0.024153817212117186,0.007907763824081262,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice,100,0.0,0.6953125,0.011398677430476562,0.0037318345268372226,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice,200,0.0,0.84375,0.006521464646070312,0.002135074624244015,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice,500,0.0234375,0.984375,0.0030147433931484377,0.0009870025318924542,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice+peak,25,0.0,0.1875,0.056453104274609374,0.018482288402674914,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice+peak,50,0.0,0.3671875,0.024153817212117186,0.007907763824081262,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice+peak,100,0.0,0.6953125,0.011398677430476562,0.0037318345268372226,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice+peak,200,0.0,0.84375,0.006521464646070312,0.002135074624244015,128
+unstructured,unstructured,Permuted quadratic,F02B Q-lattice+peak,500,0.0234375,0.984375,0.0030147433931484377,0.0009870025318924542,128
+unstructured,unstructured,New iid,F02A radius replay,25,0.0,0.25,0.03804709134545312,0.038050276123276626,128
+unstructured,unstructured,New iid,F02A radius replay,50,0.0,0.3671875,0.01998817432521094,0.019989847459531383,128
+unstructured,unstructured,New iid,F02A radius replay,100,0.03125,0.5703125,0.009380243405242187,0.00938102858986786,128
+unstructured,unstructured,New iid,F02A radius replay,200,0.0390625,0.8203125,0.0046223998881953126,0.0046227868117717195,128
+unstructured,unstructured,New iid,F02A radius replay,500,0.078125,0.984375,0.0017628484214140625,0.001762995982774476,128
+unstructured,unstructured,New iid,F02B G-lattice,25,0.0,0.25,0.03804709134545312,0.038050276123276626,128
+unstructured,unstructured,New iid,F02B G-lattice,50,0.0,0.3671875,0.01981292301471875,0.01981458147941617,128
+unstructured,unstructured,New iid,F02B G-lattice,100,0.03125,0.578125,0.009299757988742188,0.009300536436238675,128
+unstructured,unstructured,New iid,F02B G-lattice,200,0.0390625,0.828125,0.004577429024101562,0.004577812183337369,128
+unstructured,unstructured,New iid,F02B G-lattice,500,0.0859375,0.984375,0.001798238266421875,0.0017983887901320916,128
+unstructured,unstructured,New iid,F02B Q-compass,25,0.0,0.25,0.03804709134545312,0.038050276123276626,128
+unstructured,unstructured,New iid,F02B Q-compass,50,0.0,0.3671875,0.01998817432521094,0.019989847459531383,128
+unstructured,unstructured,New iid,F02B Q-compass,100,0.03125,0.5703125,0.009380243405242187,0.00938102858986786,128
+unstructured,unstructured,New iid,F02B Q-compass,200,0.0390625,0.8203125,0.004624411433382812,0.004624798525338044,128
+unstructured,unstructured,New iid,F02B Q-compass,500,0.078125,0.984375,0.0017551870192421876,0.001755333939295661,128
+unstructured,unstructured,New iid,F02B Q-lattice,25,0.0,0.25,0.03804709134545312,0.038050276123276626,128
+unstructured,unstructured,New iid,F02B Q-lattice,50,0.0,0.3671875,0.020115757676773437,0.02011744149061272,128
+unstructured,unstructured,New iid,F02B Q-lattice,100,0.03125,0.5859375,0.009256475081203124,0.009257249905651459,128
+unstructured,unstructured,New iid,F02B Q-lattice,200,0.0390625,0.828125,0.004496908371101563,0.004497284790258669,128
+unstructured,unstructured,New iid,F02B Q-lattice,500,0.0859375,0.984375,0.001760286493,0.0017604338399110954,128
+unstructured,unstructured,New iid,F02B Q-lattice+peak,25,0.0,0.25,0.03804709134545312,0.038050276123276626,128
+unstructured,unstructured,New iid,F02B Q-lattice+peak,50,0.0,0.3671875,0.020115757676773437,0.02011744149061272,128
+unstructured,unstructured,New iid,F02B Q-lattice+peak,100,0.03125,0.5859375,0.009256475081203124,0.009257249905651459,128
+unstructured,unstructured,New iid,F02B Q-lattice+peak,200,0.0390625,0.828125,0.004496908371101563,0.004497284790258669,128
+unstructured,unstructured,New iid,F02B Q-lattice+peak,500,0.0859375,0.984375,0.001760286493,0.0017604338399110954,128
+heldout,heldout,H01 rotated ill-conditioned,F02A radius replay,25,0.015625,0.46875,0.6394386078136172,0.0003231955568759997,128
+heldout,heldout,H01 rotated ill-conditioned,F02A radius replay,50,0.03125,0.78125,0.27349185368466405,0.0001382327417715582,128
+heldout,heldout,H01 rotated ill-conditioned,F02A radius replay,100,0.0859375,0.9375,0.1258583930016172,6.36134148245433e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02A radius replay,200,0.125,0.984375,0.05808878122184375,2.9360185271631485e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02A radius replay,500,0.3203125,1.0,0.011281509330546875,5.702085620001623e-06,128
+heldout,heldout,H01 rotated ill-conditioned,F02B G-lattice,25,0.015625,0.46875,0.6151985018504063,0.0003109437246441293,128
+heldout,heldout,H01 rotated ill-conditioned,F02B G-lattice,50,0.03125,0.78125,0.2768520489048906,0.00013993110679384936,128
+heldout,heldout,H01 rotated ill-conditioned,F02B G-lattice,100,0.1015625,0.890625,0.1656942244862578,8.37478946369503e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B G-lattice,200,0.1953125,0.9609375,0.09642572722813281,4.8737073782935204e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B G-lattice,500,0.3984375,1.0,0.020712830646054687,1.046901884454428e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-compass,25,0.015625,0.46875,0.6394386078136172,0.0003231955568759997,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-compass,50,0.03125,0.78125,0.27349185368466405,0.0001382327417715582,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-compass,100,0.0859375,0.9375,0.12547766822228126,6.342098265737295e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-compass,200,0.1328125,0.984375,0.05880496825803125,2.972217227892126e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-compass,500,0.2734375,1.0,0.014355462528507813,7.255773501036366e-06,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice,25,0.015625,0.46875,0.6151985018504063,0.0003109437246441293,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice,50,0.0703125,0.8046875,0.26514652302178127,0.0001340147077680641,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice,100,0.265625,0.921875,0.12891928677088282,6.516050199477003e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice,200,0.390625,0.96875,0.06217210627897656,3.142404644551048e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice,500,0.6328125,1.0,0.008467416805992188,4.279740785860578e-06,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice+peak,25,0.015625,0.46875,0.6151985018504063,0.0003109437246441293,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice+peak,50,0.0546875,0.8125,0.25879575741622657,0.0001308047995745406,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice+peak,100,0.3671875,0.9375,0.08345071924738282,4.217903227814177e-05,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice+peak,200,0.7734375,1.0,0.009484488615070312,4.793805913773058e-06,128
+heldout,heldout,H01 rotated ill-conditioned,F02B Q-lattice+peak,500,0.953125,1.0,0.0008480469174765626,4.2863379283270076e-07,128
+heldout,heldout,H02 rotated banana,F02A radius replay,25,0.0,0.3515625,1.2508866830251406,8.15963716412685e-05,128
+heldout,heldout,H02 rotated banana,F02A radius replay,50,0.0390625,0.5859375,0.7009920670485469,4.5726291595131364e-05,128
+heldout,heldout,H02 rotated banana,F02A radius replay,100,0.09375,0.8125,0.2815118799174219,1.8363252472736128e-05,128
+heldout,heldout,H02 rotated banana,F02A radius replay,200,0.171875,0.9609375,0.09782442593346875,6.381168112492116e-06,128
+heldout,heldout,H02 rotated banana,F02A radius replay,500,0.3046875,1.0,0.01861804376846875,1.21447037463972e-06,128
+heldout,heldout,H02 rotated banana,F02B G-lattice,25,0.0,0.359375,1.235172191009383,8.057130234596627e-05,128
+heldout,heldout,H02 rotated banana,F02B G-lattice,50,0.046875,0.6015625,0.6898849345158281,4.5001764164863465e-05,128
+heldout,heldout,H02 rotated banana,F02B G-lattice,100,0.1328125,0.7890625,0.34076370754314844,2.2228298134331036e-05,128
+heldout,heldout,H02 rotated banana,F02B G-lattice,200,0.203125,0.953125,0.14884467205941407,9.70926091307552e-06,128
+heldout,heldout,H02 rotated banana,F02B G-lattice,500,0.4296875,1.0,0.023880183468343752,1.5577240941060452e-06,128
+heldout,heldout,H02 rotated banana,F02B Q-compass,25,0.0,0.3515625,1.2508866830251406,8.15963716412685e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-compass,50,0.0390625,0.5859375,0.7009920670485469,4.5726291595131364e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-compass,100,0.09375,0.8125,0.28256340258250784,1.843184416480057e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-compass,200,0.125,0.9453125,0.10738702458163281,7.004944321592748e-06,128
+heldout,heldout,H02 rotated banana,F02B Q-compass,500,0.28125,1.0,0.022654661214703126,1.4777822651460708e-06,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice,25,0.0,0.3671875,1.2259967937137344,7.997278360094181e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice,50,0.0390625,0.59375,0.6900001636809687,4.50092806584918e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice,100,0.109375,0.7890625,0.3041922916185625,1.9842714463383967e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice,200,0.2109375,0.9453125,0.129468037729875,8.445307049495812e-06,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice,500,0.421875,0.9921875,0.023210600783062498,1.5140466624296307e-06,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice+peak,25,0.0,0.3671875,1.2259967937137344,7.997278360094181e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice+peak,50,0.0390625,0.59375,0.6834251908947031,4.458038975232123e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice+peak,100,0.1171875,0.8203125,0.32225282546783596,2.1020818005457894e-05,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice+peak,200,0.21875,0.9765625,0.08850890712209375,5.773509125248021e-06,128
+heldout,heldout,H02 rotated banana,F02B Q-lattice+peak,500,0.421875,1.0,0.021450903980539063,1.3992601863857662e-06,128
+heldout,heldout,H03 rotated Rastrigin,F02A radius replay,25,0.0078125,0.3515625,7.272202098440046,0.09552068456458242,128
+heldout,heldout,H03 rotated Rastrigin,F02A radius replay,50,0.0234375,0.6328125,4.67138469082325,0.06135883704712551,128
+heldout,heldout,H03 rotated Rastrigin,F02A radius replay,100,0.125,0.8515625,2.7979485386080234,0.036751173326390565,128
+heldout,heldout,H03 rotated Rastrigin,F02A radius replay,200,0.265625,0.96875,1.5766212695941015,0.02070898758479425,128
+heldout,heldout,H03 rotated Rastrigin,F02A radius replay,500,0.4140625,1.0,0.768864430412289,0.010099067068844754,128
+heldout,heldout,H03 rotated Rastrigin,F02B G-lattice,25,0.0078125,0.3515625,7.272202098440046,0.09552068456458242,128
+heldout,heldout,H03 rotated Rastrigin,F02B G-lattice,50,0.0234375,0.6328125,4.68706681370525,0.06156482239968273,128
+heldout,heldout,H03 rotated Rastrigin,F02B G-lattice,100,0.1171875,0.828125,2.876011032220867,0.03777652750766623,128
+heldout,heldout,H03 rotated Rastrigin,F02B G-lattice,200,0.2421875,0.984375,1.7435233098013359,0.02290125299766559,128
+heldout,heldout,H03 rotated Rastrigin,F02B G-lattice,500,0.4921875,1.0,0.7153820089254922,0.009396573182751266,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-compass,25,0.0078125,0.3515625,7.272202098440046,0.09552068456458242,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-compass,50,0.0234375,0.6328125,4.67138469082325,0.06135883704712551,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-compass,100,0.125,0.859375,2.7697453337707656,0.03638072302859866,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-compass,200,0.28125,0.96875,1.5635468878043046,0.020537255022646674,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-compass,500,0.4765625,1.0,0.6809716597975781,0.008944591780101619,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice,25,0.0078125,0.3515625,7.272202098440046,0.09552068456458242,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice,50,0.0234375,0.6328125,4.675561400416101,0.06141369830567362,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice,100,0.1328125,0.8359375,2.816927595368164,0.037000464045979835,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice,200,0.2421875,0.9609375,1.7658569059762967,0.023194605735466816,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice,500,0.4296875,1.0,0.8119939738876172,0.010665575460932069,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice+peak,25,0.0078125,0.3515625,7.272202098440046,0.09552068456458242,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice+peak,50,0.0234375,0.6328125,4.675561400416101,0.06141369830567362,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice+peak,100,0.1328125,0.828125,2.8221467202828046,0.03706901747421603,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice+peak,200,0.2421875,0.9609375,1.729564003932836,0.022717896920021442,128
+heldout,heldout,H03 rotated Rastrigin,F02B Q-lattice+peak,500,0.4609375,1.0,0.7316391810944218,0.009610111832205679,128
+heldout,heldout,H04 shifted Ackley,F02A radius replay,25,0.0078125,0.640625,2.577952525381867,0.16303727492379558,128
+heldout,heldout,H04 shifted Ackley,F02A radius replay,50,0.3359375,0.953125,1.1236318283647735,0.07106177073105661,128
+heldout,heldout,H04 shifted Ackley,F02A radius replay,100,0.71875,0.9921875,0.46780668693196875,0.02958546624795569,128
+heldout,heldout,H04 shifted Ackley,F02A radius replay,200,0.890625,1.0,0.16442991102221877,0.010399029596192301,128
+heldout,heldout,H04 shifted Ackley,F02A radius replay,500,0.953125,1.0,0.06094579451621094,0.0038543907066390876,128
+heldout,heldout,H04 shifted Ackley,F02B G-lattice,25,0.0078125,0.6640625,2.5251617534498987,0.1596986317516771,128
+heldout,heldout,H04 shifted Ackley,F02B G-lattice,50,0.359375,0.9609375,1.0288785518487735,0.06506929575676236,128
+heldout,heldout,H04 shifted Ackley,F02B G-lattice,100,0.71875,0.9921875,0.4623866035852969,0.02924268428824123,128
+heldout,heldout,H04 shifted Ackley,F02B G-lattice,200,0.90625,1.0,0.07320604025047656,0.004629764587550517,128
+heldout,heldout,H04 shifted Ackley,F02B G-lattice,500,0.9765625,1.0,0.009451099986507812,0.0005977152688660576,128
+heldout,heldout,H04 shifted Ackley,F02B Q-compass,25,0.0078125,0.65625,2.569188637701141,0.1624830209756969,128
+heldout,heldout,H04 shifted Ackley,F02B Q-compass,50,0.3359375,0.953125,1.1063404928481875,0.06996821598376754,128
+heldout,heldout,H04 shifted Ackley,F02B Q-compass,100,0.734375,0.9921875,0.44687453267346094,0.028261655450436785,128
+heldout,heldout,H04 shifted Ackley,F02B Q-compass,200,0.921875,1.0,0.07575926823945313,0.004791238210312534,128
+heldout,heldout,H04 shifted Ackley,F02B Q-compass,500,0.9609375,1.0,0.03891359799742969,0.002461010011827594,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice,25,0.0078125,0.6953125,2.453215325141492,0.15514852871587148,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice,50,0.375,0.9609375,1.0062668367715,0.06363926460946423,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice,100,0.7265625,0.9921875,0.43043210855264064,0.027221788348383485,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice,200,0.8984375,1.0,0.09540023032277344,0.00603339022956735,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice,500,0.9765625,1.0,0.010722091581609375,0.0006780965032278937,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice+peak,25,0.0078125,0.6953125,2.453215325141492,0.15514852871587148,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice+peak,50,0.375,0.9609375,1.0062668367715,0.06363926460946423,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice+peak,100,0.7265625,0.9921875,0.4135959222848125,0.02615701857384719,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice+peak,200,0.9140625,1.0,0.07711373305214063,0.004876898535654649,128
+heldout,heldout,H04 shifted Ackley,F02B Q-lattice+peak,500,0.9609375,1.0,0.0183946211395625,0.001163329764346873,128
+heldout,heldout,H05 rotated Griewank,F02A radius replay,25,0.0078125,0.5,0.8264806365784921,0.029559694083053794,128
+heldout,heldout,H05 rotated Griewank,F02A radius replay,50,0.03125,0.9453125,0.3620124794873281,0.012947645321968675,128
+heldout,heldout,H05 rotated Griewank,F02A radius replay,100,0.2109375,1.0,0.12782481875877344,0.004571749623044305,128
+heldout,heldout,H05 rotated Griewank,F02A radius replay,200,0.5,1.0,0.03305148624890625,0.0011821109645744755,128
+heldout,heldout,H05 rotated Griewank,F02A radius replay,500,0.84375,1.0,0.006995847784164063,0.000250211694260135,128
+heldout,heldout,H05 rotated Griewank,F02B G-lattice,25,0.0078125,0.4921875,0.8259016805296328,0.029538987289773475,128
+heldout,heldout,H05 rotated Griewank,F02B G-lattice,50,0.0390625,0.9609375,0.33979089624374215,0.012152873885530876,128
+heldout,heldout,H05 rotated Griewank,F02B G-lattice,100,0.21875,1.0,0.11040483686310157,0.003948711026640973,128
+heldout,heldout,H05 rotated Griewank,F02B G-lattice,200,0.53125,1.0,0.02915068321928125,0.0010425958457311393,128
+heldout,heldout,H05 rotated Griewank,F02B G-lattice,500,0.8203125,1.0,0.008011044653945313,0.00028652096464914254,128
+heldout,heldout,H05 rotated Griewank,F02B Q-compass,25,0.0078125,0.5,0.8264806365784921,0.029559694083053794,128
+heldout,heldout,H05 rotated Griewank,F02B Q-compass,50,0.03125,0.9453125,0.36372806947797653,0.013009004672752086,128
+heldout,heldout,H05 rotated Griewank,F02B Q-compass,100,0.21875,1.0,0.1274864198021797,0.004559646532914636,128
+heldout,heldout,H05 rotated Griewank,F02B Q-compass,200,0.5,1.0,0.03305148624890625,0.0011821109645744755,128
+heldout,heldout,H05 rotated Griewank,F02B Q-compass,500,0.8359375,1.0,0.007334246740757813,0.0002623147843898042,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice,25,0.0078125,0.515625,0.8121731645891875,0.029047976716199863,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice,50,0.0390625,0.9609375,0.3431633997692344,0.012273493980056347,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice,100,0.21875,1.0,0.1136810554216797,0.004065887417780289,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice,200,0.5390625,1.0,0.031773854658078124,0.0011364155213853017,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice,500,0.828125,1.0,0.0074447770450625,0.000266267982852722,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice+peak,25,0.0078125,0.515625,0.8121731645891875,0.029047976716199863,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice+peak,50,0.0390625,0.9609375,0.3431633997692344,0.012273493980056347,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice+peak,100,0.2265625,1.0,0.11311478781279688,0.004045634435983869,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice+peak,200,0.5390625,1.0,0.031773854658078124,0.0011364155213853017,128
+heldout,heldout,H05 rotated Griewank,F02B Q-lattice+peak,500,0.828125,1.0,0.0074447770450625,0.000266267982852722,128
+heldout,heldout,H06 rotated Levy,F02A radius replay,25,0.0703125,0.6875,0.3128604076245078,0.004051021756014341,128
+heldout,heldout,H06 rotated Levy,F02A radius replay,50,0.234375,0.9453125,0.08211535494778124,0.001063257226831803,128
+heldout,heldout,H06 rotated Levy,F02A radius replay,100,0.640625,0.984375,0.025280347504609373,0.00032733843990796193,128
+heldout,heldout,H06 rotated Levy,F02A radius replay,200,0.8359375,1.0,0.0019403733895078127,2.5124607090333817e-05,128
+heldout,heldout,H06 rotated Levy,F02A radius replay,500,0.953125,1.0,9.697104714843749e-05,1.25561372461448e-06,128
+heldout,heldout,H06 rotated Levy,F02B G-lattice,25,0.0703125,0.6875,0.31319532440772657,0.00405535837113792,128
+heldout,heldout,H06 rotated Levy,F02B G-lattice,50,0.265625,0.9375,0.08393795513270312,0.0010868568668683774,128
+heldout,heldout,H06 rotated Levy,F02B G-lattice,100,0.6640625,0.984375,0.020056083765195312,0.0002596929163717158,128
+heldout,heldout,H06 rotated Levy,F02B G-lattice,200,0.828125,1.0,0.00232924556440625,3.0159854767671374e-05,128
+heldout,heldout,H06 rotated Levy,F02B G-lattice,500,0.9453125,1.0,8.314512158593749e-05,1.0765909915176672e-06,128
+heldout,heldout,H06 rotated Levy,F02B Q-compass,25,0.0703125,0.6875,0.3128604076245078,0.004051021756014341,128
+heldout,heldout,H06 rotated Levy,F02B Q-compass,50,0.2421875,0.9453125,0.08210632357946875,0.0010631402856381305,128
+heldout,heldout,H06 rotated Levy,F02B Q-compass,100,0.6328125,0.984375,0.024032890681335937,0.0003111859495077245,128
+heldout,heldout,H06 rotated Levy,F02B Q-compass,200,0.859375,1.0,0.0011370340873984375,1.4722699686913535e-05,128
+heldout,heldout,H06 rotated Levy,F02B Q-compass,500,0.9453125,1.0,0.0001691350348515625,2.190017302254039e-06,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice,25,0.0703125,0.6953125,0.31125438519760157,0.00403022643761198,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice,50,0.265625,0.953125,0.07328695443082031,0.0009489441284229413,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice,100,0.6484375,0.9921875,0.016027705290976562,0.00020753211736097623,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice,200,0.8671875,1.0,0.0012724267965624999,1.6475810010440372e-05,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice,500,0.953125,1.0,0.00011821540005468749,1.5306927493754375e-06,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice+peak,25,0.0703125,0.6953125,0.31125438519760157,0.00403022643761198,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice+peak,50,0.265625,0.953125,0.07315304832042187,0.0009472102670800948,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice+peak,100,0.671875,0.9921875,0.015521944428109375,0.00020098335564845373,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice+peak,200,0.8984375,1.0,0.0013001291526640625,1.6834509432052632e-05,128
+heldout,heldout,H06 rotated Levy,F02B Q-lattice+peak,500,0.9765625,1.0,2.7094104937499992e-05,3.508235810178946e-07,128
+heldout,heldout,H07 Beale,F02A radius replay,25,0.0078125,0.640625,0.2600492341093906,9.706435095188064e-05,128
+heldout,heldout,H07 Beale,F02A radius replay,50,0.203125,0.8671875,0.06274143742645312,2.3418476591340172e-05,128
+heldout,heldout,H07 Beale,F02A radius replay,100,0.4453125,0.953125,0.01942049949602344,7.2487741992344884e-06,128
+heldout,heldout,H07 Beale,F02A radius replay,200,0.6953125,0.9921875,0.00514578852803125,1.9206848476965007e-06,128
+heldout,heldout,H07 Beale,F02A radius replay,500,0.8046875,1.0,0.0009280315486171874,3.463912525560602e-07,128
+heldout,heldout,H07 Beale,F02B G-lattice,25,0.0078125,0.640625,0.2594728420818359,9.684921046804095e-05,128
+heldout,heldout,H07 Beale,F02B G-lattice,50,0.1953125,0.8671875,0.06401863475382813,2.389519527902907e-05,128
+heldout,heldout,H07 Beale,F02B G-lattice,100,0.4375,0.953125,0.020235639451710936,7.553028241761179e-06,128
+heldout,heldout,H07 Beale,F02B G-lattice,200,0.7265625,1.0,0.004276400012546875,1.5961823269737807e-06,128
+heldout,heldout,H07 Beale,F02B G-lattice,500,0.8828125,1.0,0.000190120612546875,7.09632309536958e-08,128
+heldout,heldout,H07 Beale,F02B Q-compass,25,0.0078125,0.640625,0.2600492341093906,9.706435095188064e-05,128
+heldout,heldout,H07 Beale,F02B Q-compass,50,0.203125,0.8671875,0.06274143742645312,2.3418476591340172e-05,128
+heldout,heldout,H07 Beale,F02B Q-compass,100,0.4375,0.953125,0.0191801496524375,7.159062719602745e-06,128
+heldout,heldout,H07 Beale,F02B Q-compass,200,0.703125,0.9921875,0.0061342095089609375,2.2896166821229136e-06,128
+heldout,heldout,H07 Beale,F02B Q-compass,500,0.796875,1.0,0.001307579538203125,4.880589617128311e-07,128
+heldout,heldout,H07 Beale,F02B Q-lattice,25,0.0078125,0.640625,0.2608874218404297,9.737720766290987e-05,128
+heldout,heldout,H07 Beale,F02B Q-lattice,50,0.203125,0.8671875,0.06310545009485156,2.3554345683657875e-05,128
+heldout,heldout,H07 Beale,F02B Q-lattice,100,0.453125,0.9609375,0.017550973292875,6.550966539398031e-06,128
+heldout,heldout,H07 Beale,F02B Q-lattice,200,0.7109375,1.0,0.0033159308857343747,1.2376836268231838e-06,128
+heldout,heldout,H07 Beale,F02B Q-lattice,500,0.875,1.0,0.000691614104640625,2.581475558119483e-07,128
+heldout,heldout,H07 Beale,F02B Q-lattice+peak,25,0.0078125,0.640625,0.2608874218404297,9.737720766290987e-05,128
+heldout,heldout,H07 Beale,F02B Q-lattice+peak,50,0.203125,0.8671875,0.06302978741249218,2.3526104303983587e-05,128
+heldout,heldout,H07 Beale,F02B Q-lattice+peak,100,0.484375,0.96875,0.015461861431617187,5.771197709955659e-06,128
+heldout,heldout,H07 Beale,F02B Q-lattice+peak,200,0.796875,0.9921875,0.004007547732320312,1.495832206076493e-06,128
+heldout,heldout,H07 Beale,F02B Q-lattice+peak,500,0.9140625,1.0,0.00014119507128125,5.2701589368088625e-08,128
+heldout,heldout,H08 Booth,F02A radius replay,25,0.0234375,0.578125,2.9879593745994844,0.003590017428230739,128
+heldout,heldout,H08 Booth,F02A radius replay,50,0.203125,0.8046875,0.7973420628104219,0.0009580022827902599,128
+heldout,heldout,H08 Booth,F02A radius replay,100,0.5546875,0.90625,0.3394278403683203,0.00040782075984963144,128
+heldout,heldout,H08 Booth,F02A radius replay,200,0.796875,1.0,0.03819812908297656,4.5894850612577334e-05,128
+heldout,heldout,H08 Booth,F02A radius replay,500,0.921875,1.0,0.00416295813940625,5.001772246473979e-06,128
+heldout,heldout,H08 Booth,F02B G-lattice,25,0.0234375,0.5859375,2.9532822979007736,0.0035483531034856434,128
+heldout,heldout,H08 Booth,F02B G-lattice,50,0.1875,0.8125,0.9561098740425157,0.001148760970545734,128
+heldout,heldout,H08 Booth,F02B G-lattice,100,0.6015625,0.9296875,0.27455927528819535,0.0003298815210628977,128
+heldout,heldout,H08 Booth,F02B G-lattice,200,0.8671875,1.0,0.033214068772398436,3.990652843844235e-05,128
+heldout,heldout,H08 Booth,F02B G-lattice,500,0.9375,1.0,0.0021798665727890626,2.6190981892380435e-06,128
+heldout,heldout,H08 Booth,F02B Q-compass,25,0.0234375,0.578125,2.9879593745994844,0.003590017428230739,128
+heldout,heldout,H08 Booth,F02B Q-compass,50,0.203125,0.8203125,0.7864634223154062,0.0009449316536161944,128
+heldout,heldout,H08 Booth,F02B Q-compass,100,0.5703125,0.9140625,0.3241681853165469,0.00038948636479380874,128
+heldout,heldout,H08 Booth,F02B Q-compass,200,0.8046875,1.0,0.04038370820914844,4.852081240457328e-05,128
+heldout,heldout,H08 Booth,F02B Q-compass,500,0.9296875,1.0,0.0041449407311875,4.980124425534135e-06,128
+heldout,heldout,H08 Booth,F02B Q-lattice,25,0.0234375,0.5859375,2.952497003095289,0.0035474095759189857,128
+heldout,heldout,H08 Booth,F02B Q-lattice,50,0.2265625,0.8515625,0.6772698589126641,0.0008137361631423627,128
+heldout,heldout,H08 Booth,F02B Q-lattice,100,0.6796875,0.984375,0.10871514521734374,0.00013062067354754962,128
+heldout,heldout,H08 Booth,F02B Q-lattice,200,0.8515625,1.0,0.021655828174117184,2.6019363324935478e-05,128
+heldout,heldout,H08 Booth,F02B Q-lattice,500,0.96875,1.0,0.00054080060015625,6.497690685700249e-07,128
+heldout,heldout,H08 Booth,F02B Q-lattice+peak,25,0.0234375,0.5859375,2.952497003095289,0.0035474095759189857,128
+heldout,heldout,H08 Booth,F02B Q-lattice+peak,50,0.1640625,0.8515625,0.6733787153654688,0.0008090609746947115,128
+heldout,heldout,H08 Booth,F02B Q-lattice+peak,100,0.5390625,0.984375,0.09075342443113281,0.00010903976076417046,128
+heldout,heldout,H08 Booth,F02B Q-lattice+peak,200,0.921875,1.0,0.007739397880710938,9.298845731290657e-06,128
+heldout,heldout,H08 Booth,F02B Q-lattice+peak,500,0.9765625,1.0,0.00040560045011718755,4.873268014275187e-07,128
+heldout,heldout,H09 Schaffer pair,F02A radius replay,25,0.0,0.234375,0.050343106707843754,0.05043028174333455,128
+heldout,heldout,H09 Schaffer pair,F02A radius replay,50,0.0234375,0.4140625,0.03583820319532813,0.03590026127715469,128
+heldout,heldout,H09 Schaffer pair,F02A radius replay,100,0.078125,0.59375,0.025490146163007814,0.025534285361832415,128
+heldout,heldout,H09 Schaffer pair,F02A radius replay,200,0.140625,0.75,0.015954215676062502,0.015981842284921978,128
+heldout,heldout,H09 Schaffer pair,F02A radius replay,500,0.296875,0.9296875,0.006643643045585937,0.006655147298226684,128
+heldout,heldout,H09 Schaffer pair,F02B G-lattice,25,0.0,0.234375,0.05012176200155469,0.050208553752542635,128
+heldout,heldout,H09 Schaffer pair,F02B G-lattice,50,0.0234375,0.4140625,0.035870319291234375,0.03593243298587437,128
+heldout,heldout,H09 Schaffer pair,F02B G-lattice,100,0.078125,0.5859375,0.025639447621171877,0.025683845353105885,128
+heldout,heldout,H09 Schaffer pair,F02B G-lattice,200,0.140625,0.7421875,0.016093850166382814,0.01612171856885507,128
+heldout,heldout,H09 Schaffer pair,F02B G-lattice,500,0.2890625,0.9296875,0.006541641813664062,0.0065529694391239625,128
+heldout,heldout,H09 Schaffer pair,F02B Q-compass,25,0.0,0.234375,0.050343106707843754,0.05043028174333455,128
+heldout,heldout,H09 Schaffer pair,F02B Q-compass,50,0.0234375,0.4140625,0.03583820319532813,0.03590026127715469,128
+heldout,heldout,H09 Schaffer pair,F02B Q-compass,100,0.078125,0.59375,0.025490146163007814,0.025534285361832415,128
+heldout,heldout,H09 Schaffer pair,F02B Q-compass,200,0.140625,0.75,0.015881072521632813,0.015908572474481165,128
+heldout,heldout,H09 Schaffer pair,F02B Q-compass,500,0.2890625,0.9296875,0.0066119490833125,0.006623398454114069,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice,25,0.0,0.234375,0.05012176200155469,0.050208553752542635,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice,50,0.0234375,0.4140625,0.035870319291234375,0.03593243298587437,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice,100,0.078125,0.5859375,0.025639447621171877,0.025683845353105885,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice,200,0.140625,0.7421875,0.016093850166382814,0.01612171856885507,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice,500,0.2890625,0.9375,0.006569308504398437,0.006580684038001167,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice+peak,25,0.0,0.234375,0.05012176200155469,0.050208553752542635,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice+peak,50,0.0234375,0.4140625,0.035870319291234375,0.03593243298587437,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice+peak,100,0.078125,0.5859375,0.025639447621171877,0.025683845353105885,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice+peak,200,0.140625,0.7421875,0.016093850166382814,0.01612171856885507,128
+heldout,heldout,H09 Schaffer pair,F02B Q-lattice+peak,500,0.2890625,0.9375,0.006569308504398437,0.006580684038001167,128
+heldout,heldout,H10 Branin,F02A radius replay,25,0.0,0.4609375,1.0986672530945782,0.0035702773401366248,128
+heldout,heldout,H10 Branin,F02A radius replay,50,0.15625,0.84375,0.2872294311621094,0.0009333933696576038,128
+heldout,heldout,H10 Branin,F02A radius replay,100,0.2734375,0.9765625,0.0652316634892422,0.0002119796775220808,128
+heldout,heldout,H10 Branin,F02A radius replay,200,0.4921875,1.0,0.011089498326203134,3.603692061996661e-05,128
+heldout,heldout,H10 Branin,F02A radius replay,500,0.859375,1.0,0.0011320018954843786,3.678603057527982e-06,128
+heldout,heldout,H10 Branin,F02B G-lattice,25,0.0,0.5,1.008002663780875,0.0032756497102807616,128
+heldout,heldout,H10 Branin,F02B G-lattice,50,0.1875,0.875,0.23169279047290625,0.0007529190638643986,128
+heldout,heldout,H10 Branin,F02B G-lattice,100,0.2890625,0.9765625,0.06490943631414846,0.00021093255394724682,128
+heldout,heldout,H10 Branin,F02B G-lattice,200,0.4140625,1.0,0.00967222932582814,3.143130105438433e-05,128
+heldout,heldout,H10 Branin,F02B G-lattice,500,0.7109375,1.0,0.001062556149265633,3.4529291117584145e-06,128
+heldout,heldout,H10 Branin,F02B Q-compass,25,0.0,0.4609375,1.0986672530945782,0.0035702773401366248,128
+heldout,heldout,H10 Branin,F02B Q-compass,50,0.15625,0.8515625,0.27905902758291407,0.0009068424674837123,128
+heldout,heldout,H10 Branin,F02B Q-compass,100,0.265625,0.9765625,0.06370416606234376,0.00020701585482234025,128
+heldout,heldout,H10 Branin,F02B Q-compass,200,0.4609375,1.0,0.01200382614187501,3.900816043125177e-05,128
+heldout,heldout,H10 Branin,F02B Q-compass,500,0.7890625,1.0,0.0011449418142265681,3.7206531855702274e-06,128
+heldout,heldout,H10 Branin,F02B Q-lattice,25,0.0,0.5,1.003431717576078,0.0032607957628166834,128
+heldout,heldout,H10 Branin,F02B Q-lattice,50,0.171875,0.921875,0.18199522848401564,0.0005914196845671646,128
+heldout,heldout,H10 Branin,F02B Q-lattice,100,0.3046875,0.984375,0.04394820584631252,0.00014281601916394084,128
+heldout,heldout,H10 Branin,F02B Q-lattice,200,0.4140625,1.0,0.0032490397557187645,1.0558222231865468e-05,128
+heldout,heldout,H10 Branin,F02B Q-lattice,500,0.75,1.0,0.0008992349022343819,2.922193217158727e-06,128
+heldout,heldout,H10 Branin,F02B Q-lattice+peak,25,0.0,0.5,1.003431717576078,0.0032607957628166834,128
+heldout,heldout,H10 Branin,F02B Q-lattice+peak,50,0.1640625,0.921875,0.1774629285681641,0.0005766913237803205,128
+heldout,heldout,H10 Branin,F02B Q-lattice+peak,100,0.296875,0.9765625,0.043721219150476574,0.00014207839323181909,128
+heldout,heldout,H10 Branin,F02B Q-lattice+peak,200,0.4296875,1.0,0.004125910706726577,1.3407740571280053e-05,128
+heldout,heldout,H10 Branin,F02B Q-lattice+peak,500,0.78125,1.0,0.000792418080734381,2.575076584463348e-06,128
+fresh,fresh,J01 rotated quadratic k100,CMA-ES grid,25,0.0,0.2890625,0.5210132539086719,0.002517347840853443,128
+fresh,fresh,J01 rotated quadratic k100,CMA-ES grid,50,0.0078125,0.578125,0.20021261400541407,0.0009673550294490196,128
+fresh,fresh,J01 rotated quadratic k100,CMA-ES grid,100,0.1875,0.90625,0.04030319075796093,0.0001947304592981463,128
+fresh,fresh,J01 rotated quadratic k100,CMA-ES grid,200,0.9296875,1.0,0.0002614174205625,1.263074546141661e-06,128
+fresh,fresh,J01 rotated quadratic k100,CMA-ES grid,500,1.0,1.0,0.0,0.0,128
+fresh,fresh,J01 rotated quadratic k100,DE,25,0.0,0.140625,0.7204498689429844,0.0034809535235828695,128
+fresh,fresh,J01 rotated quadratic k100,DE,50,0.0,0.328125,0.3599687804043828,0.0017392391178679336,128
+fresh,fresh,J01 rotated quadratic k100,DE,100,0.0078125,0.7421875,0.11061182732542969,0.000534436394087075,128
+fresh,fresh,J01 rotated quadratic k100,DE,200,0.171875,1.0,0.009408344524625,4.5457722231422585e-05,128
+fresh,fresh,J01 rotated quadratic k100,DE,500,1.0,1.0,0.0,0.0,128
+fresh,fresh,J01 rotated quadratic k100,F02A radius replay,25,0.0078125,0.5078125,0.22778836039264844,0.0011005910749949835,128
+fresh,fresh,J01 rotated quadratic k100,F02A radius replay,50,0.046875,0.6796875,0.11981260094088281,0.0005788912086647906,128
+fresh,fresh,J01 rotated quadratic k100,F02A radius replay,100,0.109375,0.8515625,0.05590287022129688,0.0002701024755000952,128
+fresh,fresh,J01 rotated quadratic k100,F02A radius replay,200,0.15625,0.96875,0.022649712095554688,0.00010943522724604471,128
+fresh,fresh,J01 rotated quadratic k100,F02A radius replay,500,0.2734375,1.0,0.0074087899760312504,3.5796596937950704e-05,128
+fresh,fresh,J01 rotated quadratic k100,F02B G-lattice,25,0.0078125,0.5078125,0.22778836039264844,0.0011005910749949835,128
+fresh,fresh,J01 rotated quadratic k100,F02B G-lattice,50,0.046875,0.6796875,0.1216768541052578,0.0005878986065437057,128
+fresh,fresh,J01 rotated quadratic k100,F02B G-lattice,100,0.1484375,0.875,0.05681654897684375,0.0002745170412050067,128
+fresh,fresh,J01 rotated quadratic k100,F02B G-lattice,200,0.3203125,0.9765625,0.01686043765071875,8.146354434837631e-05,128
+fresh,fresh,J01 rotated quadratic k100,F02B G-lattice,500,0.5234375,1.0,0.0036894049549765625,1.782587204407711e-05,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-compass,25,0.0078125,0.5078125,0.22778836039264844,0.0011005910749949835,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-compass,50,0.046875,0.6796875,0.11820589125007812,0.0005711281678195102,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-compass,100,0.109375,0.84375,0.056990309830140626,0.0002753565908816996,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-compass,200,0.140625,0.96875,0.022767622529601562,0.00011000492787138431,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-compass,500,0.2890625,1.0,0.007363902586039062,3.5579717283871526e-05,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice,25,0.0078125,0.5078125,0.22778836039264844,0.0011005910749949835,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice,50,0.09375,0.6875,0.11260228288335937,0.0005440535563444239,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice,100,0.40625,0.90625,0.03381864786363281,0.0001633994903995704,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice,200,0.7578125,1.0,0.005082571346992188,2.4557148806385483e-05,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice,500,0.8984375,1.0,0.000742100463921875,3.5855613778253955e-06,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice+peak,25,0.0078125,0.5078125,0.22778836039264844,0.0011005910749949835,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice+peak,50,0.1171875,0.703125,0.1107767665170625,0.0005352333206811953,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice+peak,100,0.53125,0.9453125,0.02397270678775,0.00011582745970246169,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice+peak,200,0.8671875,0.9921875,0.003447714062171875,1.665810895438329e-05,128
+fresh,fresh,J01 rotated quadratic k100,F02B Q-lattice+peak,500,0.9609375,1.0,0.000130505845046875,6.305571015379435e-07,128
+fresh,fresh,J02 rotated quadratic k10000,CMA-ES grid,25,0.0,0.2265625,20.88464975417276,0.0010347101125951599,128
+fresh,fresh,J02 rotated quadratic k10000,CMA-ES grid,50,0.0,0.4765625,2.631174087084406,0.0001303590181281645,128
+fresh,fresh,J02 rotated quadratic k10000,CMA-ES grid,100,0.0546875,0.8125,0.6920661463099453,3.428775912454971e-05,128
+fresh,fresh,J02 rotated quadratic k10000,CMA-ES grid,200,0.265625,0.9921875,0.15302507745826563,7.581481949204793e-06,128
+fresh,fresh,J02 rotated quadratic k10000,CMA-ES grid,500,0.921875,1.0,0.0033622823435,1.665810814722665e-07,128
+fresh,fresh,J02 rotated quadratic k10000,DE,25,0.0,0.1640625,29.742069020880493,0.0014735425275331482,128
+fresh,fresh,J02 rotated quadratic k10000,DE,50,0.0,0.3828125,6.033121573419148,0.00029890527138409664,128
+fresh,fresh,J02 rotated quadratic k10000,DE,100,0.015625,0.734375,1.018599314416711,5.0465534433915375e-05,128
+fresh,fresh,J02 rotated quadratic k10000,DE,200,0.15625,1.0,0.1065265567168047,5.277756955095541e-06,128
+fresh,fresh,J02 rotated quadratic k10000,DE,500,0.921875,1.0,0.00070500895453125,3.492899825039562e-08,128
+fresh,fresh,J02 rotated quadratic k10000,F02A radius replay,25,0.0,0.515625,3.4147786590651483,0.00016918196150753705,128
+fresh,fresh,J02 rotated quadratic k10000,F02A radius replay,50,0.0390625,0.890625,0.5789421188847813,2.868313675682613e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02A radius replay,100,0.078125,0.9609375,0.2938723779124219,1.455962751674184e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02A radius replay,200,0.125,1.0,0.11004468047227343,5.452059051132247e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02A radius replay,500,0.3515625,1.0,0.026989154192117188,1.3371519801233004e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B G-lattice,25,0.0,0.515625,3.3504753114140624,0.0001659961132950236,128
+fresh,fresh,J02 rotated quadratic k10000,F02B G-lattice,50,0.0390625,0.875,0.5848881847221016,2.89777289345476e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B G-lattice,100,0.0703125,0.9375,0.3581035153698516,1.7741898143876174e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B G-lattice,200,0.125,1.0,0.17500498752688282,8.670455692582335e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B G-lattice,500,0.4296875,1.0,0.033181369698078125,1.6439394091107648e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-compass,25,0.0,0.515625,3.4147786590651483,0.00016918196150753705,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-compass,50,0.0390625,0.890625,0.5795277171876094,2.871214966788698e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-compass,100,0.0703125,0.9609375,0.30955812488847656,1.5336762934896984e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-compass,200,0.09375,1.0,0.1340634190805078,6.642044615757499e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-compass,500,0.359375,1.0,0.027561073184765625,1.3654871627691257e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice,25,0.0,0.515625,3.3504753114140624,0.0001659961132950236,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice,50,0.0625,0.8828125,0.5479907224570234,2.714967925288384e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice,100,0.171875,0.9609375,0.30597891719153125,1.5159434493065308e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice,200,0.3671875,0.9921875,0.1431860202913047,7.094015217950548e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice,500,0.671875,1.0,0.020546266978265625,1.0179452597352657e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice+peak,25,0.0,0.515625,3.3504753114140624,0.0001659961132950236,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice+peak,50,0.0625,0.8828125,0.5350488648362187,2.6508487223635766e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice+peak,100,0.2890625,0.984375,0.24938125031064062,1.2355356906882711e-05,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice+peak,200,0.5703125,1.0,0.06902350402784375,3.4197038717440344e-06,128
+fresh,fresh,J02 rotated quadratic k10000,F02B Q-lattice+peak,500,0.9609375,1.0,0.001386042453859375,6.867015537131341e-08,128
+fresh,fresh,J03 rotated shallow ridge,CMA-ES grid,25,0.015625,0.2890625,0.20109224606422657,0.0016737038617304168,128
+fresh,fresh,J03 rotated shallow ridge,CMA-ES grid,50,0.015625,0.578125,0.0891602873263125,0.0007420868786923841,128
+fresh,fresh,J03 rotated shallow ridge,CMA-ES grid,100,0.1171875,0.8515625,0.035246075718875,0.0002933553838902498,128
+fresh,fresh,J03 rotated shallow ridge,CMA-ES grid,200,0.3984375,0.9765625,0.013708500901921874,0.00011409674588225296,128
+fresh,fresh,J03 rotated shallow ridge,CMA-ES grid,500,0.953125,1.0,0.0006334847422500001,5.272534770497744e-06,128
+fresh,fresh,J03 rotated shallow ridge,DE,25,0.0,0.1484375,0.2893962417033203,0.0024086637689372473,128
+fresh,fresh,J03 rotated shallow ridge,DE,50,0.0,0.3828125,0.13691211817179688,0.0011395284770385407,128
+fresh,fresh,J03 rotated shallow ridge,DE,100,0.015625,0.8125,0.05662985356209375,0.0004713339596685998,128
+fresh,fresh,J03 rotated shallow ridge,DE,200,0.1484375,1.0,0.011072680136046875,9.215863796900601e-05,128
+fresh,fresh,J03 rotated shallow ridge,DE,500,0.890625,1.0,2.370870716406248e-05,1.9732911394531444e-07,128
+fresh,fresh,J03 rotated shallow ridge,F02A radius replay,25,0.015625,0.4375,0.10156350192657813,0.0008453196416687616,128
+fresh,fresh,J03 rotated shallow ridge,F02A radius replay,50,0.09375,0.8125,0.04939248025640625,0.0004110968302536497,128
+fresh,fresh,J03 rotated shallow ridge,F02A radius replay,100,0.1953125,0.9375,0.0274148429501875,0.00022817552348491238,128
+fresh,fresh,J03 rotated shallow ridge,F02A radius replay,200,0.3828125,1.0,0.013893359633242187,0.00011563533714343254,128
+fresh,fresh,J03 rotated shallow ridge,F02A radius replay,500,0.734375,1.0,0.0032972131671796874,2.7442919947765947e-05,128
+fresh,fresh,J03 rotated shallow ridge,F02B G-lattice,25,0.015625,0.4375,0.10052735430922656,0.0008366957175621594,128
+fresh,fresh,J03 rotated shallow ridge,F02B G-lattice,50,0.09375,0.7890625,0.05196220487597656,0.00043248481563616355,128
+fresh,fresh,J03 rotated shallow ridge,F02B G-lattice,100,0.203125,0.8984375,0.0296761318325,0.00024699637813688983,128
+fresh,fresh,J03 rotated shallow ridge,F02B G-lattice,200,0.3671875,0.9765625,0.01646378637159375,0.00013702916630629384,128
+fresh,fresh,J03 rotated shallow ridge,F02B G-lattice,500,0.703125,1.0,0.0061473959460781255,5.1165176857444334e-05,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-compass,25,0.015625,0.4375,0.10156350192657813,0.0008453196416687616,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-compass,50,0.09375,0.8125,0.049500995002109374,0.0004120000055500259,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-compass,100,0.2109375,0.9453125,0.0254116569275,0.00021150287574460302,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-compass,200,0.375,1.0,0.01326054621784375,0.00011036838987004589,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-compass,500,0.734375,1.0,0.0036269144593671877,3.018704527707119e-05,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice,25,0.015625,0.4375,0.10052735430922656,0.0008366957175621594,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice,50,0.109375,0.796875,0.05049955968560156,0.000420311124450228,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice,100,0.2578125,0.90625,0.02726491771428906,0.00022692768598145185,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice,200,0.4140625,0.9921875,0.015012228096054687,0.00012494775223466164,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice,500,0.8359375,1.0,0.0028713450427031253,2.3898391809686174e-05,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice+peak,25,0.015625,0.4375,0.10052735430922656,0.0008366957175621594,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice+peak,50,0.1171875,0.8046875,0.04982019107625781,0.0004146566952653558,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice+peak,100,0.2890625,0.921875,0.025603784187171876,0.00021310196344067359,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice+peak,200,0.453125,0.984375,0.01427175700490625,0.00011878476311394215,128
+fresh,fresh,J03 rotated shallow ridge,F02B Q-lattice+peak,500,0.7734375,1.0,0.0037628469243125,3.131842003649797e-05,128
+fresh,fresh,J04 rotated curved valley,CMA-ES grid,25,0.015625,0.28125,2.3867059664642656,0.0010674390405731986,128
+fresh,fresh,J04 rotated curved valley,CMA-ES grid,50,0.078125,0.640625,0.5993194890866796,0.0002680418239265684,128
+fresh,fresh,J04 rotated curved valley,CMA-ES grid,100,0.1640625,0.8828125,0.05274237288055469,2.3588690310510484e-05,128
+fresh,fresh,J04 rotated curved valley,CMA-ES grid,200,0.6015625,0.9765625,0.011282074687429687,5.045836038976285e-06,128
+fresh,fresh,J04 rotated curved valley,CMA-ES grid,500,0.9375,1.0,0.00020376776976562504,9.113383706019902e-08,128
+fresh,fresh,J04 rotated curved valley,DE,25,0.0,0.125,1.5548721715566798,0.0006954066744464553,128
+fresh,fresh,J04 rotated curved valley,DE,50,0.0,0.296875,0.4276742985039922,0.00019127460579034517,128
+fresh,fresh,J04 rotated curved valley,DE,100,0.0078125,0.6640625,0.12577667097371875,5.625281491610474e-05,128
+fresh,fresh,J04 rotated curved valley,DE,200,0.0859375,0.953125,0.035564716096070315,1.5906092732523398e-05,128
+fresh,fresh,J04 rotated curved valley,DE,500,0.6875,1.0,0.0008519321083984375,3.81021208812546e-07,128
+fresh,fresh,J04 rotated curved valley,F02A radius replay,25,0.0,0.4453125,0.2507973531433828,0.00011216751865512147,128
+fresh,fresh,J04 rotated curved valley,F02A radius replay,50,0.0546875,0.6484375,0.1180308500809375,5.278854586142475e-05,128
+fresh,fresh,J04 rotated curved valley,F02A radius replay,100,0.1953125,0.875,0.03984314702978125,1.7819593714718e-05,128
+fresh,fresh,J04 rotated curved valley,F02A radius replay,200,0.359375,0.9765625,0.014815809522460937,6.6262764346291535e-06,128
+fresh,fresh,J04 rotated curved valley,F02A radius replay,500,0.640625,1.0,0.0018840913292109374,8.426478456349545e-07,128
+fresh,fresh,J04 rotated curved valley,F02B G-lattice,25,0.0,0.4453125,0.2500840068952656,0.00011184847908955037,128
+fresh,fresh,J04 rotated curved valley,F02B G-lattice,50,0.0546875,0.671875,0.11416480226579688,5.105948060219747e-05,128
+fresh,fresh,J04 rotated curved valley,F02B G-lattice,100,0.203125,0.828125,0.05538418938671875,2.4770225914951865e-05,128
+fresh,fresh,J04 rotated curved valley,F02B G-lattice,200,0.46875,0.953125,0.021397829758765623,9.57004305892047e-06,128
+fresh,fresh,J04 rotated curved valley,F02B G-lattice,500,0.7109375,1.0,0.00160391157753125,7.173392363955599e-07,128
+fresh,fresh,J04 rotated curved valley,F02B Q-compass,25,0.0,0.4453125,0.2507973531433828,0.00011216751865512147,128
+fresh,fresh,J04 rotated curved valley,F02B Q-compass,50,0.0546875,0.6484375,0.1180308500809375,5.278854586142475e-05,128
+fresh,fresh,J04 rotated curved valley,F02B Q-compass,100,0.1953125,0.8828125,0.03907919810725781,1.7477922425349498e-05,128
+fresh,fresh,J04 rotated curved valley,F02B Q-compass,200,0.328125,0.96875,0.01553471426553125,6.9478020016613275e-06,128
+fresh,fresh,J04 rotated curved valley,F02B Q-compass,500,0.6171875,1.0,0.0015903400316640626,7.112694489549951e-07,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice,25,0.0,0.4453125,0.246607817383375,0.00011029377547311782,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice,50,0.046875,0.65625,0.11505619572365625,5.145815064819406e-05,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice,100,0.1953125,0.8359375,0.048264661443593745,2.1586062392621637e-05,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice,200,0.3515625,0.9453125,0.025278771451976562,1.1305769510243116e-05,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice,500,0.6484375,1.0,0.00289324285978125,1.2939844395517812e-06,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice+peak,25,0.0,0.4453125,0.246607817383375,0.00011029377547311782,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice+peak,50,0.0546875,0.65625,0.11413052848298437,5.104415187115299e-05,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice+peak,100,0.2265625,0.828125,0.050391204555367185,2.2537145253629336e-05,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice+peak,200,0.4453125,0.96875,0.017385502464765626,7.775555234549773e-06,128
+fresh,fresh,J04 rotated curved valley,F02B Q-lattice+peak,500,0.8125,1.0,0.0009083005919453126,4.062316540208344e-07,128
+fresh,fresh,J05 sinusoidal valley,CMA-ES grid,25,0.0,0.2734375,0.2562614482246875,0.002467479343359598,128
+fresh,fresh,J05 sinusoidal valley,CMA-ES grid,50,0.0078125,0.46875,0.08857182707715625,0.0008528366448818303,128
+fresh,fresh,J05 sinusoidal valley,CMA-ES grid,100,0.0546875,0.65625,0.05009016102467968,0.0004823060139954607,128
+fresh,fresh,J05 sinusoidal valley,CMA-ES grid,200,0.21875,0.828125,0.024262528024109376,0.00023361799885202476,128
+fresh,fresh,J05 sinusoidal valley,CMA-ES grid,500,0.6015625,0.9921875,0.0028865303786171875,2.7793701052422727e-05,128
+fresh,fresh,J05 sinusoidal valley,DE,25,0.0078125,0.109375,0.3099425036559375,0.002984361208829327,128
+fresh,fresh,J05 sinusoidal valley,DE,50,0.0078125,0.2578125,0.14369591980267188,0.001383613166531665,128
+fresh,fresh,J05 sinusoidal valley,DE,100,0.0078125,0.5703125,0.058050426999851565,0.0005589534847619691,128
+fresh,fresh,J05 sinusoidal valley,DE,200,0.0078125,0.953125,0.01666036220246094,0.00016041858762702897,128
+fresh,fresh,J05 sinusoidal valley,DE,500,0.40625,1.0,0.001724740081765625,1.6607104010001596e-05,128
+fresh,fresh,J05 sinusoidal valley,F02A radius replay,25,0.0,0.2421875,0.13481314516464063,0.0012980830835523358,128
+fresh,fresh,J05 sinusoidal valley,F02A radius replay,50,0.0078125,0.5625,0.07431099446273437,0.0007155225457890082,128
+fresh,fresh,J05 sinusoidal valley,F02A radius replay,100,0.0390625,0.7265625,0.04296646928016406,0.00041371371363258376,128
+fresh,fresh,J05 sinusoidal valley,F02A radius replay,200,0.09375,0.890625,0.0189030547078125,0.00018201292992392563,128
+fresh,fresh,J05 sinusoidal valley,F02A radius replay,500,0.2734375,1.0,0.00253999582578125,2.445700387535333e-05,128
+fresh,fresh,J05 sinusoidal valley,F02B G-lattice,25,0.0,0.2734375,0.13114680310188281,0.0012627807648921629,128
+fresh,fresh,J05 sinusoidal valley,F02B G-lattice,50,0.0078125,0.5703125,0.07223218486772656,0.0006955061922953603,128
+fresh,fresh,J05 sinusoidal valley,F02B G-lattice,100,0.0703125,0.7265625,0.03987270799097656,0.0003839246363943154,128
+fresh,fresh,J05 sinusoidal valley,F02B G-lattice,200,0.1015625,0.890625,0.01780228100803125,0.0001714138468985996,128
+fresh,fresh,J05 sinusoidal valley,F02B G-lattice,500,0.359375,0.9921875,0.0035410482093828125,3.409589452890183e-05,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-compass,25,0.0,0.2421875,0.13481314516464063,0.0012980830835523358,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-compass,50,0.0078125,0.5625,0.07417419948733593,0.0007142053801427145,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-compass,100,0.046875,0.71875,0.043694202785398435,0.00042072088308423716,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-compass,200,0.1171875,0.8828125,0.018370567121304686,0.00017688573607793043,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-compass,500,0.296875,1.0,0.002714083150125,2.613324850650953e-05,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice,25,0.0,0.265625,0.1338619452565625,0.0012889242102967283,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice,50,0.0078125,0.5859375,0.07146266037560156,0.0006880966275649569,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice,100,0.0703125,0.734375,0.03894489698907031,0.000374990969244592,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice,200,0.15625,0.8671875,0.018808658122734374,0.00018110400809671527,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice,500,0.421875,1.0,0.0021578369015703125,2.077728826497315e-05,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice+peak,25,0.0,0.265625,0.1338619452565625,0.0012889242102967283,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice+peak,50,0.0078125,0.5859375,0.07143797436013281,0.0006878589319081933,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice+peak,100,0.0546875,0.734375,0.038916773930156245,0.0003747201791299521,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice+peak,200,0.1484375,0.90625,0.014780896422171876,0.0001423216673858371,128
+fresh,fresh,J05 sinusoidal valley,F02B Q-lattice+peak,500,0.4296875,1.0,0.0022709974932421874,2.1866884161535334e-05,128
+fresh,fresh,J06 rotated multimodal ridge,CMA-ES grid,25,0.0,0.2890625,0.8182549517068828,0.011613252751978363,128
+fresh,fresh,J06 rotated multimodal ridge,CMA-ES grid,50,0.0078125,0.671875,0.39549916536012497,0.005613203758733799,128
+fresh,fresh,J06 rotated multimodal ridge,CMA-ES grid,100,0.1328125,0.8515625,0.1961178543881875,0.002783443237874331,128
+fresh,fresh,J06 rotated multimodal ridge,CMA-ES grid,200,0.4375,0.96875,0.09103859227701562,0.0012920840626651287,128
+fresh,fresh,J06 rotated multimodal ridge,CMA-ES grid,500,0.875,1.0,0.008257165430976562,0.00011719152932077827,128
+fresh,fresh,J06 rotated multimodal ridge,DE,25,0.0078125,0.1171875,1.2236586659509219,0.017367028870638953,128
+fresh,fresh,J06 rotated multimodal ridge,DE,50,0.0078125,0.3671875,0.6639558041107344,0.00942333016524553,128
+fresh,fresh,J06 rotated multimodal ridge,DE,100,0.0234375,0.78125,0.32064838779364846,0.00455086860665397,128
+fresh,fresh,J06 rotated multimodal ridge,DE,200,0.1015625,0.9921875,0.10423620264073438,0.0014793938791914803,128
+fresh,fresh,J06 rotated multimodal ridge,DE,500,0.8203125,1.0,0.005264673904828125,7.471997399585013e-05,128
+fresh,fresh,J06 rotated multimodal ridge,F02A radius replay,25,0.0,0.421875,0.5923096957983203,0.008406477944807346,128
+fresh,fresh,J06 rotated multimodal ridge,F02A radius replay,50,0.0390625,0.7734375,0.28706615064209373,0.004074245755543392,128
+fresh,fresh,J06 rotated multimodal ridge,F02A radius replay,100,0.21875,0.8671875,0.16824450041534375,0.002387844892814818,128
+fresh,fresh,J06 rotated multimodal ridge,F02A radius replay,200,0.40625,0.984375,0.0888876945598125,0.0012615570016538545,128
+fresh,fresh,J06 rotated multimodal ridge,F02A radius replay,500,0.7578125,1.0,0.02227127580028125,0.0003160896911630749,128
+fresh,fresh,J06 rotated multimodal ridge,F02B G-lattice,25,0.0,0.4296875,0.5872129975733906,0.008334142000413488,128
+fresh,fresh,J06 rotated multimodal ridge,F02B G-lattice,50,0.0390625,0.78125,0.29011546036160935,0.004117523714837043,128
+fresh,fresh,J06 rotated multimodal ridge,F02B G-lattice,100,0.2265625,0.875,0.16932448611829687,0.002403172813422881,128
+fresh,fresh,J06 rotated multimodal ridge,F02B G-lattice,200,0.4609375,0.984375,0.07269755276729688,0.0010317750634759786,128
+fresh,fresh,J06 rotated multimodal ridge,F02B G-lattice,500,0.75,1.0,0.02035224199809375,0.0002888534067533022,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-compass,25,0.0,0.421875,0.5923096957983203,0.008406477944807346,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-compass,50,0.0390625,0.7734375,0.28706615064209373,0.004074245755543392,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-compass,100,0.2421875,0.875,0.17169453564579687,0.0024368102318584792,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-compass,200,0.390625,0.9921875,0.08465939709379687,0.0012015460147591743,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-compass,500,0.7734375,1.0,0.020339620589382813,0.00028867427479798634,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice,25,0.0,0.4296875,0.5876148460505156,0.008339845318093527,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice,50,0.0390625,0.7890625,0.27645285152007815,0.003923614311176074,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice,100,0.265625,0.859375,0.16986204868292967,0.0024108022813778994,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice,200,0.4140625,0.9765625,0.09005526033910938,0.0012781279206214094,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice,500,0.7734375,0.9921875,0.02755979525074219,0.0003911480980005046,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice+peak,25,0.0,0.4296875,0.5876148460505156,0.008339845318093527,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice+peak,50,0.0390625,0.7890625,0.27659828457146873,0.003925678399857442,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice+peak,100,0.25,0.8671875,0.17615440607416405,0.0025001078659487594,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice+peak,200,0.4375,0.9765625,0.08752077615678906,0.0012421567293151076,128
+fresh,fresh,J06 rotated multimodal ridge,F02B Q-lattice+peak,500,0.8203125,1.0,0.01848127109784375,0.00026229926502660083,128
+fresh,fresh,J07 unequal Gaussian basins,CMA-ES grid,25,0.0,0.2265625,0.583129002045289,0.4685998184859339,128
+fresh,fresh,J07 unequal Gaussian basins,CMA-ES grid,50,0.0078125,0.375,0.44686024904155464,0.35909486726778966,128
+fresh,fresh,J07 unequal Gaussian basins,CMA-ES grid,100,0.03125,0.4140625,0.409982770104914,0.3294602926276717,128
+fresh,fresh,J07 unequal Gaussian basins,CMA-ES grid,200,0.03125,0.515625,0.37358315514638274,0.3002097273107353,128
+fresh,fresh,J07 unequal Gaussian basins,CMA-ES grid,500,0.1875,0.765625,0.2550151606041171,0.20492902522617035,128
+fresh,fresh,J07 unequal Gaussian basins,DE,25,0.0,0.0859375,0.7382568632681328,0.5932598634436875,128
+fresh,fresh,J07 unequal Gaussian basins,DE,50,0.0078125,0.234375,0.5797654139399452,0.4658968543560464,128
+fresh,fresh,J07 unequal Gaussian basins,DE,100,0.015625,0.5625,0.41164467002596866,0.3307957878587724,128
+fresh,fresh,J07 unequal Gaussian basins,DE,200,0.078125,0.875,0.24744217866010149,0.1988434113192713,128
+fresh,fresh,J07 unequal Gaussian basins,DE,500,0.5078125,1.0,0.08158410121016403,0.06556061331940365,128
+fresh,fresh,J07 unequal Gaussian basins,F02A radius replay,25,0.0,0.3359375,0.5059425390587577,0.4065731272766178,128
+fresh,fresh,J07 unequal Gaussian basins,F02A radius replay,50,0.0546875,0.484375,0.36584648687443744,0.2939925758138906,128
+fresh,fresh,J07 unequal Gaussian basins,F02A radius replay,100,0.1171875,0.5625,0.3218137843618359,0.2586080959947104,128
+fresh,fresh,J07 unequal Gaussian basins,F02A radius replay,200,0.296875,0.828125,0.20463110137267182,0.1644406239845423,128
+fresh,fresh,J07 unequal Gaussian basins,F02A radius replay,500,0.7421875,0.9921875,0.03809048058078905,0.030609337254012062,128
+fresh,fresh,J07 unequal Gaussian basins,F02B G-lattice,25,0.0,0.328125,0.5046510514288358,0.405535293680903,128
+fresh,fresh,J07 unequal Gaussian basins,F02B G-lattice,50,0.046875,0.4765625,0.3676059796802265,0.29540649624406673,128
+fresh,fresh,J07 unequal Gaussian basins,F02B G-lattice,100,0.1171875,0.5078125,0.34271722184077336,0.27540600344572996,128
+fresh,fresh,J07 unequal Gaussian basins,F02B G-lattice,200,0.2265625,0.7421875,0.23842501301802338,0.19159725794957963,128
+fresh,fresh,J07 unequal Gaussian basins,F02B G-lattice,500,0.6328125,0.9921875,0.08362432933037497,0.06720013137363771,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-compass,25,0.0,0.3359375,0.5064995063471015,0.40702070366075416,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-compass,50,0.0546875,0.4765625,0.3661826615299921,0.29426272424077377,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-compass,100,0.1171875,0.5546875,0.32637555272524216,0.26227391233992625,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-compass,200,0.3046875,0.8125,0.2103683801745859,0.16905107518101928,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-compass,500,0.8125,0.984375,0.04189763188760155,0.03366874675870733,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice,25,0.0,0.328125,0.5060898477881561,0.40669150390274234,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice,50,0.046875,0.4609375,0.37303989470682025,0.2997731656880469,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice,100,0.109375,0.5,0.34614423084987495,0.27815993232592984,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice,200,0.28125,0.75,0.23163446175739058,0.1861404017874078,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice,500,0.6796875,1.0,0.06426225360217186,0.051640855227324166,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice+peak,25,0.0,0.328125,0.5060898477881561,0.40669150390274234,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice+peak,50,0.046875,0.4609375,0.3731601535019687,0.2998698051098219,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice+peak,100,0.1171875,0.515625,0.3407353499606796,0.2738133802011016,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice+peak,200,0.296875,0.78125,0.2190014564654687,0.17598857609195614,128
+fresh,fresh,J07 unequal Gaussian basins,F02B Q-lattice+peak,500,0.6640625,1.0,0.06632928032085936,0.05330190851362137,128
+fresh,fresh,J08 nonsmooth tilted valley,CMA-ES grid,25,0.0,0.3125,0.9649976022403907,0.03155224572670589,128
+fresh,fresh,J08 nonsmooth tilted valley,CMA-ES grid,50,0.0078125,0.5703125,0.46637941156621093,0.015249071874841667,128
+fresh,fresh,J08 nonsmooth tilted valley,CMA-ES grid,100,0.1640625,0.84375,0.21081613956076561,0.006892993954735018,128
+fresh,fresh,J08 nonsmooth tilted valley,CMA-ES grid,200,0.71875,0.9921875,0.022193883699929685,0.0007256669555492537,128
+fresh,fresh,J08 nonsmooth tilted valley,CMA-ES grid,500,0.9609375,1.0,7.443765445312484e-05,2.4338663217108587e-06,128
+fresh,fresh,J08 nonsmooth tilted valley,DE,25,0.0,0.109375,1.3558797755913359,0.04433280637797013,128
+fresh,fresh,J08 nonsmooth tilted valley,DE,50,0.0078125,0.3203125,0.7439872100714141,0.024325933261595697,128
+fresh,fresh,J08 nonsmooth tilted valley,DE,100,0.03125,0.7109375,0.3641713697274453,0.011907205279675955,128
+fresh,fresh,J08 nonsmooth tilted valley,DE,200,0.140625,0.9921875,0.09794492627682813,0.0032024767464662865,128
+fresh,fresh,J08 nonsmooth tilted valley,DE,500,0.90625,1.0,0.0011718797770312497,3.831661198038536e-05,128
+fresh,fresh,J08 nonsmooth tilted valley,F02A radius replay,25,0.015625,0.5546875,0.5318129307837735,0.01738853260751337,128
+fresh,fresh,J08 nonsmooth tilted valley,F02A radius replay,50,0.0234375,0.8125,0.26484384918028125,0.008659522250772598,128
+fresh,fresh,J08 nonsmooth tilted valley,F02A radius replay,100,0.1484375,0.9140625,0.16650968290591406,0.005444318637399595,128
+fresh,fresh,J08 nonsmooth tilted valley,F02A radius replay,200,0.296875,0.984375,0.0716088560746875,0.0023413739244856815,128
+fresh,fresh,J08 nonsmooth tilted valley,F02A radius replay,500,0.46875,1.0,0.01396202270957031,0.0004565121927261216,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B G-lattice,25,0.015625,0.546875,0.5277962549720078,0.01725720052759617,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B G-lattice,50,0.0390625,0.828125,0.2655286155328047,0.008681911856891865,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B G-lattice,100,0.1484375,0.90625,0.17309219786922656,0.0056595452132376725,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B G-lattice,200,0.3359375,0.984375,0.08633443540470312,0.00282285190578849,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B G-lattice,500,0.5703125,1.0,0.017485325075296876,0.0005717125846802516,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-compass,25,0.015625,0.5546875,0.5302330809098359,0.017336876716018874,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-compass,50,0.0234375,0.8125,0.26749425247761716,0.008746181715954962,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-compass,100,0.1328125,0.9140625,0.16901255922130468,0.005526154455792732,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-compass,200,0.2890625,0.984375,0.07245107282389063,0.0023689116403974196,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-compass,500,0.5390625,1.0,0.013780543613117186,0.0004505784235309903,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice,25,0.015625,0.5390625,0.5329454217185937,0.017425561333984565,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice,50,0.046875,0.8125,0.26878453653379686,0.008788369758187725,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice,100,0.1328125,0.890625,0.17647810754208593,0.005770253316302862,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice,200,0.328125,0.984375,0.08094910598678125,0.002646769357273307,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice,500,0.546875,1.0,0.012663322775249999,0.00041404897897533393,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice+peak,25,0.015625,0.5390625,0.5329454217185937,0.017425561333984565,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice+peak,50,0.046875,0.8046875,0.26925040622716406,0.008803602163954972,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice+peak,100,0.1328125,0.890625,0.17565900747340624,0.00574347143976582,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice+peak,200,0.3125,0.984375,0.08287741408990625,0.002709818686064739,128
+fresh,fresh,J08 nonsmooth tilted valley,F02B Q-lattice+peak,500,0.546875,1.0,0.012193388111390624,0.00039868366205106007,128

@@ -1,0 +1,27 @@
+40/960 blocks, 4.2%, 7.3s
+80/960 blocks, 8.3%, 16.0s
+120/960 blocks, 12.5%, 22.7s
+160/960 blocks, 16.7%, 30.7s
+200/960 blocks, 20.8%, 37.9s
+240/960 blocks, 25.0%, 43.9s
+280/960 blocks, 29.2%, 52.1s
+320/960 blocks, 33.3%, 65.8s
+360/960 blocks, 37.5%, 77.7s
+400/960 blocks, 41.7%, 90.9s
+440/960 blocks, 45.8%, 104.2s
+480/960 blocks, 50.0%, 115.0s
+520/960 blocks, 54.2%, 124.2s
+560/960 blocks, 58.3%, 136.2s
+600/960 blocks, 62.5%, 146.8s
+640/960 blocks, 66.7%, 153.3s
+680/960 blocks, 70.8%, 160.1s
+720/960 blocks, 75.0%, 166.0s
+760/960 blocks, 79.2%, 170.3s
+800/960 blocks, 83.3%, 176.5s
+840/960 blocks, 87.5%, 181.1s
+880/960 blocks, 91.7%, 185.2s
+920/960 blocks, 95.8%, 191.4s
+960/960 blocks, 100.0%, 197.7s
+Exact F02A radius checkpoint replay verified for all 40 x 128 old trials.
+Unique-query, monotone incumbent, model budget assertions passed. Fresh DE/CMA baselines...
+Fresh comparator assertions passed.

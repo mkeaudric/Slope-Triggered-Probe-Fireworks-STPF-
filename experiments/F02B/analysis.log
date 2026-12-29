@@ -1,0 +1,74 @@
+All old F02A radius metrics match archive; verified scoring and counts.
+             method  budget    p_opt    p_top  normalized_mean_regret               suite  landscapes
+        CMA-ES grid     500 0.769761 1.000000                0.006857    prior structured          17
+                 DE     500 0.749540 1.000000                0.004043    prior structured          17
+ F02A radius replay     500 0.786305 1.000000                0.002508    prior structured          17
+     F02B G-lattice     500 0.786765 1.000000                0.003189    prior structured          17
+     F02B Q-compass     500 0.783088 0.999540                0.002551    prior structured          17
+     F02B Q-lattice     500 0.812500 1.000000                0.002681    prior structured          17
+F02B Q-lattice+peak     500 0.822151 1.000000                0.002994    prior structured          17
+      Hill climbing     500 0.684283 1.000000                0.005750    prior structured          17
+       Random exact     500 0.057972 0.994615                0.023839    prior structured          17
+               STPF     500 0.775276 1.000000                0.003202    prior structured          17
+        CMA-ES grid     500 0.782031 0.989062                0.002112             heldout          10
+                 DE     500 0.681250 0.998437                0.002211             heldout          10
+ F02A radius replay     500 0.667188 0.992969                0.002088             heldout          10
+     F02B G-lattice     500 0.688281 0.992969                0.001685             heldout          10
+     F02B Q-compass     500 0.657813 0.992969                0.001831             heldout          10
+     F02B Q-lattice     500 0.712500 0.992969                0.001820             heldout          10
+F02B Q-lattice+peak     500 0.756250 0.993750                0.001763             heldout          10
+      Hill climbing     500 0.545312 0.998437                0.002619             heldout          10
+       Random exact     500 0.050000 0.994233                0.013421             heldout          10
+               STPF     500 0.652344 0.992188                0.002285             heldout          10
+        CMA-ES grid     500 0.804688 0.969727                0.025635               fresh           8
+                 DE     500 0.767578 1.000000                0.008211               fresh           8
+ F02A radius replay     500 0.530273 0.999023                0.003934               fresh           8
+     F02B G-lattice     500 0.584961 0.998047                0.008521               fresh           8
+     F02B Q-compass     500 0.552734 0.998047                0.004313               fresh           8
+     F02B Q-lattice     500 0.684570 0.999023                0.006562               fresh           8
+F02B Q-lattice+peak     500 0.746094 1.000000                0.006752               fresh           8
+       Random exact     500 0.050000 0.994233                0.020361               fresh           8
+        CMA-ES grid     500 0.066964 0.997768                0.001567        unstructured           7
+                 DE     500 0.071429 0.994420                0.001893        unstructured           7
+ F02A radius replay     500 0.066964 0.994420                0.001686        unstructured           7
+     F02B G-lattice     500 0.068080 0.994420                0.001671        unstructured           7
+     F02B Q-compass     500 0.065848 0.995536                0.001676        unstructured           7
+     F02B Q-lattice     500 0.068080 0.993304                0.001656        unstructured           7
+F02B Q-lattice+peak     500 0.068080 0.993304                0.001656        unstructured           7
+      Hill climbing     500 0.055804 0.986607                0.001794        unstructured           7
+       Random exact     500 0.050000 0.994233                0.001687        unstructured           7
+               STPF     500 0.056920 0.996652                0.001701        unstructured           7
+        CMA-ES grid     500 0.551562 0.978125                0.042687       stress unique           5
+                 DE     500 0.493750 0.996875                0.041314       stress unique           5
+ F02A radius replay     500 0.434375 0.996875                0.034862       stress unique           5
+     F02B G-lattice     500 0.493750 0.998437                0.034327       stress unique           5
+     F02B Q-compass     500 0.445312 0.993750                0.034613       stress unique           5
+     F02B Q-lattice     500 0.528125 0.998437                0.035906       stress unique           5
+F02B Q-lattice+peak     500 0.556250 0.996875                0.036284       stress unique           5
+      Hill climbing     500 0.401562 1.000000                0.041050       stress unique           5
+       Random exact     500 0.050000 0.994233                0.046340       stress unique           5
+               STPF     500 0.445312 0.996875                0.033659       stress unique           5
+        CMA-ES grid     500 0.774306 0.995949                0.005099      structured old          27
+                 DE     500 0.724248 0.999421                0.003365      structured old          27
+ F02A radius replay     500 0.742188 0.997396                0.002353      structured old          27
+     F02B G-lattice     500 0.750289 0.997396                0.002632      structured old          27
+     F02B Q-compass     500 0.736690 0.997106                0.002285      structured old          27
+     F02B Q-lattice     500 0.775463 0.997396                0.002362      structured old          27
+F02B Q-lattice+peak     500 0.797743 0.997685                0.002538      structured old          27
+      Hill climbing     500 0.632812 0.999421                0.004590      structured old          27
+       Random exact     500 0.055019 0.994473                0.019981      structured old          27
+               STPF     500 0.729745 0.997106                0.002862      structured old          27
+        CMA-ES grid     500 0.781250 0.989955                0.009793 structured combined          35
+                 DE     500 0.734152 0.999554                0.004472 structured combined          35
+ F02A radius replay     500 0.693750 0.997768                0.002714 structured combined          35
+     F02B G-lattice     500 0.712500 0.997545                0.003978 structured combined          35
+     F02B Q-compass     500 0.694643 0.997321                0.002748 structured combined          35
+     F02B Q-lattice     500 0.754687 0.997768                0.003322 structured combined          35
+F02B Q-lattice+peak     500 0.785937 0.998214                0.003501 structured combined          35
+       Random exact     500 0.053872 0.994418                0.020068 structured combined          35
+             method    cpu_ms  model_attempt  model_accepted  model_too_few  model_condition  model_residual  model_fork_proposed  model_peak_proposed  model_paid  model_improved  model_new_best
+ F02A radius replay 18.416786       0.000000        0.000000       0.000000         0.000000        0.000000             0.000000             0.000000    0.000000        0.000000        0.000000
+     F02B G-lattice 36.036213      51.095536       32.506473       3.623884         0.264062       14.701116            30.369196             0.000000   30.272991       28.531696        0.285491
+     F02B Q-compass 33.489358      57.315625       36.637277       4.931696         0.397991       15.348661             7.940625             0.000000    7.912500        7.833482        0.040848
+     F02B Q-lattice 33.427306      50.068304       31.510938       3.646205         0.277455       14.633705            28.423661             0.000000   28.325000       27.913393        0.496205
+F02B Q-lattice+peak 43.151112      67.023884       42.113616       4.050223         0.868527       19.991518            27.807366             7.678795   34.889955       33.390179        0.962500

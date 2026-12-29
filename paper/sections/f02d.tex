@@ -1,0 +1,49 @@
+\section{F02D: Global information sharing}
+\label{sec:f02d}
+\subsection{Bounded spatial archive and cross-region proposals}
+Local improvement does not necessarily distinguish the best region in the search domain. F02D preserves F02C's urgent tasks, fork rule, peak sparks and restart probability, but changes some global restart proposals. Partition the grid into at most $10\times10$ spatial cells. Each cell stores (i) its best observed point, and (ii) the most recent observed improving secant ending inside that cell, with Chebyshev length at most 16. Artificial shared jumps are excluded from secant learning. Cells represent geometric regions, not verified basins. Archive updates require only observed values.
+
+At a global-restart opportunity, reserve half the probability for the original uniform unseen restart. On the other half, attempt one of the following proposals. Invalid or duplicate proposals fall back to uniform sampling; every accepted shared proposal consumes the same single objective call and launches ordinary probes. No scheduled local spark is replaced, and no additional objective calls are allowed.
+\begin{description}
+\item[Relay.] Draw an anchor from the top third of occupied cell elites and a partner from the top half separated by Chebyshev distance at least $\max(2,\lfloor W/10\rfloor)$. Orient from inferior $l$ to superior $a$, propose $\operatorname{round}(l+\tau(a-l))$, where $\tau\in\{0.25,0.5,0.75,1.25\}$ is uniformly chosen. Try at most six times. This is a fitness-oriented interpolation/extrapolation, distinct from assuming a known global gradient.
+\item[Transport.] Choose an anchor from the top third and a recent improving secant $d$ ending in a spatially distant cell. Try $a+\kappa d$, where $\kappa=1,1,2$ with equal mass on the three draws, at most six attempts. The assumption that a donor displacement may be useful elsewhere is an empirical hypothesis.
+\item[Consensus.] Fit $c+g^\top u+u^\top H u/2$ to observed cell elites in scaled coordinates $u\in[-1,1]^2$. Require 12 or more occupied cells, full rank six, design condition number at most $10^3$, relative centered residual at most 0.25, negative-definite Hessian with condition number at most $10^3$, and a stationary point $-H^{-1}g$ inside the domain. Within the $5\times5$ neighborhood of its rounded vertex, choose the highest-predicted unseen and unreserved point. A successful fit is not a certificate of global optimality.
+\item[Hybrid.] At each sharing opportunity select one of Relay, Transport or Consensus uniformly; if that technique fails, use uniform restart.
+\end{description}
+This scheme is related in spirit to population information sharing and differential displacement proposals, but a bounded cell archive and asynchronous probe frontier are used rather than a generation of parents. We test these design choices; none is asserted to be independently novel.
+
+\subsection{Results and limitations}
+The benchmark comprises the preceding 48 instances and nine prospectively specified K01--K09 (eight structured and one permuted control), with 128 runs per landscape for the five STPF configurations. CMA-ES-grid and DE are rerun on the nine new instances. Total paid calls are 19,392,000. The disabled sharing version reproduces all prior F02C checkpoints.
+\begin{table}[!htbp]
+\centering\small
+\caption{F02D at budget 500. Exact optimum hit rates in percent; NMR on combined 43 structured landscapes.}
+\label{tab:f02d}
+\begin{tabular}{lrrrr}
+\toprule
+Method & Old 35 & New 8 & Combined 43 & NMR\\
+\midrule
+F02C & 78.59 & 83.69 & 79.54 & 0.006181\\
+Relay & 83.35 & 82.42 & 83.18 & 0.007737\\
+Transport & 81.65 & 85.16 & 82.30 & 0.006079\\
+Consensus & 80.45 & 83.50 & 81.01 & 0.006170\\
+Hybrid & 82.52 & 83.89 & 82.78 & 0.006265\\
+CMA-ES-grid & 78.13 & 75.10 & 77.56 & 0.013933\\
+DE & 73.42 & 72.27 & 73.20 & 0.007639\\
+Uniform (analytic) & 5.39 & 5.00 & 5.32 & 0.022203\\
+\bottomrule
+\end{tabular}
+\end{table}
+Relay leads the combined exact-hit rate by 3.63 pp over F02C (descriptive 95\% interval $[0.67,6.60]$), 5.61 pp over CMA-ES-grid ($[1.00,10.72]$) and 9.97 pp over DE ($[5.10,15.23]$). These comparisons are conditional on the selected suites and unadjusted for multiple testing of variants. Relay is worse than F02C on the eight new structured instances by 1.27 pp, and increases combined normalized regret. Transport performs best on these eight for exact hits and gives the lowest combined regret. Its prospective improvement over F02C of 1.46 pp has interval $[-1.37,4.88]$ pp. Relay improves rotated banana from 42.19\% to 64.06\%, still below CMA-ES-grid's 85.16\%; on the separated asymmetric basins K03, Relay decreases 61.72\% to 37.50\%. A global contraction can miss isolated basins.
+
+Consensus is particularly effective early: at 50 queries it reaches 24.78\% exact hits compared with 16.19\% for F02C and 2.76\% for CMA-ES-grid on combined 43. Only 7.31\% of attempted Consensus proposals are viable; among paid proposals, 7.99\% improve the incumbent. The conditional rate is descriptive, not a causal estimate. Relay, Transport, Consensus and Hybrid place respectively 32.02, 28.56, 2.36 and 21.55 shared calls per run, and cost 32.15, 32.92, 37.80 and 34.75 ms on average versus F02C's 28.20 ms in the same structured-suite timing run. All structured exact-hit and regret metrics, as well as random controls, are retained in the source archive.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/f02d_comparison.png}
+\caption{F02D checkpoint curves. The early Consensus advantage and late Relay/Transport trade-off suggest stage-dependent allocation.}
+\label{fig:f02d}
+\end{figure}
+
+For $K\le100$ cells, ranking elites costs $O(K\log(2K))$ per sharing opportunity; fitting a fixed six-column global model costs $O(K)$ in row count. With bounded candidate attempts and $O(1)$ archive updates, the sharing overhead is at most $O(BK\log(2K))$ and $O(K)$ storage. Because $K$ is fixed in the implementation, the expected F02C asymptotic order is preserved. These data motivate adaptive allocation rather than declaring a single universally best sharing operation.
+
+\FloatBarrier

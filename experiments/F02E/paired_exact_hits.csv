@@ -1,0 +1,991 @@
+instance,method,reference,win,loss,both,neither
+Ackley,F02E phase,F02C,0,0,128,0
+Ackley shifted,F02E phase,F02C,0,2,126,0
+Diagonal difference,F02E phase,F02C,0,0,128,0
+Diagonal sum,F02E phase,F02C,0,0,128,0
+Gaussian mixture,F02E phase,F02C,9,15,96,8
+Gaussian mixture shifted,F02E phase,F02C,12,31,27,58
+H01 rotated ill-conditioned,F02E phase,F02C,6,0,122,0
+H02 rotated banana,F02E phase,F02C,45,14,40,29
+H03 rotated Rastrigin,F02E phase,F02C,26,16,43,43
+H04 shifted Ackley,F02E phase,F02C,3,2,121,2
+H05 rotated Griewank,F02E phase,F02C,20,12,94,2
+H06 rotated Levy,F02E phase,F02C,3,2,123,0
+H07 Beale,F02E phase,F02C,8,2,115,3
+H08 Booth,F02E phase,F02C,3,0,125,0
+H09 Schaffer pair,F02E phase,F02C,24,9,28,67
+H10 Branin,F02E phase,F02C,18,11,89,10
+Himmelblau,F02E phase,F02C,11,20,93,4
+Himmelblau shifted,F02E phase,F02C,17,9,83,19
+Horizontal,F02E phase,F02C,0,0,128,0
+J01 rotated quadratic k100,F02E phase,F02C,5,0,123,0
+J02 rotated quadratic k10000,F02E phase,F02C,5,3,120,0
+J03 rotated shallow ridge,F02E phase,F02C,28,1,98,1
+J04 rotated curved valley,F02E phase,F02C,17,15,89,7
+J05 sinusoidal valley,F02E phase,F02C,36,20,35,37
+J06 rotated multimodal ridge,F02E phase,F02C,23,2,103,0
+J07 unequal Gaussian basins,F02E phase,F02C,23,17,68,20
+J08 nonsmooth tilted valley,F02E phase,F02C,33,17,53,25
+K01 warped anisotropic bowl,F02E phase,F02C,1,0,127,0
+K02 boundary quadratic,F02E phase,F02C,7,4,112,5
+K03 separated asymmetric basins,F02E phase,F02C,16,29,50,33
+K04 disconnected ridges,F02E phase,F02C,8,8,111,1
+K05 spiral ribbon,F02E phase,F02C,4,3,121,0
+K06 multi-funnel,F02E phase,F02C,18,15,72,23
+K07 terraced saddle valley,F02E phase,F02C,7,10,109,2
+K08 rough correlated landscape,F02E phase,F02C,24,9,77,18
+K09 permuted K01,F02E phase,F02C,4,2,3,119
+L01 oblique elliptical bowl,F02E phase,F02C,10,0,118,0
+L02 curved asymmetric canyon,F02E phase,F02C,25,18,68,17
+L03 narrow summit beside decoy,F02E phase,F02C,11,25,18,74
+L04 rotated rugged funnel,F02E phase,F02C,10,7,99,12
+L05 bent nonsmooth valley,F02E phase,F02C,44,17,39,28
+L06 clipped edge ridge,F02E phase,F02C,5,4,119,0
+L07 discontinuous twin basins,F02E phase,F02C,4,4,119,1
+L08 rough anisotropic basin,F02E phase,F02C,21,26,17,64
+L09 permuted L01,F02E phase,F02C,1,0,1,126
+Needle plus broad decoy,F02E phase,F02C,4,15,5,104
+New iid,F02E phase,F02C,3,7,4,114
+Noisy quadratic,F02E phase,F02C,32,23,59,14
+Periodic grating,F02E phase,F02C,7,4,2,115
+Permuted quadratic,F02E phase,F02C,3,3,0,122
+Random,F02E phase,F02C,8,14,6,100
+Random 1,F02E phase,F02C,10,3,3,112
+Random 2,F02E phase,F02C,7,4,4,113
+Random 3,F02E phase,F02C,9,3,2,114
+Random 4,F02E phase,F02C,1,5,3,119
+Rastrigin,F02E phase,F02C,25,17,75,11
+Rastrigin shifted,F02E phase,F02C,32,19,56,21
+Rippled valley,F02E phase,F02C,4,0,124,0
+Rosenbrock,F02E phase,F02C,23,28,30,47
+Rosenbrock shifted,F02E phase,F02C,20,16,22,70
+Rotated narrow quadratic,F02E phase,F02C,4,0,124,0
+Sphere,F02E phase,F02C,0,0,128,0
+Sphere shifted,F02E phase,F02C,0,0,128,0
+Step bowl,F02E phase,F02C,0,0,128,0
+Symmetry,F02E phase,F02C,0,0,128,0
+Vertical,F02E phase,F02C,0,0,128,0
+Ackley,F02E phase,F02D relay,0,0,128,0
+Ackley shifted,F02E phase,F02D relay,1,2,125,0
+Diagonal difference,F02E phase,F02D relay,0,0,128,0
+Diagonal sum,F02E phase,F02D relay,0,0,128,0
+Gaussian mixture,F02E phase,F02D relay,25,14,80,9
+Gaussian mixture shifted,F02E phase,F02D relay,14,16,25,73
+H01 rotated ill-conditioned,F02E phase,F02D relay,0,0,128,0
+H02 rotated banana,F02E phase,F02D relay,29,26,56,17
+H03 rotated Rastrigin,F02E phase,F02D relay,21,37,48,22
+H04 shifted Ackley,F02E phase,F02D relay,1,4,123,0
+H05 rotated Griewank,F02E phase,F02D relay,25,13,89,1
+H06 rotated Levy,F02E phase,F02D relay,3,2,123,0
+H07 Beale,F02E phase,F02D relay,7,3,116,2
+H08 Booth,F02E phase,F02D relay,1,0,127,0
+H09 Schaffer pair,F02E phase,F02D relay,26,32,26,44
+H10 Branin,F02E phase,F02D relay,31,14,76,7
+Himmelblau,F02E phase,F02D relay,4,20,100,4
+Himmelblau shifted,F02E phase,F02D relay,19,21,81,7
+Horizontal,F02E phase,F02D relay,0,0,128,0
+J01 rotated quadratic k100,F02E phase,F02D relay,1,0,127,0
+J02 rotated quadratic k10000,F02E phase,F02D relay,2,3,123,0
+J03 rotated shallow ridge,F02E phase,F02D relay,0,2,126,0
+J04 rotated curved valley,F02E phase,F02D relay,14,18,92,4
+J05 sinusoidal valley,F02E phase,F02D relay,31,30,40,27
+J06 rotated multimodal ridge,F02E phase,F02D relay,5,2,121,0
+J07 unequal Gaussian basins,F02E phase,F02D relay,30,16,61,21
+J08 nonsmooth tilted valley,F02E phase,F02D relay,7,27,79,15
+K01 warped anisotropic bowl,F02E phase,F02D relay,1,0,127,0
+K02 boundary quadratic,F02E phase,F02D relay,4,6,115,3
+K03 separated asymmetric basins,F02E phase,F02D relay,33,15,33,47
+K04 disconnected ridges,F02E phase,F02D relay,10,6,109,3
+K05 spiral ribbon,F02E phase,F02D relay,4,3,121,0
+K06 multi-funnel,F02E phase,F02D relay,28,18,62,20
+K07 terraced saddle valley,F02E phase,F02D relay,4,11,112,1
+K08 rough correlated landscape,F02E phase,F02D relay,12,17,89,10
+K09 permuted K01,F02E phase,F02D relay,6,0,1,121
+L01 oblique elliptical bowl,F02E phase,F02D relay,2,0,126,0
+L02 curved asymmetric canyon,F02E phase,F02D relay,21,20,72,15
+L03 narrow summit beside decoy,F02E phase,F02D relay,16,8,13,91
+L04 rotated rugged funnel,F02E phase,F02D relay,8,15,101,4
+L05 bent nonsmooth valley,F02E phase,F02D relay,28,26,55,19
+L06 clipped edge ridge,F02E phase,F02D relay,2,4,122,0
+L07 discontinuous twin basins,F02E phase,F02D relay,3,5,120,0
+L08 rough anisotropic basin,F02E phase,F02D relay,22,20,16,70
+L09 permuted L01,F02E phase,F02D relay,2,1,0,125
+Needle plus broad decoy,F02E phase,F02D relay,7,5,2,114
+New iid,F02E phase,F02D relay,4,4,3,117
+Noisy quadratic,F02E phase,F02D relay,22,24,69,13
+Periodic grating,F02E phase,F02D relay,7,14,2,105
+Permuted quadratic,F02E phase,F02D relay,3,6,0,119
+Random,F02E phase,F02D relay,8,12,6,102
+Random 1,F02E phase,F02D relay,9,11,4,104
+Random 2,F02E phase,F02D relay,8,6,3,111
+Random 3,F02E phase,F02D relay,11,3,0,114
+Random 4,F02E phase,F02D relay,2,4,2,120
+Rastrigin,F02E phase,F02D relay,17,22,83,6
+Rastrigin shifted,F02E phase,F02D relay,24,21,64,19
+Rippled valley,F02E phase,F02D relay,2,0,126,0
+Rosenbrock,F02E phase,F02D relay,25,43,28,32
+Rosenbrock shifted,F02E phase,F02D relay,22,35,20,51
+Rotated narrow quadratic,F02E phase,F02D relay,0,0,128,0
+Sphere,F02E phase,F02D relay,0,0,128,0
+Sphere shifted,F02E phase,F02D relay,0,0,128,0
+Step bowl,F02E phase,F02D relay,0,0,128,0
+Symmetry,F02E phase,F02D relay,0,0,128,0
+Vertical,F02E phase,F02D relay,0,0,128,0
+Ackley,F02E phase,F02D transport,0,0,128,0
+Ackley shifted,F02E phase,F02D transport,1,2,125,0
+Diagonal difference,F02E phase,F02D transport,0,0,128,0
+Diagonal sum,F02E phase,F02D transport,0,0,128,0
+Gaussian mixture,F02E phase,F02D transport,19,16,86,7
+Gaussian mixture shifted,F02E phase,F02D transport,9,35,30,54
+H01 rotated ill-conditioned,F02E phase,F02D transport,3,0,125,0
+H02 rotated banana,F02E phase,F02D transport,36,14,49,29
+H03 rotated Rastrigin,F02E phase,F02D transport,25,27,44,32
+H04 shifted Ackley,F02E phase,F02D transport,2,2,122,2
+H05 rotated Griewank,F02E phase,F02D transport,20,11,94,3
+H06 rotated Levy,F02E phase,F02D transport,1,2,125,0
+H07 Beale,F02E phase,F02D transport,9,4,114,1
+H08 Booth,F02E phase,F02D transport,2,0,126,0
+H09 Schaffer pair,F02E phase,F02D transport,26,25,26,51
+H10 Branin,F02E phase,F02D transport,15,11,92,10
+Himmelblau,F02E phase,F02D transport,14,21,90,3
+Himmelblau shifted,F02E phase,F02D transport,16,19,84,9
+Horizontal,F02E phase,F02D transport,0,0,128,0
+J01 rotated quadratic k100,F02E phase,F02D transport,3,0,125,0
+J02 rotated quadratic k10000,F02E phase,F02D transport,9,3,116,0
+J03 rotated shallow ridge,F02E phase,F02D transport,14,2,112,0
+J04 rotated curved valley,F02E phase,F02D transport,16,18,90,4
+J05 sinusoidal valley,F02E phase,F02D transport,26,25,45,32
+J06 rotated multimodal ridge,F02E phase,F02D transport,17,2,109,0
+J07 unequal Gaussian basins,F02E phase,F02D transport,23,19,68,18
+J08 nonsmooth tilted valley,F02E phase,F02D transport,27,26,59,16
+K01 warped anisotropic bowl,F02E phase,F02D transport,1,0,127,0
+K02 boundary quadratic,F02E phase,F02D transport,5,5,114,4
+K03 separated asymmetric basins,F02E phase,F02D transport,17,28,49,34
+K04 disconnected ridges,F02E phase,F02D transport,3,8,116,1
+K05 spiral ribbon,F02E phase,F02D transport,9,2,116,1
+K06 multi-funnel,F02E phase,F02D transport,23,20,67,18
+K07 terraced saddle valley,F02E phase,F02D transport,8,11,108,1
+K08 rough correlated landscape,F02E phase,F02D transport,22,22,79,5
+K09 permuted K01,F02E phase,F02D transport,4,2,3,119
+L01 oblique elliptical bowl,F02E phase,F02D transport,13,0,115,0
+L02 curved asymmetric canyon,F02E phase,F02D transport,29,21,64,14
+L03 narrow summit beside decoy,F02E phase,F02D transport,17,8,12,91
+L04 rotated rugged funnel,F02E phase,F02D transport,10,13,99,6
+L05 bent nonsmooth valley,F02E phase,F02D transport,33,25,50,20
+L06 clipped edge ridge,F02E phase,F02D transport,4,4,120,0
+L07 discontinuous twin basins,F02E phase,F02D transport,5,4,118,1
+L08 rough anisotropic basin,F02E phase,F02D transport,21,30,17,60
+L09 permuted L01,F02E phase,F02D transport,2,1,0,125
+Needle plus broad decoy,F02E phase,F02D transport,4,5,5,114
+New iid,F02E phase,F02D transport,4,4,3,117
+Noisy quadratic,F02E phase,F02D transport,39,25,52,12
+Periodic grating,F02E phase,F02D transport,8,4,1,115
+Permuted quadratic,F02E phase,F02D transport,3,3,0,122
+Random,F02E phase,F02D transport,7,12,7,102
+Random 1,F02E phase,F02D transport,10,8,3,107
+Random 2,F02E phase,F02D transport,8,10,3,107
+Random 3,F02E phase,F02D transport,9,8,2,109
+Random 4,F02E phase,F02D transport,2,1,2,123
+Rastrigin,F02E phase,F02D transport,23,18,77,10
+Rastrigin shifted,F02E phase,F02D transport,21,23,67,17
+Rippled valley,F02E phase,F02D transport,1,0,127,0
+Rosenbrock,F02E phase,F02D transport,27,38,26,37
+Rosenbrock shifted,F02E phase,F02D transport,27,30,15,56
+Rotated narrow quadratic,F02E phase,F02D transport,1,0,127,0
+Sphere,F02E phase,F02D transport,0,0,128,0
+Sphere shifted,F02E phase,F02D transport,0,0,128,0
+Step bowl,F02E phase,F02D transport,0,0,128,0
+Symmetry,F02E phase,F02D transport,0,0,128,0
+Vertical,F02E phase,F02D transport,0,0,128,0
+Ackley,F02E phase,F02D consensus,0,0,128,0
+Ackley shifted,F02E phase,F02D consensus,0,2,126,0
+Diagonal difference,F02E phase,F02D consensus,0,0,128,0
+Diagonal sum,F02E phase,F02D consensus,0,0,128,0
+Gaussian mixture,F02E phase,F02D consensus,9,15,96,8
+Gaussian mixture shifted,F02E phase,F02D consensus,12,31,27,58
+H01 rotated ill-conditioned,F02E phase,F02D consensus,0,0,128,0
+H02 rotated banana,F02E phase,F02D consensus,45,14,40,29
+H03 rotated Rastrigin,F02E phase,F02D consensus,26,16,43,43
+H04 shifted Ackley,F02E phase,F02D consensus,3,2,121,2
+H05 rotated Griewank,F02E phase,F02D consensus,4,12,110,2
+H06 rotated Levy,F02E phase,F02D consensus,3,2,123,0
+H07 Beale,F02E phase,F02D consensus,8,2,115,3
+H08 Booth,F02E phase,F02D consensus,0,0,128,0
+H09 Schaffer pair,F02E phase,F02D consensus,24,9,28,67
+H10 Branin,F02E phase,F02D consensus,18,11,89,10
+Himmelblau,F02E phase,F02D consensus,11,20,93,4
+Himmelblau shifted,F02E phase,F02D consensus,17,9,83,19
+Horizontal,F02E phase,F02D consensus,0,0,128,0
+J01 rotated quadratic k100,F02E phase,F02D consensus,0,0,128,0
+J02 rotated quadratic k10000,F02E phase,F02D consensus,5,3,120,0
+J03 rotated shallow ridge,F02E phase,F02D consensus,0,2,126,0
+J04 rotated curved valley,F02E phase,F02D consensus,18,15,88,7
+J05 sinusoidal valley,F02E phase,F02D consensus,36,20,35,37
+J06 rotated multimodal ridge,F02E phase,F02D consensus,0,2,126,0
+J07 unequal Gaussian basins,F02E phase,F02D consensus,23,17,68,20
+J08 nonsmooth tilted valley,F02E phase,F02D consensus,31,17,55,25
+K01 warped anisotropic bowl,F02E phase,F02D consensus,0,0,128,0
+K02 boundary quadratic,F02E phase,F02D consensus,7,4,112,5
+K03 separated asymmetric basins,F02E phase,F02D consensus,16,29,50,33
+K04 disconnected ridges,F02E phase,F02D consensus,11,8,108,1
+K05 spiral ribbon,F02E phase,F02D consensus,4,3,121,0
+K06 multi-funnel,F02E phase,F02D consensus,18,15,72,23
+K07 terraced saddle valley,F02E phase,F02D consensus,7,10,109,2
+K08 rough correlated landscape,F02E phase,F02D consensus,24,9,77,18
+K09 permuted K01,F02E phase,F02D consensus,4,2,3,119
+L01 oblique elliptical bowl,F02E phase,F02D consensus,0,0,128,0
+L02 curved asymmetric canyon,F02E phase,F02D consensus,25,18,68,17
+L03 narrow summit beside decoy,F02E phase,F02D consensus,11,25,18,74
+L04 rotated rugged funnel,F02E phase,F02D consensus,10,7,99,12
+L05 bent nonsmooth valley,F02E phase,F02D consensus,41,19,42,26
+L06 clipped edge ridge,F02E phase,F02D consensus,5,4,119,0
+L07 discontinuous twin basins,F02E phase,F02D consensus,5,4,118,1
+L08 rough anisotropic basin,F02E phase,F02D consensus,19,24,19,66
+L09 permuted L01,F02E phase,F02D consensus,1,0,1,126
+Needle plus broad decoy,F02E phase,F02D consensus,4,15,5,104
+New iid,F02E phase,F02D consensus,3,7,4,114
+Noisy quadratic,F02E phase,F02D consensus,14,30,77,7
+Periodic grating,F02E phase,F02D consensus,7,4,2,115
+Permuted quadratic,F02E phase,F02D consensus,3,3,0,122
+Random,F02E phase,F02D consensus,8,14,6,100
+Random 1,F02E phase,F02D consensus,10,3,3,112
+Random 2,F02E phase,F02D consensus,7,4,4,113
+Random 3,F02E phase,F02D consensus,9,3,2,114
+Random 4,F02E phase,F02D consensus,1,5,3,119
+Rastrigin,F02E phase,F02D consensus,25,17,75,11
+Rastrigin shifted,F02E phase,F02D consensus,32,19,56,21
+Rippled valley,F02E phase,F02D consensus,0,0,128,0
+Rosenbrock,F02E phase,F02D consensus,23,28,30,47
+Rosenbrock shifted,F02E phase,F02D consensus,20,16,22,70
+Rotated narrow quadratic,F02E phase,F02D consensus,0,0,128,0
+Sphere,F02E phase,F02D consensus,0,0,128,0
+Sphere shifted,F02E phase,F02D consensus,0,0,128,0
+Step bowl,F02E phase,F02D consensus,0,0,128,0
+Symmetry,F02E phase,F02D consensus,0,0,128,0
+Vertical,F02E phase,F02D consensus,0,0,128,0
+Ackley,F02E phase,F02D hybrid,0,0,128,0
+Ackley shifted,F02E phase,F02D hybrid,1,2,125,0
+Diagonal difference,F02E phase,F02D hybrid,1,0,127,0
+Diagonal sum,F02E phase,F02D hybrid,0,0,128,0
+Gaussian mixture,F02E phase,F02D hybrid,21,12,84,11
+Gaussian mixture shifted,F02E phase,F02D hybrid,14,25,25,64
+H01 rotated ill-conditioned,F02E phase,F02D hybrid,0,0,128,0
+H02 rotated banana,F02E phase,F02D hybrid,30,24,55,19
+H03 rotated Rastrigin,F02E phase,F02D hybrid,24,29,45,30
+H04 shifted Ackley,F02E phase,F02D hybrid,0,4,124,0
+H05 rotated Griewank,F02E phase,F02D hybrid,11,13,103,1
+H06 rotated Levy,F02E phase,F02D hybrid,1,2,125,0
+H07 Beale,F02E phase,F02D hybrid,3,3,120,2
+H08 Booth,F02E phase,F02D hybrid,0,0,128,0
+H09 Schaffer pair,F02E phase,F02D hybrid,23,19,29,57
+H10 Branin,F02E phase,F02D hybrid,20,13,87,8
+Himmelblau,F02E phase,F02D hybrid,7,18,97,6
+Himmelblau shifted,F02E phase,F02D hybrid,18,15,82,13
+Horizontal,F02E phase,F02D hybrid,0,0,128,0
+J01 rotated quadratic k100,F02E phase,F02D hybrid,0,0,128,0
+J02 rotated quadratic k10000,F02E phase,F02D hybrid,3,2,122,1
+J03 rotated shallow ridge,F02E phase,F02D hybrid,0,2,126,0
+J04 rotated curved valley,F02E phase,F02D hybrid,18,12,88,10
+J05 sinusoidal valley,F02E phase,F02D hybrid,31,18,40,39
+J06 rotated multimodal ridge,F02E phase,F02D hybrid,1,2,125,0
+J07 unequal Gaussian basins,F02E phase,F02D hybrid,22,16,69,21
+J08 nonsmooth tilted valley,F02E phase,F02D hybrid,23,24,63,18
+K01 warped anisotropic bowl,F02E phase,F02D hybrid,0,0,128,0
+K02 boundary quadratic,F02E phase,F02D hybrid,8,4,111,5
+K03 separated asymmetric basins,F02E phase,F02D hybrid,19,24,47,38
+K04 disconnected ridges,F02E phase,F02D hybrid,8,8,111,1
+K05 spiral ribbon,F02E phase,F02D hybrid,5,2,120,1
+K06 multi-funnel,F02E phase,F02D hybrid,23,18,67,20
+K07 terraced saddle valley,F02E phase,F02D hybrid,9,9,107,3
+K08 rough correlated landscape,F02E phase,F02D hybrid,16,18,85,9
+K09 permuted K01,F02E phase,F02D hybrid,6,5,1,116
+L01 oblique elliptical bowl,F02E phase,F02D hybrid,0,0,128,0
+L02 curved asymmetric canyon,F02E phase,F02D hybrid,21,20,72,15
+L03 narrow summit beside decoy,F02E phase,F02D hybrid,16,8,13,91
+L04 rotated rugged funnel,F02E phase,F02D hybrid,13,13,96,6
+L05 bent nonsmooth valley,F02E phase,F02D hybrid,33,27,50,18
+L06 clipped edge ridge,F02E phase,F02D hybrid,2,4,122,0
+L07 discontinuous twin basins,F02E phase,F02D hybrid,1,5,122,0
+L08 rough anisotropic basin,F02E phase,F02D hybrid,25,31,13,59
+L09 permuted L01,F02E phase,F02D hybrid,2,5,0,121
+Needle plus broad decoy,F02E phase,F02D hybrid,4,9,5,110
+New iid,F02E phase,F02D hybrid,2,0,5,121
+Noisy quadratic,F02E phase,F02D hybrid,19,22,72,15
+Periodic grating,F02E phase,F02D hybrid,7,3,2,116
+Permuted quadratic,F02E phase,F02D hybrid,2,3,1,122
+Random,F02E phase,F02D hybrid,7,9,7,105
+Random 1,F02E phase,F02D hybrid,9,9,4,106
+Random 2,F02E phase,F02D hybrid,8,3,3,114
+Random 3,F02E phase,F02D hybrid,8,6,3,111
+Random 4,F02E phase,F02D hybrid,2,6,2,118
+Rastrigin,F02E phase,F02D hybrid,32,18,68,10
+Rastrigin shifted,F02E phase,F02D hybrid,22,29,66,11
+Rippled valley,F02E phase,F02D hybrid,0,0,128,0
+Rosenbrock,F02E phase,F02D hybrid,19,38,34,37
+Rosenbrock shifted,F02E phase,F02D hybrid,23,29,19,57
+Rotated narrow quadratic,F02E phase,F02D hybrid,0,0,128,0
+Sphere,F02E phase,F02D hybrid,0,0,128,0
+Sphere shifted,F02E phase,F02D hybrid,0,0,128,0
+Step bowl,F02E phase,F02D hybrid,0,0,128,0
+Symmetry,F02E phase,F02D hybrid,0,0,128,0
+Vertical,F02E phase,F02D hybrid,0,0,128,0
+Ackley,F02E gated,F02C,0,0,128,0
+Ackley shifted,F02E gated,F02C,0,1,127,0
+Diagonal difference,F02E gated,F02C,0,1,127,0
+Diagonal sum,F02E gated,F02C,0,0,128,0
+Gaussian mixture,F02E gated,F02C,10,23,88,7
+Gaussian mixture shifted,F02E gated,F02C,18,33,25,52
+H01 rotated ill-conditioned,F02E gated,F02C,6,0,122,0
+H02 rotated banana,F02E gated,F02C,43,20,34,31
+H03 rotated Rastrigin,F02E gated,F02C,31,18,41,38
+H04 shifted Ackley,F02E gated,F02C,5,3,120,0
+H05 rotated Griewank,F02E gated,F02C,18,13,93,4
+H06 rotated Levy,F02E gated,F02C,2,1,124,1
+H07 Beale,F02E gated,F02C,9,2,115,2
+H08 Booth,F02E gated,F02C,3,0,125,0
+H09 Schaffer pair,F02E gated,F02C,28,18,19,63
+H10 Branin,F02E gated,F02C,14,15,85,14
+Himmelblau,F02E gated,F02C,14,8,105,1
+Himmelblau shifted,F02E gated,F02C,23,17,75,13
+Horizontal,F02E gated,F02C,0,0,128,0
+J01 rotated quadratic k100,F02E gated,F02C,5,0,123,0
+J02 rotated quadratic k10000,F02E gated,F02C,5,2,121,0
+J03 rotated shallow ridge,F02E gated,F02C,28,0,99,1
+J04 rotated curved valley,F02E gated,F02C,19,17,87,5
+J05 sinusoidal valley,F02E gated,F02C,34,21,34,39
+J06 rotated multimodal ridge,F02E gated,F02C,23,1,104,0
+J07 unequal Gaussian basins,F02E gated,F02C,23,21,64,20
+J08 nonsmooth tilted valley,F02E gated,F02C,44,21,49,14
+K01 warped anisotropic bowl,F02E gated,F02C,1,0,127,0
+K02 boundary quadratic,F02E gated,F02C,12,8,108,0
+K03 separated asymmetric basins,F02E gated,F02C,17,39,40,32
+K04 disconnected ridges,F02E gated,F02C,9,8,111,0
+K05 spiral ribbon,F02E gated,F02C,3,8,116,1
+K06 multi-funnel,F02E gated,F02C,13,19,68,28
+K07 terraced saddle valley,F02E gated,F02C,7,9,110,2
+K08 rough correlated landscape,F02E gated,F02C,33,10,76,9
+K09 permuted K01,F02E gated,F02C,2,4,1,121
+L01 oblique elliptical bowl,F02E gated,F02C,10,0,118,0
+L02 curved asymmetric canyon,F02E gated,F02C,27,24,62,15
+L03 narrow summit beside decoy,F02E gated,F02C,9,30,13,76
+L04 rotated rugged funnel,F02E gated,F02C,15,5,101,7
+L05 bent nonsmooth valley,F02E gated,F02C,46,18,38,26
+L06 clipped edge ridge,F02E gated,F02C,5,1,122,0
+L07 discontinuous twin basins,F02E gated,F02C,5,3,120,0
+L08 rough anisotropic basin,F02E gated,F02C,19,24,19,66
+L09 permuted L01,F02E gated,F02C,3,1,0,124
+Needle plus broad decoy,F02E gated,F02C,5,16,4,103
+New iid,F02E gated,F02C,5,8,3,112
+Noisy quadratic,F02E gated,F02C,35,18,64,11
+Periodic grating,F02E gated,F02C,7,5,1,115
+Permuted quadratic,F02E gated,F02C,2,3,0,123
+Random,F02E gated,F02C,9,15,5,99
+Random 1,F02E gated,F02C,11,5,1,111
+Random 2,F02E gated,F02C,5,5,3,115
+Random 3,F02E gated,F02C,7,4,1,116
+Random 4,F02E gated,F02C,4,5,3,116
+Rastrigin,F02E gated,F02C,30,18,74,6
+Rastrigin shifted,F02E gated,F02C,40,14,61,13
+Rippled valley,F02E gated,F02C,4,1,123,0
+Rosenbrock,F02E gated,F02C,37,24,34,33
+Rosenbrock shifted,F02E gated,F02C,28,19,19,62
+Rotated narrow quadratic,F02E gated,F02C,4,0,124,0
+Sphere,F02E gated,F02C,0,0,128,0
+Sphere shifted,F02E gated,F02C,0,0,128,0
+Step bowl,F02E gated,F02C,0,0,128,0
+Symmetry,F02E gated,F02C,0,0,128,0
+Vertical,F02E gated,F02C,0,0,128,0
+Ackley,F02E gated,F02D relay,0,0,128,0
+Ackley shifted,F02E gated,F02D relay,1,1,126,0
+Diagonal difference,F02E gated,F02D relay,0,1,127,0
+Diagonal sum,F02E gated,F02D relay,0,0,128,0
+Gaussian mixture,F02E gated,F02D relay,23,19,75,11
+Gaussian mixture shifted,F02E gated,F02D relay,16,14,27,71
+H01 rotated ill-conditioned,F02E gated,F02D relay,0,0,128,0
+H02 rotated banana,F02E gated,F02D relay,30,35,47,16
+H03 rotated Rastrigin,F02E gated,F02D relay,18,31,54,25
+H04 shifted Ackley,F02E gated,F02D relay,1,3,124,0
+H05 rotated Griewank,F02E gated,F02D relay,20,11,91,6
+H06 rotated Levy,F02E gated,F02D relay,3,2,123,0
+H07 Beale,F02E gated,F02D relay,7,2,117,2
+H08 Booth,F02E gated,F02D relay,1,0,127,0
+H09 Schaffer pair,F02E gated,F02D relay,25,36,22,45
+H10 Branin,F02E gated,F02D relay,23,14,76,15
+Himmelblau,F02E gated,F02D relay,8,9,111,0
+Himmelblau shifted,F02E gated,F02D relay,14,18,84,12
+Horizontal,F02E gated,F02D relay,0,0,128,0
+J01 rotated quadratic k100,F02E gated,F02D relay,1,0,127,0
+J02 rotated quadratic k10000,F02E gated,F02D relay,2,2,124,0
+J03 rotated shallow ridge,F02E gated,F02D relay,0,1,127,0
+J04 rotated curved valley,F02E gated,F02D relay,15,19,91,3
+J05 sinusoidal valley,F02E gated,F02D relay,30,32,38,28
+J06 rotated multimodal ridge,F02E gated,F02D relay,5,1,122,0
+J07 unequal Gaussian basins,F02E gated,F02D relay,25,15,62,26
+J08 nonsmooth tilted valley,F02E gated,F02D relay,14,27,79,8
+K01 warped anisotropic bowl,F02E gated,F02D relay,1,0,127,0
+K02 boundary quadratic,F02E gated,F02D relay,5,6,115,2
+K03 separated asymmetric basins,F02E gated,F02D relay,27,18,30,53
+K04 disconnected ridges,F02E gated,F02D relay,10,5,110,3
+K05 spiral ribbon,F02E gated,F02D relay,4,9,115,0
+K06 multi-funnel,F02E gated,F02D relay,18,17,63,30
+K07 terraced saddle valley,F02E gated,F02D relay,4,10,113,1
+K08 rough correlated landscape,F02E gated,F02D relay,15,12,94,7
+K09 permuted K01,F02E gated,F02D relay,2,0,1,125
+L01 oblique elliptical bowl,F02E gated,F02D relay,2,0,126,0
+L02 curved asymmetric canyon,F02E gated,F02D relay,24,27,65,12
+L03 narrow summit beside decoy,F02E gated,F02D relay,13,12,9,94
+L04 rotated rugged funnel,F02E gated,F02D relay,8,8,108,4
+L05 bent nonsmooth valley,F02E gated,F02D relay,32,29,52,15
+L06 clipped edge ridge,F02E gated,F02D relay,2,1,125,0
+L07 discontinuous twin basins,F02E gated,F02D relay,2,2,123,1
+L08 rough anisotropic basin,F02E gated,F02D relay,22,20,16,70
+L09 permuted L01,F02E gated,F02D relay,3,1,0,124
+Needle plus broad decoy,F02E gated,F02D relay,5,3,4,116
+New iid,F02E gated,F02D relay,5,4,3,116
+Noisy quadratic,F02E gated,F02D relay,28,22,71,7
+Periodic grating,F02E gated,F02D relay,6,14,2,106
+Permuted quadratic,F02E gated,F02D relay,2,6,0,120
+Random,F02E gated,F02D relay,7,11,7,103
+Random 1,F02E gated,F02D relay,10,13,2,103
+Random 2,F02E gated,F02D relay,5,6,3,114
+Random 3,F02E gated,F02D relay,7,2,1,118
+Random 4,F02E gated,F02D relay,4,3,3,118
+Rastrigin,F02E gated,F02D relay,17,18,87,6
+Rastrigin shifted,F02E gated,F02D relay,32,16,69,11
+Rippled valley,F02E gated,F02D relay,2,1,125,0
+Rosenbrock,F02E gated,F02D relay,34,34,37,23
+Rosenbrock shifted,F02E gated,F02D relay,28,36,19,45
+Rotated narrow quadratic,F02E gated,F02D relay,0,0,128,0
+Sphere,F02E gated,F02D relay,0,0,128,0
+Sphere shifted,F02E gated,F02D relay,0,0,128,0
+Step bowl,F02E gated,F02D relay,0,0,128,0
+Symmetry,F02E gated,F02D relay,0,0,128,0
+Vertical,F02E gated,F02D relay,0,0,128,0
+Ackley,F02E gated,F02D transport,0,0,128,0
+Ackley shifted,F02E gated,F02D transport,1,1,126,0
+Diagonal difference,F02E gated,F02D transport,0,1,127,0
+Diagonal sum,F02E gated,F02D transport,0,0,128,0
+Gaussian mixture,F02E gated,F02D transport,14,18,84,12
+Gaussian mixture shifted,F02E gated,F02D transport,12,34,31,51
+H01 rotated ill-conditioned,F02E gated,F02D transport,3,0,125,0
+H02 rotated banana,F02E gated,F02D transport,36,22,41,29
+H03 rotated Rastrigin,F02E gated,F02D transport,28,27,44,29
+H04 shifted Ackley,F02E gated,F02D transport,3,2,122,1
+H05 rotated Griewank,F02E gated,F02D transport,20,14,91,3
+H06 rotated Levy,F02E gated,F02D transport,1,2,125,0
+H07 Beale,F02E gated,F02D transport,10,4,114,0
+H08 Booth,F02E gated,F02D transport,2,0,126,0
+H09 Schaffer pair,F02E gated,F02D transport,22,26,25,55
+H10 Branin,F02E gated,F02D transport,13,17,86,12
+Himmelblau,F02E gated,F02D transport,14,6,105,3
+Himmelblau shifted,F02E gated,F02D transport,15,20,83,10
+Horizontal,F02E gated,F02D transport,0,0,128,0
+J01 rotated quadratic k100,F02E gated,F02D transport,3,0,125,0
+J02 rotated quadratic k10000,F02E gated,F02D transport,9,2,117,0
+J03 rotated shallow ridge,F02E gated,F02D transport,14,1,113,0
+J04 rotated curved valley,F02E gated,F02D transport,16,18,90,4
+J05 sinusoidal valley,F02E gated,F02D transport,29,31,39,29
+J06 rotated multimodal ridge,F02E gated,F02D transport,17,1,110,0
+J07 unequal Gaussian basins,F02E gated,F02D transport,21,21,66,20
+J08 nonsmooth tilted valley,F02E gated,F02D transport,31,23,62,12
+K01 warped anisotropic bowl,F02E gated,F02D transport,1,0,127,0
+K02 boundary quadratic,F02E gated,F02D transport,7,6,113,2
+K03 separated asymmetric basins,F02E gated,F02D transport,21,41,36,30
+K04 disconnected ridges,F02E gated,F02D transport,3,7,117,1
+K05 spiral ribbon,F02E gated,F02D transport,9,8,110,1
+K06 multi-funnel,F02E gated,F02D transport,18,24,63,23
+K07 terraced saddle valley,F02E gated,F02D transport,7,9,110,2
+K08 rough correlated landscape,F02E gated,F02D transport,15,7,94,12
+K09 permuted K01,F02E gated,F02D transport,2,4,1,121
+L01 oblique elliptical bowl,F02E gated,F02D transport,13,0,115,0
+L02 curved asymmetric canyon,F02E gated,F02D transport,23,19,66,20
+L03 narrow summit beside decoy,F02E gated,F02D transport,16,14,6,92
+L04 rotated rugged funnel,F02E gated,F02D transport,11,7,105,5
+L05 bent nonsmooth valley,F02E gated,F02D transport,32,23,52,21
+L06 clipped edge ridge,F02E gated,F02D transport,4,1,123,0
+L07 discontinuous twin basins,F02E gated,F02D transport,6,3,119,0
+L08 rough anisotropic basin,F02E gated,F02D transport,19,28,19,62
+L09 permuted L01,F02E gated,F02D transport,3,1,0,124
+Needle plus broad decoy,F02E gated,F02D transport,5,6,4,113
+New iid,F02E gated,F02D transport,5,4,3,116
+Noisy quadratic,F02E gated,F02D transport,41,19,58,10
+Periodic grating,F02E gated,F02D transport,6,3,2,117
+Permuted quadratic,F02E gated,F02D transport,2,3,0,123
+Random,F02E gated,F02D transport,8,13,6,101
+Random 1,F02E gated,F02D transport,10,9,2,107
+Random 2,F02E gated,F02D transport,7,12,1,108
+Random 3,F02E gated,F02D transport,4,6,4,114
+Random 4,F02E gated,F02D transport,5,1,2,120
+Rastrigin,F02E gated,F02D transport,24,15,80,9
+Rastrigin shifted,F02E gated,F02D transport,27,16,74,11
+Rippled valley,F02E gated,F02D transport,1,1,126,0
+Rosenbrock,F02E gated,F02D transport,35,28,36,29
+Rosenbrock shifted,F02E gated,F02D transport,30,28,17,53
+Rotated narrow quadratic,F02E gated,F02D transport,1,0,127,0
+Sphere,F02E gated,F02D transport,0,0,128,0
+Sphere shifted,F02E gated,F02D transport,0,0,128,0
+Step bowl,F02E gated,F02D transport,0,0,128,0
+Symmetry,F02E gated,F02D transport,0,0,128,0
+Vertical,F02E gated,F02D transport,0,0,128,0
+Ackley,F02E gated,F02D consensus,0,0,128,0
+Ackley shifted,F02E gated,F02D consensus,0,1,127,0
+Diagonal difference,F02E gated,F02D consensus,0,1,127,0
+Diagonal sum,F02E gated,F02D consensus,0,0,128,0
+Gaussian mixture,F02E gated,F02D consensus,10,23,88,7
+Gaussian mixture shifted,F02E gated,F02D consensus,18,33,25,52
+H01 rotated ill-conditioned,F02E gated,F02D consensus,0,0,128,0
+H02 rotated banana,F02E gated,F02D consensus,43,20,34,31
+H03 rotated Rastrigin,F02E gated,F02D consensus,31,18,41,38
+H04 shifted Ackley,F02E gated,F02D consensus,5,3,120,0
+H05 rotated Griewank,F02E gated,F02D consensus,4,15,107,2
+H06 rotated Levy,F02E gated,F02D consensus,2,1,124,1
+H07 Beale,F02E gated,F02D consensus,9,2,115,2
+H08 Booth,F02E gated,F02D consensus,0,0,128,0
+H09 Schaffer pair,F02E gated,F02D consensus,28,18,19,63
+H10 Branin,F02E gated,F02D consensus,14,15,85,14
+Himmelblau,F02E gated,F02D consensus,14,8,105,1
+Himmelblau shifted,F02E gated,F02D consensus,23,17,75,13
+Horizontal,F02E gated,F02D consensus,0,0,128,0
+J01 rotated quadratic k100,F02E gated,F02D consensus,0,0,128,0
+J02 rotated quadratic k10000,F02E gated,F02D consensus,5,2,121,0
+J03 rotated shallow ridge,F02E gated,F02D consensus,0,1,127,0
+J04 rotated curved valley,F02E gated,F02D consensus,20,17,86,5
+J05 sinusoidal valley,F02E gated,F02D consensus,34,21,34,39
+J06 rotated multimodal ridge,F02E gated,F02D consensus,0,1,127,0
+J07 unequal Gaussian basins,F02E gated,F02D consensus,23,21,64,20
+J08 nonsmooth tilted valley,F02E gated,F02D consensus,42,21,51,14
+K01 warped anisotropic bowl,F02E gated,F02D consensus,0,0,128,0
+K02 boundary quadratic,F02E gated,F02D consensus,12,8,108,0
+K03 separated asymmetric basins,F02E gated,F02D consensus,17,39,40,32
+K04 disconnected ridges,F02E gated,F02D consensus,11,7,109,1
+K05 spiral ribbon,F02E gated,F02D consensus,3,8,116,1
+K06 multi-funnel,F02E gated,F02D consensus,13,19,68,28
+K07 terraced saddle valley,F02E gated,F02D consensus,7,9,110,2
+K08 rough correlated landscape,F02E gated,F02D consensus,33,10,76,9
+K09 permuted K01,F02E gated,F02D consensus,2,4,1,121
+L01 oblique elliptical bowl,F02E gated,F02D consensus,0,0,128,0
+L02 curved asymmetric canyon,F02E gated,F02D consensus,27,24,62,15
+L03 narrow summit beside decoy,F02E gated,F02D consensus,9,30,13,76
+L04 rotated rugged funnel,F02E gated,F02D consensus,15,5,101,7
+L05 bent nonsmooth valley,F02E gated,F02D consensus,43,20,41,24
+L06 clipped edge ridge,F02E gated,F02D consensus,5,1,122,0
+L07 discontinuous twin basins,F02E gated,F02D consensus,6,3,119,0
+L08 rough anisotropic basin,F02E gated,F02D consensus,22,27,16,63
+L09 permuted L01,F02E gated,F02D consensus,3,1,0,124
+Needle plus broad decoy,F02E gated,F02D consensus,5,16,4,103
+New iid,F02E gated,F02D consensus,5,8,3,112
+Noisy quadratic,F02E gated,F02D consensus,15,23,84,6
+Periodic grating,F02E gated,F02D consensus,7,5,1,115
+Permuted quadratic,F02E gated,F02D consensus,2,3,0,123
+Random,F02E gated,F02D consensus,9,15,5,99
+Random 1,F02E gated,F02D consensus,11,5,1,111
+Random 2,F02E gated,F02D consensus,5,5,3,115
+Random 3,F02E gated,F02D consensus,7,4,1,116
+Random 4,F02E gated,F02D consensus,4,5,3,116
+Rastrigin,F02E gated,F02D consensus,30,18,74,6
+Rastrigin shifted,F02E gated,F02D consensus,40,14,61,13
+Rippled valley,F02E gated,F02D consensus,0,1,127,0
+Rosenbrock,F02E gated,F02D consensus,37,24,34,33
+Rosenbrock shifted,F02E gated,F02D consensus,28,19,19,62
+Rotated narrow quadratic,F02E gated,F02D consensus,0,0,128,0
+Sphere,F02E gated,F02D consensus,0,0,128,0
+Sphere shifted,F02E gated,F02D consensus,0,0,128,0
+Step bowl,F02E gated,F02D consensus,0,0,128,0
+Symmetry,F02E gated,F02D consensus,0,0,128,0
+Vertical,F02E gated,F02D consensus,0,0,128,0
+Ackley,F02E gated,F02D hybrid,0,0,128,0
+Ackley shifted,F02E gated,F02D hybrid,1,1,126,0
+Diagonal difference,F02E gated,F02D hybrid,1,1,126,0
+Diagonal sum,F02E gated,F02D hybrid,0,0,128,0
+Gaussian mixture,F02E gated,F02D hybrid,19,17,79,13
+Gaussian mixture shifted,F02E gated,F02D hybrid,17,24,26,61
+H01 rotated ill-conditioned,F02E gated,F02D hybrid,0,0,128,0
+H02 rotated banana,F02E gated,F02D hybrid,28,30,49,21
+H03 rotated Rastrigin,F02E gated,F02D hybrid,26,28,46,28
+H04 shifted Ackley,F02E gated,F02D hybrid,0,3,125,0
+H05 rotated Griewank,F02E gated,F02D hybrid,11,16,100,1
+H06 rotated Levy,F02E gated,F02D hybrid,1,2,125,0
+H07 Beale,F02E gated,F02D hybrid,5,4,119,0
+H08 Booth,F02E gated,F02D hybrid,0,0,128,0
+H09 Schaffer pair,F02E gated,F02D hybrid,25,26,22,55
+H10 Branin,F02E gated,F02D hybrid,15,16,84,13
+Himmelblau,F02E gated,F02D hybrid,12,8,107,1
+Himmelblau shifted,F02E gated,F02D hybrid,19,18,79,12
+Horizontal,F02E gated,F02D hybrid,0,0,128,0
+J01 rotated quadratic k100,F02E gated,F02D hybrid,0,0,128,0
+J02 rotated quadratic k10000,F02E gated,F02D hybrid,4,2,122,0
+J03 rotated shallow ridge,F02E gated,F02D hybrid,0,1,127,0
+J04 rotated curved valley,F02E gated,F02D hybrid,23,17,83,5
+J05 sinusoidal valley,F02E gated,F02D hybrid,36,26,32,34
+J06 rotated multimodal ridge,F02E gated,F02D hybrid,1,1,126,0
+J07 unequal Gaussian basins,F02E gated,F02D hybrid,19,17,68,24
+J08 nonsmooth tilted valley,F02E gated,F02D hybrid,27,21,66,14
+K01 warped anisotropic bowl,F02E gated,F02D hybrid,0,0,128,0
+K02 boundary quadratic,F02E gated,F02D hybrid,11,6,109,2
+K03 separated asymmetric basins,F02E gated,F02D hybrid,14,28,43,43
+K04 disconnected ridges,F02E gated,F02D hybrid,7,6,113,2
+K05 spiral ribbon,F02E gated,F02D hybrid,6,9,113,0
+K06 multi-funnel,F02E gated,F02D hybrid,18,22,63,25
+K07 terraced saddle valley,F02E gated,F02D hybrid,8,7,109,4
+K08 rough correlated landscape,F02E gated,F02D hybrid,19,13,90,6
+K09 permuted K01,F02E gated,F02D hybrid,2,5,1,120
+L01 oblique elliptical bowl,F02E gated,F02D hybrid,0,0,128,0
+L02 curved asymmetric canyon,F02E gated,F02D hybrid,24,27,65,12
+L03 narrow summit beside decoy,F02E gated,F02D hybrid,14,13,8,93
+L04 rotated rugged funnel,F02E gated,F02D hybrid,14,7,102,5
+L05 bent nonsmooth valley,F02E gated,F02D hybrid,31,24,53,20
+L06 clipped edge ridge,F02E gated,F02D hybrid,2,1,125,0
+L07 discontinuous twin basins,F02E gated,F02D hybrid,1,3,124,0
+L08 rough anisotropic basin,F02E gated,F02D hybrid,27,33,11,57
+L09 permuted L01,F02E gated,F02D hybrid,3,5,0,120
+Needle plus broad decoy,F02E gated,F02D hybrid,5,10,4,109
+New iid,F02E gated,F02D hybrid,5,2,3,118
+Noisy quadratic,F02E gated,F02D hybrid,25,20,74,9
+Periodic grating,F02E gated,F02D hybrid,7,4,1,116
+Permuted quadratic,F02E gated,F02D hybrid,2,4,0,122
+Random,F02E gated,F02D hybrid,7,9,7,105
+Random 1,F02E gated,F02D hybrid,9,10,3,106
+Random 2,F02E gated,F02D hybrid,7,5,1,115
+Random 3,F02E gated,F02D hybrid,4,5,4,115
+Random 4,F02E gated,F02D hybrid,5,6,2,115
+Rastrigin,F02E gated,F02D hybrid,33,15,71,9
+Rastrigin shifted,F02E gated,F02D hybrid,25,19,76,8
+Rippled valley,F02E gated,F02D hybrid,0,1,127,0
+Rosenbrock,F02E gated,F02D hybrid,33,34,38,23
+Rosenbrock shifted,F02E gated,F02D hybrid,24,25,23,56
+Rotated narrow quadratic,F02E gated,F02D hybrid,0,0,128,0
+Sphere,F02E gated,F02D hybrid,0,0,128,0
+Sphere shifted,F02E gated,F02D hybrid,0,0,128,0
+Step bowl,F02E gated,F02D hybrid,0,0,128,0
+Symmetry,F02E gated,F02D hybrid,0,0,128,0
+Vertical,F02E gated,F02D hybrid,0,0,128,0
+Ackley,F02E credit,F02C,0,0,128,0
+Ackley shifted,F02E credit,F02C,0,2,126,0
+Diagonal difference,F02E credit,F02C,0,1,127,0
+Diagonal sum,F02E credit,F02C,0,0,128,0
+Gaussian mixture,F02E credit,F02C,10,26,85,7
+Gaussian mixture shifted,F02E credit,F02C,14,29,29,56
+H01 rotated ill-conditioned,F02E credit,F02C,6,0,122,0
+H02 rotated banana,F02E credit,F02C,38,19,35,36
+H03 rotated Rastrigin,F02E credit,F02C,31,21,38,38
+H04 shifted Ackley,F02E credit,F02C,5,5,118,0
+H05 rotated Griewank,F02E credit,F02C,19,14,92,3
+H06 rotated Levy,F02E credit,F02C,3,2,123,0
+H07 Beale,F02E credit,F02C,10,4,113,1
+H08 Booth,F02E credit,F02C,3,0,125,0
+H09 Schaffer pair,F02E credit,F02C,27,17,20,64
+H10 Branin,F02E credit,F02C,15,14,86,13
+Himmelblau,F02E credit,F02C,13,12,101,2
+Himmelblau shifted,F02E credit,F02C,20,18,74,16
+Horizontal,F02E credit,F02C,0,0,128,0
+J01 rotated quadratic k100,F02E credit,F02C,5,0,123,0
+J02 rotated quadratic k10000,F02E credit,F02C,5,6,117,0
+J03 rotated shallow ridge,F02E credit,F02C,29,0,99,0
+J04 rotated curved valley,F02E credit,F02C,20,13,91,4
+J05 sinusoidal valley,F02E credit,F02C,35,22,33,38
+J06 rotated multimodal ridge,F02E credit,F02C,22,1,104,1
+J07 unequal Gaussian basins,F02E credit,F02C,27,19,66,16
+J08 nonsmooth tilted valley,F02E credit,F02C,46,22,48,12
+K01 warped anisotropic bowl,F02E credit,F02C,1,0,127,0
+K02 boundary quadratic,F02E credit,F02C,12,5,111,0
+K03 separated asymmetric basins,F02E credit,F02C,15,37,42,34
+K04 disconnected ridges,F02E credit,F02C,8,10,109,1
+K05 spiral ribbon,F02E credit,F02C,3,9,115,1
+K06 multi-funnel,F02E credit,F02C,14,15,72,27
+K07 terraced saddle valley,F02E credit,F02C,9,15,104,0
+K08 rough correlated landscape,F02E credit,F02C,33,13,73,9
+K09 permuted K01,F02E credit,F02C,2,3,2,121
+L01 oblique elliptical bowl,F02E credit,F02C,10,0,118,0
+L02 curved asymmetric canyon,F02E credit,F02C,25,18,68,17
+L03 narrow summit beside decoy,F02E credit,F02C,11,25,18,74
+L04 rotated rugged funnel,F02E credit,F02C,14,2,104,8
+L05 bent nonsmooth valley,F02E credit,F02C,46,17,39,26
+L06 clipped edge ridge,F02E credit,F02C,5,1,122,0
+L07 discontinuous twin basins,F02E credit,F02C,5,3,120,0
+L08 rough anisotropic basin,F02E credit,F02C,27,26,17,58
+L09 permuted L01,F02E credit,F02C,4,1,0,123
+Needle plus broad decoy,F02E credit,F02C,6,15,5,102
+New iid,F02E credit,F02C,5,7,4,112
+Noisy quadratic,F02E credit,F02C,35,17,65,11
+Periodic grating,F02E credit,F02C,10,4,2,112
+Permuted quadratic,F02E credit,F02C,4,3,0,121
+Random,F02E credit,F02C,6,16,4,102
+Random 1,F02E credit,F02C,10,4,2,112
+Random 2,F02E credit,F02C,7,6,2,113
+Random 3,F02E credit,F02C,7,4,1,116
+Random 4,F02E credit,F02C,4,4,4,116
+Rastrigin,F02E credit,F02C,28,16,76,8
+Rastrigin shifted,F02E credit,F02C,34,15,60,19
+Rippled valley,F02E credit,F02C,4,0,124,0
+Rosenbrock,F02E credit,F02C,33,21,37,37
+Rosenbrock shifted,F02E credit,F02C,32,18,20,58
+Rotated narrow quadratic,F02E credit,F02C,4,0,124,0
+Sphere,F02E credit,F02C,0,0,128,0
+Sphere shifted,F02E credit,F02C,0,0,128,0
+Step bowl,F02E credit,F02C,0,0,128,0
+Symmetry,F02E credit,F02C,0,0,128,0
+Vertical,F02E credit,F02C,0,0,128,0
+Ackley,F02E credit,F02D relay,0,0,128,0
+Ackley shifted,F02E credit,F02D relay,1,2,125,0
+Diagonal difference,F02E credit,F02D relay,0,1,127,0
+Diagonal sum,F02E credit,F02D relay,0,0,128,0
+Gaussian mixture,F02E credit,F02D relay,23,22,72,11
+Gaussian mixture shifted,F02E credit,F02D relay,19,17,24,68
+H01 rotated ill-conditioned,F02E credit,F02D relay,0,0,128,0
+H02 rotated banana,F02E credit,F02D relay,22,31,51,24
+H03 rotated Rastrigin,F02E credit,F02D relay,21,37,48,22
+H04 shifted Ackley,F02E credit,F02D relay,1,5,122,0
+H05 rotated Griewank,F02E credit,F02D relay,22,13,89,4
+H06 rotated Levy,F02E credit,F02D relay,3,2,123,0
+H07 Beale,F02E credit,F02D relay,8,4,115,1
+H08 Booth,F02E credit,F02D relay,1,0,127,0
+H09 Schaffer pair,F02E credit,F02D relay,27,38,20,43
+H10 Branin,F02E credit,F02D relay,27,16,74,11
+Himmelblau,F02E credit,F02D relay,8,14,106,0
+Himmelblau shifted,F02E credit,F02D relay,12,20,82,14
+Horizontal,F02E credit,F02D relay,0,0,128,0
+J01 rotated quadratic k100,F02E credit,F02D relay,1,0,127,0
+J02 rotated quadratic k10000,F02E credit,F02D relay,2,6,120,0
+J03 rotated shallow ridge,F02E credit,F02D relay,0,0,128,0
+J04 rotated curved valley,F02E credit,F02D relay,18,17,93,0
+J05 sinusoidal valley,F02E credit,F02D relay,31,33,37,27
+J06 rotated multimodal ridge,F02E credit,F02D relay,5,2,121,0
+J07 unequal Gaussian basins,F02E credit,F02D relay,27,11,66,24
+J08 nonsmooth tilted valley,F02E credit,F02D relay,15,27,79,7
+K01 warped anisotropic bowl,F02E credit,F02D relay,1,0,127,0
+K02 boundary quadratic,F02E credit,F02D relay,7,5,116,0
+K03 separated asymmetric basins,F02E credit,F02D relay,28,19,29,52
+K04 disconnected ridges,F02E credit,F02D relay,11,9,106,2
+K05 spiral ribbon,F02E credit,F02D relay,3,9,115,1
+K06 multi-funnel,F02E credit,F02D relay,26,20,60,22
+K07 terraced saddle valley,F02E credit,F02D relay,5,15,108,0
+K08 rough correlated landscape,F02E credit,F02D relay,16,16,90,6
+K09 permuted K01,F02E credit,F02D relay,3,0,1,124
+L01 oblique elliptical bowl,F02E credit,F02D relay,2,0,126,0
+L02 curved asymmetric canyon,F02E credit,F02D relay,22,21,71,14
+L03 narrow summit beside decoy,F02E credit,F02D relay,18,10,11,89
+L04 rotated rugged funnel,F02E credit,F02D relay,9,7,109,3
+L05 bent nonsmooth valley,F02E credit,F02D relay,29,25,56,18
+L06 clipped edge ridge,F02E credit,F02D relay,2,1,125,0
+L07 discontinuous twin basins,F02E credit,F02D relay,2,2,123,1
+L08 rough anisotropic basin,F02E credit,F02D relay,30,22,14,62
+L09 permuted L01,F02E credit,F02D relay,4,1,0,123
+Needle plus broad decoy,F02E credit,F02D relay,7,3,4,114
+New iid,F02E credit,F02D relay,6,4,3,115
+Noisy quadratic,F02E credit,F02D relay,27,20,73,8
+Periodic grating,F02E credit,F02D relay,9,13,3,103
+Permuted quadratic,F02E credit,F02D relay,4,6,0,118
+Random,F02E credit,F02D relay,4,12,6,106
+Random 1,F02E credit,F02D relay,11,14,1,102
+Random 2,F02E credit,F02D relay,8,8,1,111
+Random 3,F02E credit,F02D relay,7,2,1,118
+Random 4,F02E credit,F02D relay,4,2,4,118
+Rastrigin,F02E credit,F02D relay,20,21,84,3
+Rastrigin shifted,F02E credit,F02D relay,27,18,67,16
+Rippled valley,F02E credit,F02D relay,2,0,126,0
+Rosenbrock,F02E credit,F02D relay,34,35,36,23
+Rosenbrock shifted,F02E credit,F02D relay,33,36,19,40
+Rotated narrow quadratic,F02E credit,F02D relay,0,0,128,0
+Sphere,F02E credit,F02D relay,0,0,128,0
+Sphere shifted,F02E credit,F02D relay,0,0,128,0
+Step bowl,F02E credit,F02D relay,0,0,128,0
+Symmetry,F02E credit,F02D relay,0,0,128,0
+Vertical,F02E credit,F02D relay,0,0,128,0
+Ackley,F02E credit,F02D transport,0,0,128,0
+Ackley shifted,F02E credit,F02D transport,1,2,125,0
+Diagonal difference,F02E credit,F02D transport,0,1,127,0
+Diagonal sum,F02E credit,F02D transport,0,0,128,0
+Gaussian mixture,F02E credit,F02D transport,14,21,81,12
+Gaussian mixture shifted,F02E credit,F02D transport,10,32,33,53
+H01 rotated ill-conditioned,F02E credit,F02D transport,3,0,125,0
+H02 rotated banana,F02E credit,F02D transport,32,22,41,33
+H03 rotated Rastrigin,F02E credit,F02D transport,26,28,43,31
+H04 shifted Ackley,F02E credit,F02D transport,2,3,121,2
+H05 rotated Griewank,F02E credit,F02D transport,20,14,91,3
+H06 rotated Levy,F02E credit,F02D transport,1,2,125,0
+H07 Beale,F02E credit,F02D transport,9,4,114,1
+H08 Booth,F02E credit,F02D transport,2,0,126,0
+H09 Schaffer pair,F02E credit,F02D transport,24,28,23,53
+H10 Branin,F02E credit,F02D transport,18,20,83,7
+Himmelblau,F02E credit,F02D transport,14,11,100,3
+Himmelblau shifted,F02E credit,F02D transport,14,23,80,11
+Horizontal,F02E credit,F02D transport,0,0,128,0
+J01 rotated quadratic k100,F02E credit,F02D transport,3,0,125,0
+J02 rotated quadratic k10000,F02E credit,F02D transport,8,5,114,1
+J03 rotated shallow ridge,F02E credit,F02D transport,14,0,114,0
+J04 rotated curved valley,F02E credit,F02D transport,17,14,94,3
+J05 sinusoidal valley,F02E credit,F02D transport,29,31,39,29
+J06 rotated multimodal ridge,F02E credit,F02D transport,17,2,109,0
+J07 unequal Gaussian basins,F02E credit,F02D transport,21,15,72,20
+J08 nonsmooth tilted valley,F02E credit,F02D transport,27,18,67,16
+K01 warped anisotropic bowl,F02E credit,F02D transport,1,0,127,0
+K02 boundary quadratic,F02E credit,F02D transport,8,4,115,1
+K03 separated asymmetric basins,F02E credit,F02D transport,16,36,41,35
+K04 disconnected ridges,F02E credit,F02D transport,3,10,114,1
+K05 spiral ribbon,F02E credit,F02D transport,10,10,108,0
+K06 multi-funnel,F02E credit,F02D transport,21,22,65,20
+K07 terraced saddle valley,F02E credit,F02D transport,5,11,108,4
+K08 rough correlated landscape,F02E credit,F02D transport,17,12,89,10
+K09 permuted K01,F02E credit,F02D transport,2,3,2,121
+L01 oblique elliptical bowl,F02E credit,F02D transport,13,0,115,0
+L02 curved asymmetric canyon,F02E credit,F02D transport,25,17,68,18
+L03 narrow summit beside decoy,F02E credit,F02D transport,19,10,10,89
+L04 rotated rugged funnel,F02E credit,F02D transport,10,4,108,6
+L05 bent nonsmooth valley,F02E credit,F02D transport,34,24,51,19
+L06 clipped edge ridge,F02E credit,F02D transport,4,1,123,0
+L07 discontinuous twin basins,F02E credit,F02D transport,6,3,119,0
+L08 rough anisotropic basin,F02E credit,F02D transport,22,25,22,59
+L09 permuted L01,F02E credit,F02D transport,4,1,0,123
+Needle plus broad decoy,F02E credit,F02D transport,7,6,4,111
+New iid,F02E credit,F02D transport,6,4,3,115
+Noisy quadratic,F02E credit,F02D transport,41,18,59,10
+Periodic grating,F02E credit,F02D transport,10,3,2,113
+Permuted quadratic,F02E credit,F02D transport,4,3,0,121
+Random,F02E credit,F02D transport,4,13,6,105
+Random 1,F02E credit,F02D transport,10,9,2,107
+Random 2,F02E credit,F02D transport,7,11,2,108
+Random 3,F02E credit,F02D transport,5,7,3,113
+Random 4,F02E credit,F02D transport,6,1,2,119
+Rastrigin,F02E credit,F02D transport,25,16,79,8
+Rastrigin shifted,F02E credit,F02D transport,24,20,70,14
+Rippled valley,F02E credit,F02D transport,1,0,127,0
+Rosenbrock,F02E credit,F02D transport,31,25,39,33
+Rosenbrock shifted,F02E credit,F02D transport,31,24,21,52
+Rotated narrow quadratic,F02E credit,F02D transport,1,0,127,0
+Sphere,F02E credit,F02D transport,0,0,128,0
+Sphere shifted,F02E credit,F02D transport,0,0,128,0
+Step bowl,F02E credit,F02D transport,0,0,128,0
+Symmetry,F02E credit,F02D transport,0,0,128,0
+Vertical,F02E credit,F02D transport,0,0,128,0
+Ackley,F02E credit,F02D consensus,0,0,128,0
+Ackley shifted,F02E credit,F02D consensus,0,2,126,0
+Diagonal difference,F02E credit,F02D consensus,0,1,127,0
+Diagonal sum,F02E credit,F02D consensus,0,0,128,0
+Gaussian mixture,F02E credit,F02D consensus,10,26,85,7
+Gaussian mixture shifted,F02E credit,F02D consensus,14,29,29,56
+H01 rotated ill-conditioned,F02E credit,F02D consensus,0,0,128,0
+H02 rotated banana,F02E credit,F02D consensus,38,19,35,36
+H03 rotated Rastrigin,F02E credit,F02D consensus,31,21,38,38
+H04 shifted Ackley,F02E credit,F02D consensus,5,5,118,0
+H05 rotated Griewank,F02E credit,F02D consensus,4,15,107,2
+H06 rotated Levy,F02E credit,F02D consensus,3,2,123,0
+H07 Beale,F02E credit,F02D consensus,10,4,113,1
+H08 Booth,F02E credit,F02D consensus,0,0,128,0
+H09 Schaffer pair,F02E credit,F02D consensus,27,17,20,64
+H10 Branin,F02E credit,F02D consensus,15,14,86,13
+Himmelblau,F02E credit,F02D consensus,13,12,101,2
+Himmelblau shifted,F02E credit,F02D consensus,20,18,74,16
+Horizontal,F02E credit,F02D consensus,0,0,128,0
+J01 rotated quadratic k100,F02E credit,F02D consensus,0,0,128,0
+J02 rotated quadratic k10000,F02E credit,F02D consensus,5,6,117,0
+J03 rotated shallow ridge,F02E credit,F02D consensus,0,0,128,0
+J04 rotated curved valley,F02E credit,F02D consensus,21,13,90,4
+J05 sinusoidal valley,F02E credit,F02D consensus,35,22,33,38
+J06 rotated multimodal ridge,F02E credit,F02D consensus,0,2,126,0
+J07 unequal Gaussian basins,F02E credit,F02D consensus,27,19,66,16
+J08 nonsmooth tilted valley,F02E credit,F02D consensus,44,22,50,12
+K01 warped anisotropic bowl,F02E credit,F02D consensus,0,0,128,0
+K02 boundary quadratic,F02E credit,F02D consensus,12,5,111,0
+K03 separated asymmetric basins,F02E credit,F02D consensus,15,37,42,34
+K04 disconnected ridges,F02E credit,F02D consensus,12,11,105,0
+K05 spiral ribbon,F02E credit,F02D consensus,3,9,115,1
+K06 multi-funnel,F02E credit,F02D consensus,14,15,72,27
+K07 terraced saddle valley,F02E credit,F02D consensus,9,15,104,0
+K08 rough correlated landscape,F02E credit,F02D consensus,33,13,73,9
+K09 permuted K01,F02E credit,F02D consensus,2,3,2,121
+L01 oblique elliptical bowl,F02E credit,F02D consensus,0,0,128,0
+L02 curved asymmetric canyon,F02E credit,F02D consensus,25,18,68,17
+L03 narrow summit beside decoy,F02E credit,F02D consensus,11,25,18,74
+L04 rotated rugged funnel,F02E credit,F02D consensus,14,2,104,8
+L05 bent nonsmooth valley,F02E credit,F02D consensus,43,19,42,24
+L06 clipped edge ridge,F02E credit,F02D consensus,5,1,122,0
+L07 discontinuous twin basins,F02E credit,F02D consensus,6,3,119,0
+L08 rough anisotropic basin,F02E credit,F02D consensus,26,25,18,59
+L09 permuted L01,F02E credit,F02D consensus,4,1,0,123
+Needle plus broad decoy,F02E credit,F02D consensus,6,15,5,102
+New iid,F02E credit,F02D consensus,5,7,4,112
+Noisy quadratic,F02E credit,F02D consensus,15,22,85,6
+Periodic grating,F02E credit,F02D consensus,10,4,2,112
+Permuted quadratic,F02E credit,F02D consensus,4,3,0,121
+Random,F02E credit,F02D consensus,6,16,4,102
+Random 1,F02E credit,F02D consensus,10,4,2,112
+Random 2,F02E credit,F02D consensus,7,6,2,113
+Random 3,F02E credit,F02D consensus,7,4,1,116
+Random 4,F02E credit,F02D consensus,4,4,4,116
+Rastrigin,F02E credit,F02D consensus,28,16,76,8
+Rastrigin shifted,F02E credit,F02D consensus,34,15,60,19
+Rippled valley,F02E credit,F02D consensus,0,0,128,0
+Rosenbrock,F02E credit,F02D consensus,33,21,37,37
+Rosenbrock shifted,F02E credit,F02D consensus,32,18,20,58
+Rotated narrow quadratic,F02E credit,F02D consensus,0,0,128,0
+Sphere,F02E credit,F02D consensus,0,0,128,0
+Sphere shifted,F02E credit,F02D consensus,0,0,128,0
+Step bowl,F02E credit,F02D consensus,0,0,128,0
+Symmetry,F02E credit,F02D consensus,0,0,128,0
+Vertical,F02E credit,F02D consensus,0,0,128,0
+Ackley,F02E credit,F02D hybrid,0,0,128,0
+Ackley shifted,F02E credit,F02D hybrid,1,2,125,0
+Diagonal difference,F02E credit,F02D hybrid,1,1,126,0
+Diagonal sum,F02E credit,F02D hybrid,0,0,128,0
+Gaussian mixture,F02E credit,F02D hybrid,18,19,77,14
+Gaussian mixture shifted,F02E credit,F02D hybrid,17,24,26,61
+H01 rotated ill-conditioned,F02E credit,F02D hybrid,0,0,128,0
+H02 rotated banana,F02E credit,F02D hybrid,26,32,47,23
+H03 rotated Rastrigin,F02E credit,F02D hybrid,25,30,44,29
+H04 shifted Ackley,F02E credit,F02D hybrid,0,5,123,0
+H05 rotated Griewank,F02E credit,F02D hybrid,11,16,100,1
+H06 rotated Levy,F02E credit,F02D hybrid,1,2,125,0
+H07 Beale,F02E credit,F02D hybrid,5,5,118,0
+H08 Booth,F02E credit,F02D hybrid,0,0,128,0
+H09 Schaffer pair,F02E credit,F02D hybrid,24,25,23,56
+H10 Branin,F02E credit,F02D hybrid,16,15,85,12
+Himmelblau,F02E credit,F02D hybrid,12,13,102,1
+Himmelblau shifted,F02E credit,F02D hybrid,15,18,79,16
+Horizontal,F02E credit,F02D hybrid,0,0,128,0
+J01 rotated quadratic k100,F02E credit,F02D hybrid,0,0,128,0
+J02 rotated quadratic k10000,F02E credit,F02D hybrid,4,6,118,0
+J03 rotated shallow ridge,F02E credit,F02D hybrid,0,0,128,0
+J04 rotated curved valley,F02E credit,F02D hybrid,24,13,87,4
+J05 sinusoidal valley,F02E credit,F02D hybrid,32,22,36,38
+J06 rotated multimodal ridge,F02E credit,F02D hybrid,1,2,125,0
+J07 unequal Gaussian basins,F02E credit,F02D hybrid,22,14,71,21
+J08 nonsmooth tilted valley,F02E credit,F02D hybrid,28,21,66,13
+K01 warped anisotropic bowl,F02E credit,F02D hybrid,0,0,128,0
+K02 boundary quadratic,F02E credit,F02D hybrid,11,3,112,2
+K03 separated asymmetric basins,F02E credit,F02D hybrid,18,32,39,39
+K04 disconnected ridges,F02E credit,F02D hybrid,7,9,110,2
+K05 spiral ribbon,F02E credit,F02D hybrid,6,10,112,0
+K06 multi-funnel,F02E credit,F02D hybrid,20,19,66,23
+K07 terraced saddle valley,F02E credit,F02D hybrid,7,10,106,5
+K08 rough correlated landscape,F02E credit,F02D hybrid,18,15,88,7
+K09 permuted K01,F02E credit,F02D hybrid,3,5,1,119
+L01 oblique elliptical bowl,F02E credit,F02D hybrid,0,0,128,0
+L02 curved asymmetric canyon,F02E credit,F02D hybrid,24,23,69,12
+L03 narrow summit beside decoy,F02E credit,F02D hybrid,18,10,11,89
+L04 rotated rugged funnel,F02E credit,F02D hybrid,14,5,104,5
+L05 bent nonsmooth valley,F02E credit,F02D hybrid,35,27,50,16
+L06 clipped edge ridge,F02E credit,F02D hybrid,2,1,125,0
+L07 discontinuous twin basins,F02E credit,F02D hybrid,1,3,124,0
+L08 rough anisotropic basin,F02E credit,F02D hybrid,28,28,16,56
+L09 permuted L01,F02E credit,F02D hybrid,4,5,0,119
+Needle plus broad decoy,F02E credit,F02D hybrid,6,9,5,108
+New iid,F02E credit,F02D hybrid,6,2,3,117
+Noisy quadratic,F02E credit,F02D hybrid,26,20,74,8
+Periodic grating,F02E credit,F02D hybrid,10,3,2,113
+Permuted quadratic,F02E credit,F02D hybrid,3,3,1,121
+Random,F02E credit,F02D hybrid,4,10,6,108
+Random 1,F02E credit,F02D hybrid,10,11,2,105
+Random 2,F02E credit,F02D hybrid,8,5,1,114
+Random 3,F02E credit,F02D hybrid,5,6,3,114
+Random 4,F02E credit,F02D hybrid,5,5,3,115
+Rastrigin,F02E credit,F02D hybrid,27,9,77,15
+Rastrigin shifted,F02E credit,F02D hybrid,18,19,76,15
+Rippled valley,F02E credit,F02D hybrid,0,0,128,0
+Rosenbrock,F02E credit,F02D hybrid,31,33,39,25
+Rosenbrock shifted,F02E credit,F02D hybrid,26,22,26,54
+Rotated narrow quadratic,F02E credit,F02D hybrid,0,0,128,0
+Sphere,F02E credit,F02D hybrid,0,0,128,0
+Sphere shifted,F02E credit,F02D hybrid,0,0,128,0
+Step bowl,F02E credit,F02D hybrid,0,0,128,0
+Symmetry,F02E credit,F02D hybrid,0,0,128,0
+Vertical,F02E credit,F02D hybrid,0,0,128,0

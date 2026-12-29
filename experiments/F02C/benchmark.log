@@ -1,0 +1,21 @@
+40/780 jobs, 4.1s
+80/780 jobs, 7.6s
+120/780 jobs, 11.1s
+160/780 jobs, 13.5s
+200/780 jobs, 16.5s
+240/780 jobs, 19.8s
+280/780 jobs, 22.9s
+320/780 jobs, 26.1s
+360/780 jobs, 28.9s
+400/780 jobs, 31.6s
+440/780 jobs, 34.8s
+480/780 jobs, 38.5s
+520/780 jobs, 41.1s
+560/780 jobs, 44.2s
+600/780 jobs, 46.4s
+640/780 jobs, 49.2s
+680/780 jobs, 51.4s
+720/780 jobs, 53.8s
+760/780 jobs, 56.2s
+780/780 jobs, 62.0s
+All 6144 baseline/optimized complete 500-query trajectories, archived checkpoints, and scaling paths verified; spatial-only subset also exact.

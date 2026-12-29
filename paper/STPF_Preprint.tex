@@ -1,0 +1,366 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[margin=24mm]{geometry}
+\usepackage[OT1]{fontenc}
+\usepackage{amsmath,amssymb,amsthm,booktabs,graphicx,array,tabularx,microtype}
+\usepackage[font=small,labelfont=bf]{caption}
+\usepackage{xcolor,hyperref}
+\renewcommand{\floatpagefraction}{.8}
+\hypersetup{colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue!55!black,pdftitle={Slope-Triggered Probe Fireworks for Discrete Black-Box Optimization},pdfauthor={Michael Audric}}
+\newtheorem{proposition}{Proposition}
+\IfFileExists{placeins.sty}{\usepackage{placeins}}{\newcommand{\FloatBarrier}{\clearpage}}
+\newcommand{\D}{\mathcal{D}}
+\newcommand{\V}{\mathcal{V}}
+\newcommand{\norm}[1]{\lVert#1\rVert_2}
+\newcommand{\argmax}{\mathop{\rm arg\,max}}
+\title{\vspace{-1.4em}\bfseries Slope-Triggered Probe Fireworks:\\A Gradient-Adaptive Branching Strategy\\for Discrete Black-Box Optimization}
+\author{Michael Audric}
+\date{December 2026}
+\begin{document}
+
+\renewcommand{\labelitemi}{\(\bullet\)}
+\maketitle
+\begin{abstract}
+We propose Slope-Triggered Probe Fireworks (STPF), an event-driven derivative-free optimizer whose steep observed secants trigger momentum and locally estimated ascent branches, while directional peak certificates trigger multi-directional bursts. We investigate five successive extensions: adaptive explosion radii, guarded quadratic direction models, exact spatial indexing, global information sharing and adaptive allocation of sharing operators. Experiments use deterministic two-dimensional lattices, 66 landscapes in total (51 structured, six stress and nine random/permuted controls), 128 stochastic trials per policy and landscape, and nested checkpoints up to 500 distinct objective evaluations. The original F01 policy attains 72.97\% exact-optimum hits on 27 structured landscapes; adaptive radius and curvature improve this to 79.77\% on those same instances. Exact indexing preserves all 6,144 paired 500-query trajectories and yields a 1.331-fold CPU speedup at 50,000 queries on six larger-grid pairs. On 51 structured landscapes, the final credit-adaptive sharing policy achieves 81.36\% exact hits, compared with 81.20\% for fixed Relay, 77.76\% for F02C, 77.14\% for CMA-ES-grid and 72.15\% for differential evolution. Relative to Relay the aggregate gain is only 0.15 percentage points; on eight prospective structured instances it is 2.54 points, while CMA-ES-grid remains ahead. The results support the investigation of event-driven local and cross-region coordination, but neither uniform dominance nor a general convergence-rate improvement is established. The fixed grid adaptations, retrospective development choices, normalized-regret trade-offs and small prospective suites delimit the conclusions.
+\end{abstract}
+\noindent\textbf{Keywords:} derivative-free optimization; fireworks algorithm; black-box optimization; directional search; adaptive branching.
+
+\section{Introduction}
+Black-box optimization seeks an extremum of an objective function accessible only through evaluations. When evaluations are expensive, a search policy must identify promising points using limited observations. An observed steep improvement can motivate continued travel, yet the direction of the last displacement need not coincide with the locally most promising ascent direction. A directional turning point can indicate a ridge or basin boundary even when other directions offer improvement.
+
+This study investigates a probe-based mechanism that explicitly represents these two events. Slope-Triggered Probe Fireworks (STPF) preserves a trajectory at a steep-slope event and, when a local model supports it, queues a second trajectory in the estimated direction of greatest ascent. At an observed directional peak, it emits a fan of local and coarser sparks. Its search frontier contains persistent tasks rather than a fixed-size population of firework parents.
+
+The contributions are (i) an event-driven policy coupling secant-triggered trajectory branching with peak-triggered multi-directional spawning; (ii) a finite-domain implementation with explicit query accounting, duplicate elimination, and observable directional peak certificates; and (iii) a budget-matched sequential study of adaptive radii, local curvature, exact spatial indexing, bounded cross-region sharing and online operator allocation, with component ablations and newly specified test suites. We do not claim that directional information or explosive sampling is new in isolation, nor that STPF is superior to existing optimizers in general.
+
+\section{Related work}
+The original Fireworks Algorithm (FWA) of Tan and Zhu \cite{tan2010} allocates spark numbers and explosion amplitudes according to population fitness, generates displaced and Gaussian-modified sparks, and retains the best solution alongside other diversity-selected parents. Li, Zheng, and Tan \cite{li2017} introduced guiding sparks that use information acquired by explosion sparks to form a promising direction. Consequently, using objective information to guide a spark is not itself novel. The distinction investigated here is the combination of persistent line trajectories, event-triggered branching at steep secants, and an explosion triggered by an observed directional bracket instead of a prescribed population generation.
+
+Derivative-free direct search also uses polling directions and step control, with substantial theoretical foundations \cite{kolda2003}. STPF shares directional sampling and refinement but adds a persistent frontier and a fitted-ascent branch. Particle swarm optimization (PSO) uses velocity and personal/global information \cite{kennedy1995}; differential evolution (DE) uses population differences to generate trial solutions \cite{storn1997}. Covariance matrix adaptation evolution strategy (CMA-ES) learns correlated sampling distributions using selected steps and evolution paths \cite{hansen2001,hansen2016}. These methods motivate comparison with population-based and direction-informed search. The present literature review identifies relevant precedents; it is not an exhaustive novelty search.
+
+\section{Problem formulation}
+Let $\D=\{0,\ldots,W-1\}^2$ with $W=100$. A deterministic oracle reveals loss $\ell(x)\in\mathbb{R}$ only when queried at $x\in\D$. We minimize $\ell$ and use fitness $f(x)=-\ell(x)$ internally, so that ascent indicates improvement. Given budget $B\leq|\D|$, a policy chooses the next point using only its history $H_t=\{(x_i,f(x_i)):1\leq i\leq t\}$ and internal randomness. The incumbent loss is
+\begin{equation}
+L_t=\min_{1\leq i\leq t}\ell(x_i).
+\end{equation}
+Grid minima, ranges and target thresholds are computed offline only for scoring.
+
+\section{F01: Slope-triggered probe fireworks}
+\subsection{Probe representation and initialization}
+A task contains an observed origin $o$, a candidate $z=o+hd$, direction $d$, integer step $h\geq1$, a fork-eligibility flag and a task type. Directions belong to
+\begin{equation}
+\mathcal{U}=\{(1,0),(1,1),(0,1),(-1,1),(-1,0),(-1,-1),(0,-1),(1,-1)\}.
+\end{equation}
+The policy retains the visited set $\V_t$ and a set of queued candidates. Out-of-domain, previously evaluated and duplicate queued candidates are rejected. Normal frontier priority is the observed origin fitness; ties are broken by insertion order. Fork proposals enter an urgent FIFO queue.
+
+Initialization samples one point uniformly in each cell of a $4\times4$ integer partition (or a subset when the budget is below 16), then launches a fan from the incumbent at initial step 8. Infeasible steps are halved until admissible or discarded. This initial fan is not a certified peak.
+
+\subsection{Secant-triggered branching}
+When a ray pays for $z$ from origin $o$, its secant is
+\begin{equation}
+s(o,z)=\frac{f(z)-f(o)}{\norm{z-o}}.
+\end{equation}
+The initial slope scale $a_0$ is the median absolute secant over unordered initial sample pairs (zero if unavailable). An eligible ray triggers a fork when
+\begin{equation}
+|s|>0,\qquad |s|\geq \gamma a_t,\qquad \gamma=1.5.
+\label{eq:threshold}
+\end{equation}
+After the decision, update $a_{t+1}=0.9a_t+0.1|s|$. The update applies to paid ray tasks, not global samples. Both steep rises and steep descents may trigger. A non-forking improving ray continues in its original direction.
+
+At the fork, the momentum candidate is $z+hd$. The optional second candidate is $z+hd^\star$, where $d^\star$ is the estimated steepest feasible ascent direction. Both admissible proposals enter the urgent queue. Momentum can continue even on a steep descent; the second probe explicitly attempts an uphill direction, not merely the reverse direction. Fork children are initially ineligible to fork within their continuation lineage; new refinement or spark tasks restore eligibility.
+
+\subsection{Local linear model}
+Let $\mathcal N_t(z)$ contain up to 12 nearest distinct observed points within radius $\max(3h,4)$ of $z$, excluding $z$ itself. For $u_i=x_i-z$, fit the weighted model
+\begin{equation}
+\widehat g(z)=\arg\min_{g\in\mathbb R^2}
+\sum_{x_i\in\mathcal N_t(z)}
+\frac{[f(x_i)-f(z)-g^\top u_i]^2}{\norm{u_i}^2}
++\lambda\norm{g}^2.
+\label{eq:fit}
+\end{equation}
+Set $A=\sum_i u_i u_i^\top/\norm{u_i}^2$ and $\lambda=0.05\,\mathrm{tr}(A)$. If fewer than two samples are available or $\det A\leq10^{-8}[\mathrm{tr}(A)]^2$, no fitted branch is produced. Otherwise,
+\begin{equation}
+\widehat g(z)=(A+\lambda I)^{-1}
+\sum_i\frac{u_i[f(x_i)-f(z)]}{\norm{u_i}^2}.
+\end{equation}
+The estimated steepest direction among feasible compass directions is
+\begin{equation}
+d^\star\in\argmax_{\substack{d'\in\mathcal U\\z+hd'\in\D}}
+\frac{\widehat g(z)^\top d'}{\norm{d'}}.
+\label{eq:direction}
+\end{equation}
+The additional candidate is queued only if its predicted directional gain is positive and the point is unvisited and not already pending. Coincident momentum and uphill proposals are merged. This model estimates the gradient using observed data rather than access to an analytic derivative.
+
+\subsection{Directional peak and explosion}
+Following a non-improving ray, an observed bracket at $o$ and step $h$ requires that both $o-hd$ and $o+hd$ have been evaluated and satisfy
+\begin{equation}
+f(o-hd)\leq f(o),\qquad f(o+hd)\leq f(o).
+\label{eq:peak}
+\end{equation}
+If $h>1$, queue a half-step refinement, in both directions if the bracket exists. At $h=1$, a certified bracket triggers a fan once per origin: up to eight unit sparks (all compass directions) and four coarser step-4 sparks from a random subset of directions. Coarse boundary steps may be halved; duplicates are removed. If the opposite unit neighbor is unknown, a confirmation probe may be queued. This is distinct from the steep-slope uphill proposal. A successful ray at a boundary halves a coarse step or attempts orthogonal unit directions.
+
+A bracket certifies weak directional maximality at a specified scale, not global maximality or even maximality over all directions. A fan therefore provides a mechanism to turn away from a one-dimensional peak.
+
+\subsection{Illustrative three-dimensional probe progression}
+Figure~\ref{fig:f01_progression} illustrates the two distinct branching events on
+the synthetic fitness hill $f(x,y)=\exp(-((x-2)^2+(y-3)^2)/6.5)$, using lattice
+coordinates relative to an arbitrary origin. Suppose a unit ray moves east from
+$o=(0,0)$ to $z=(1,0)$ with current slope scale $a_t=0.05$.
+Its observed secant is $s(o,z)\approx0.0794>1.5a_t=0.075$.
+The six prior samples shown in panel (a), including the incoming ray, give the
+regularized fit $\widehat g(z)\approx(0.0526,0.1270)$, so the estimated best
+compass direction is north. The fork proposes the eastward momentum candidate
+$M=(2,0)$ and the distinct uphill candidate $A=(1,1)$. As the ascent ray proceeds,
+the non-improving query $q=(1,4)$ confirms a unit directional bracket at $p=(1,3)$:
+$f(1,2)=f(1,4)\approx0.7351<f(p)\approx0.8574$. The ensuing fan can explore
+towards the higher point $(2,3)$, illustrating why a directional peak need
+not be a two-dimensional maximum.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/f01_probe_progression.pdf}
+\caption{Worked illustration of F01 on a synthetic fitness hill.
+(a) An evaluated secant exceeds the slope threshold.
+(b) One branch preserves momentum (M); the other selects the fitted ascent direction (A).
+(c) After observing a directional bracket at p, the burst proposes unvisited
+neighboring points. Filled markers represent evaluated locations; open markers
+represent queued proposals. The red cross is the non-improving query q.
+Other frontier tasks and coarse sparks are omitted for clarity. The continuous
+surface is shown for explanation, not supplied to the optimizer; this is a
+conditional worked example rather than a recorded benchmark trace.}
+\label{fig:f01_progression}
+\end{figure}
+
+\subsection{Scheduling and global exploration}
+Urgent tasks are consumed before normal tasks. When no urgent task is active, the policy samples a uniform unseen global point with probability $0.15$, or processes the best admissible normal task otherwise. An empty frontier also invokes global sampling. Global samples launch a random ray, or a full initial-step fan upon improving the incumbent.
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/probe_trace.png}
+\caption{Actual STPF trace on Ackley for the fixed illustrative seed 103000. Cyan arrows: momentum; orange: fitted ascent; yellow stars: directional-peak bursts; magenta crosses: incumbents. The fitness background is visualized offline and is unavailable to the search policy.}
+\label{fig:trace}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Schematic STPF procedure. All objective evaluations are counted; queue operations are not.}
+\label{tab:algorithm}
+\small
+\begin{tabularx}{\linewidth}{@{}rX@{}}
+\toprule
+1 & Initialize stratified history, slope scale and incumbent launch.\\
+2 & While the evaluation budget remains, select an urgent task, global sample or normal frontier task.\\
+3 & If global: evaluate an unseen point and launch a ray (or fan on improvement).\\
+4 & If ray: evaluate its candidate, compute the secant, and update the incumbent and scale.\\
+5 & If eligible steep event: enqueue momentum and feasible positive fitted ascent. Otherwise, continue an improving ray.\\
+6 & If non-improvement: check the observed bracket, refine or emit a peak fan. Handle boundaries separately.\\
+7 & Reject infeasible, repeated and pending duplicate candidates; return the best observed point at budget exhaustion.\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\subsection{Elementary guarantees and cost}
+\begin{proposition}
+For a finite-valued deterministic objective and $1\leq B\leq|\D|$, STPF evaluates exactly $B$ distinct points almost surely, and its incumbent loss is nonincreasing.
+\end{proposition}
+\begin{proof}
+A paid operation requires an unseen point and adds it to the visited set. Stale tasks are skipped without paying an evaluation. If no admissible task remains while $|\V|<B$, the unseen set is nonempty; a uniform draw with rejection yields an unseen point almost surely. Thus each paid operation increases $|\V|$ by one until the budget is exhausted. The incumbent is updated by the minimum of its previous value and the new loss.
+\end{proof}
+At $B=|\D|$ the optimum is found by exhaustive coverage. This is not an early-convergence guarantee. In two dimensions the implementation stores a dense $O(W^2)$ cache, $O(B)$ historical points and $O(B)$ frontier tasks; each event creates at most a constant number of tasks. Straightforward history scans for local-model fitting contribute at most $O(B^2)$ cumulative work, and priority-queue operations at most $O(B\log B)$, excluding objective evaluations and uniform rejection overhead. The present study does not claim wall-clock superiority.
+
+\section{F01 experimental protocol}
+\subsection{Instances}
+All objectives are evaluated on a $100\times100$ lattice and rounded to 12 decimal places. The 30 development landscapes comprise 17 structured landscapes (11 original and six toroidally shifted), six stress landscapes and seven independent-random or permuted controls. One stress instance, Step Bowl, has 965 tied minima; we report the remaining five unique-optimum stress instances as a separate suite.
+
+Ten additional instances were defined before the extension comparison, preserving STPF hyperparameters. They include rotated ill-conditioned quadratic, banana, Rastrigin, Ackley, Griewank, Levy, Beale, Booth, Schaffer-like and Branin objectives. Rotations and shifts introduce non-axis-aligned and off-center structure (Appendix A). These are newly specified two-dimensional test instances, not official CEC or BBOB benchmarks. They are distinct from the development suite but are not an independently sampled distribution of problems.
+
+\subsection{Budgets and metrics}
+Each of the 11 stochastic methods or variants has 128 seeded trials per landscape, with 500 unique objective evaluations and nested checkpoints at 25, 50, 100, 200 and 500. Exact random search is evaluated analytically as the twelfth method, yielding 56,320 stochastic runs and 28,160,000 paid calls across archived and new experiments. Initialization schemes differ between algorithms. All thresholds and true grid optima are used only offline. Comparator configurations are fixed and untuned.
+
+For $N=|\D|$ and $K$ target points, uniform random sampling without replacement has hit probability
+\begin{equation}
+p_{\mathrm{rand}}(B,K)=1-\frac{\binom{N-K}{B}}{\binom{N}{B}},
+\label{eq:rand}
+\end{equation}
+with the numerator zero if $B>N-K$. This also applies in expectation to any unique-query policy under a uniformly permuted assignment of ranks: conditional on the observed history and no target hit, unseen labels remain uniformly distributed.
+
+We score the exact optimum (ties included), the top target (loss no greater than the 100th ordered grid loss, including ties), and normalized mean regret
+\begin{equation}
+\overline r_B=\frac{1}{128}\sum_{j=1}^{128}
+\frac{L_B^{(j)}-\ell_{\min}}{\ell_{\max}-\ell_{\min}}.
+\end{equation}
+Suite summaries are equal-weight averages across landscapes. Descriptive bootstrap intervals resample observed landscapes with replacement (10,000 replicates) while conditioning on their trial means. They describe sensitivity to the composition of these suites, not universal significance.
+
+\subsection{Comparator implementations}
+All implementations enforce equal distinct-query budgets. Failed proposal generation involves no oracle call. The previous F01 experiment supplies the measured STPF, ablation, hill climbing, adaptive directional, DE and PSO results on the development instances; these methods are evaluated fresh on the additional instances.
+\begin{itemize}
+\item \textbf{Directional and population baselines.} Hill climbing and adaptive directional search use multiscale directional polling with restarts; the latter adjusts its global exploration control using observed rank correlation. DE is an asynchronous DE/rand/1/bin-style adaptation ($F=0.8$, $CR=0.9$), and PSO uses inertia 0.729 and cognitive/social coefficients 1.49445. Both use 16 members, rounded/clipped proposals and uniform unseen duplicate repair.
+\item \textbf{FWA-grid.} A lattice adaptation of the original equations in \cite{tan2010}, not a replication of its continuous 30-dimensional experiments. Five parents generate a nominal 50 sparks, with fractional spark-count limits $[0.04,0.8]$, five Gaussian sparks and scaled maximum amplitude 19.8. With parent loss $\ell_i$, worst $\ell_w$ and best $\ell_b$, the rounded/clipped count and amplitude are obtained from
+\begin{equation}
+s_i=50\frac{\ell_w-\ell_i+\epsilon}{\sum_j(\ell_w-\ell_j+\epsilon)},\quad
+A_i=19.8\frac{\ell_i-\ell_b+\epsilon}{\sum_j(\ell_j-\ell_b+\epsilon)},
+\end{equation}
+where $\epsilon=10^{-14}$. The count is clamped to $[2,40]$. An ordinary spark displaces one or both selected coordinates by a shared uniform scalar in $[-A_i,A_i]$. Gaussian sparks multiply centered coordinates by a normal coefficient of mean and standard deviation one. Out-of-range coordinates are wrapped, then rounded onto the lattice. Duplicate proposals receive up to six resamples from the same operator, then uniform unseen repair. The elite survives, and four other parents are sampled without replacement using summed pairwise Euclidean distances among the candidate pool. Ordinary-spark order is randomized; generations terminate at the budget.
+\item \textbf{FWA-grid-floor.} Same policy with an amplitude floor of two lattice units, to reduce zero-amplitude degeneracy.
+\item \textbf{FWA-grid-guide.} The floor variant additionally creates at most one guide per parent from the difference between centroids of its best and worst 20\% ordinary sparks. This is a simplified guiding-spark-inspired comparator, not the complete GFWA of \cite{li2017}. Duplicate guides are repaired uniformly.
+\item \textbf{CMA-ES-grid.} Positive-weight rank-$\mu$ full covariance adaptation with cumulative step-size control using the formulation in \cite{hansen2016}. We use $\lambda=6$, $\mu=3$, logarithmic recombination weights, standard positive-weight coefficients, initial $\sigma=25$, and $\sigma\in[0.5,100]$. Rounded and clipped samples are resampled up to eight times on duplicates, then repaired uniformly; selected actual lattice coordinates drive the adaptation. There is no active negative covariance or restart. This is not the official continuous CMA-ES implementation.
+\item \textbf{STPF component ablations.} No fork disables both special momentum and fitted ascent. Single spark replaces a multi-spark peak fan with at most one randomly selected feasible unit child; initial and global launches are unchanged. These ablations isolate component bundles rather than the fitted gradient alone.
+\end{itemize}
+All configurations, including seeds and duplicate handling, are specified in the accompanying implementation. The FWA and CMA-ES adaptations make the comparison feasible on the common lattice but alter their native continuous dynamics.
+
+\section{F01 results}
+\subsection{Prior structured landscapes}
+Table~\ref{tab:prior} gives results for the 17 structured instances used during development. At budget 500, STPF attains 77.53\% exact grid optimum hits, compared with 76.98\% for CMA-ES-grid, 74.95\% for DE and 68.43\% for hill climbing. Its range-normalized mean regret is 0.00320, below those of the listed competitors on this suite. At budget 100, the ranking differs: hill climbing reaches 61.08\% exact hits, versus 39.80\% for STPF. The advantage is therefore budget-dependent.
+
+The full STPF exceeds the amplitude-floor FWA variant by 18.01 percentage points at 500 evaluations; the landscape-bootstrap interval for this difference is [9.24, 27.67] points. Its 0.55-point advantage over CMA-ES-grid has a much wider interval of [$-11.35$, 12.32], and the 2.57-point advantage over DE has interval [$-7.91$, 13.33]. These latter differences do not establish robust superiority. Indeed, STPF wins on only five prior instances against CMA-ES-grid, ties two and loses ten; large gains on certain instances influence the macro-average.
+
+\begin{table}[!htbp]
+\centering
+\caption{Macro-average hit rates (\%) and normalized mean regret (NMR), 17 prior structured landscapes. Top target includes threshold ties. All stochastic rows use 128 runs per landscape.}
+\label{tab:prior}
+\small\setlength{\tabcolsep}{3.1pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{5}{c}{Exact optimum (\%)}&\multicolumn{2}{c}{Top (\%)}&NMR\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+Method&25&50&100&200&500&100&500&500\\
+\midrule
+\input{table_prior.tex}
+\end{tabular}
+\end{table}
+
+\subsection{Additional landscapes}
+Table~\ref{tab:new} evaluates the unchanged policy on ten additional landscapes. At budget 500, CMA-ES-grid leads at 78.20\%, followed by DE (68.13\%) and STPF (65.23\%). STPF nevertheless exceeds both FWA-grid-floor (43.98\%) and FWA-grid-guide (40.63\%). Against FWA-grid-floor the descriptive interval for the 21.25-point difference is [8.12, 35.39]. Against CMA-ES-grid the difference is $-12.97$ points, with interval [$-28.67$, 0.47]. The results expose a meaningful weakness on anisotropic and curved landscapes, rather than implying a universal ranking.
+
+For example, on the additional rotated ill-conditioned quadratic, STPF reaches 35.9\% versus 97.7\% for both DE and CMA-ES-grid. Conversely, on rotated Rastrigin STPF reaches 39.8\% versus 33.6\% for CMA-ES-grid and 18.0\% for DE. Per-instance rates in Table~\ref{tab:cases} illustrate that the optimizer's success depends on landscape geometry and multimodality.
+
+\begin{table}[!htbp]
+\centering
+\caption{Macro-average hit rates and NMR on ten additional landscapes, with STPF parameters fixed.}
+\label{tab:new}
+\small\setlength{\tabcolsep}{3.1pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{5}{c}{Exact optimum (\%)}&\multicolumn{2}{c}{Top (\%)}&NMR\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+Method&25&50&100&200&500&100&500&500\\
+\midrule
+\input{table_new.tex}
+\end{tabular}
+\end{table}
+
+\begin{figure}[!htbp]
+\centering
+\includegraphics[width=\linewidth]{figures/hit_curves.pdf}
+\caption{Exact-optimum hit rate across evaluation checkpoints. Prior structured and additional suites are shown separately. Lines connect measured checkpoint values.}
+\label{fig:curves}
+\end{figure}
+
+\begin{table}[!htbp]
+\centering
+\caption{Per-landscape exact-optimum hit probability (\%) at budget 500 on the additional suite. HC: hill climbing; FWA-F: FWA-grid-floor; FWA-G: FWA-grid-guide; CMA: CMA-ES-grid.}
+\label{tab:cases}
+\small
+\begin{tabular}{@{}lrrrrrr@{}}
+\toprule
+Instance&STPF&DE&HC&FWA-F&FWA-G&CMA\\
+\midrule
+\input{table_cases.tex}
+\end{tabular}
+\end{table}
+
+\subsection{Ablation and probe behavior}
+The component evidence is consistent across the two structured suites at budget 500. On prior structured landscapes, the exact-hit rate is 77.53\% for full STPF, 73.76\% without steep-slope forks, and 65.44\% with single-spark peaks. The corresponding rates on additional landscapes are 65.23\%, 57.89\% and 48.05\%. The full versus single-spark differences are 12.09 and 17.19 points, with descriptive landscape intervals [7.26, 16.96] and [6.25, 29.38]. At small budgets, some ablations attain better top-target rates; the benefit of a full burst is primarily evident in the harder exact-hit metric.
+
+The prior structured suite averages 58.01 steep events, 10.74 distinct fitted-uphill proposals, 26.54 directional bracket detections and 15.94 distinct peak fans per 500-query STPF trial. Not all scheduled proposals are evaluated before budget exhaustion. These data demonstrate that the mechanism operates in practice while also showing that two distinct children are not always identifiable or admissible.
+
+\subsection{Stress and unstructured controls}
+On the five unique-optimum stress instances, STPF reaches 44.53\% exact-optimum hits at budget 500, behind CMA-ES-grid (55.16\%) and DE (49.38\%), but ahead of FWA-grid-floor (31.41\%) and FWA-grid-guide (29.84\%). Its normalized mean regret is 0.03366, compared with 0.04269 for CMA-ES-grid and 0.04131 for DE. The lower regret despite a lower exact-hit rate indicates a different quality-versus-exactness trade-off.
+
+On the seven random/permuted controls, STPF averages 5.69\% exact hits at 500 evaluations versus the analytic random value of 5.00\%. Finite-sample differences in these controls are not evidence of a useful underlying structure. Results on all stress instances, including the tied Step Bowl, are supplied in the supplementary data.
+
+\subsection{Lattice adaptation and duplicate repairs}
+Discrete repair is particularly consequential for fireworks baselines: over all 40 instances, the average number of global fallback repairs per 500-query run is 269.73 for FWA-grid, 200.88 for FWA-grid-floor, 185.10 for FWA-grid-guide, and 17.95 for CMA-ES-grid. The original FWA amplitude allocation assigns a very small radius to good parents, producing repeated rounded proposals. The floor helps but does not eliminate this drawback. STPF explicitly constructs unseen lattice points instead. Therefore the above results quantify concrete grid-adapted policies with equal distinct-query budgets; they should not be interpreted as a demonstration of dominance over the original continuous methods or modern reference FWA implementations.
+
+
+\FloatBarrier
+\input{sections/f02a}
+\input{sections/f02b}
+\input{sections/f02c}
+\input{sections/f02d}
+\input{sections/f02e}
+\input{sections/synthesis}
+
+\section{Discussion and limitations}
+The experiments indicate complementary roles for direction and information at different spatial scales. A steep slope supports trajectory branching, a directional peak supports local exploration, and the expanding coarse radius addresses concentrations of repeated peak events without repeated evaluations. Local curvature helps resolve oblique directions that a compass cannot represent; globally distributed archives permit proposals beyond a single probe's neighborhood. Adaptive operator allocation improves the prospective exact-hit mean over fixed Relay, but the combined mean changes very little and mean normalized regret does not improve over all fixed alternatives. In particular, aggressive concentration towards elite regions can harm discovery of an isolated narrow basin. Immediate utility is imperfect credit for eventual discovery, and retained uniform exploration is still essential.
+
+The present claims are restricted to a deterministic two-dimensional integer lattice. The exhaustive lattice proposal disks, dense index and global quadratic design will not scale straightforwardly to continuous or high-dimensional search. Sparse polling, learned subspaces, stochastic/noisy observations and sparse data structures are open extensions. The finite-grid coverage proposition is independent of model quality or adaptive arm selection; it does not establish an improved convergence rate. In a uniformly permuted landscape, observed values do not inform unseen locations, so no structure-based mechanism can systematically beat the exact random target probability in expectation.
+
+The study sequentially selected radius adaptation, the full local quadratic policy and later sharing variants based on earlier results. Retrospective improvements and comparisons with selected winners are consequently susceptible to selection bias. Each new prospective suite was specified before that stage's run, but suites were deliberately chosen in response to earlier failure modes, not drawn as an independent random population. The eight-case prospective intervals are descriptive; use of 128 seeds does not increase the number of independent landscape types. No multiplicity adjustment across methods, metrics or stages was made. A separate untouched benchmark collection, independently specified tuning splits and replication are necessary.
+
+The external policies are fixed, untuned grid adaptations rather than official continuous CMA-ES, DE or contemporary FWA implementations. Different initialization and duplicate repair can matter; the earlier guide variant does not implement all components of GFWA. Timing observations concern STPF variants with cheap deterministic objectives and are process CPU measurements, not comparative wall time against external optimizers. The literature review identifies precedents but is not exhaustive. Standardized continuous and discrete benchmark suites, validated comparator implementations, performance profiles over independent functions, and explicit tuning budgets are needed before claiming general competitive superiority.
+
+\section{Conclusion}
+Slope-Triggered Probe Fireworks couples observed secant-triggered branching with directional-peak-triggered explosions on a finite grid. Across five extensions, adaptive radius and guarded local curvature improve selected quality metrics, exact indexing preserves trajectories while reducing large-budget lookup costs, and global information sharing improves aggregate exact-hit rates. The final credit-adaptive policy offers promising prospective improvement over fixed Relay and early-budget gains; however, its aggregate advantage over Relay is negligible relative to landscape variability and CMA-ES-grid remains stronger on the latest prospective suite. We therefore retain both fixed Relay and adaptive credit as candidates, not a single universally superior optimizer. Future work should isolate delayed probe-lineage credit and exploration in isolated basins, test independent standardized suites, and extend to higher dimensions.
+
+\paragraph{Data and code availability.}
+The accompanying source archive retains the original F01 implementation and output, the complete F02A--F02E stage archives (source, deterministic objective definitions, raw checkpoints, aggregate tables, bootstrap comparisons and verification logs), and all LaTeX figure and table inputs. The experiment-accounting table reports new runs, not reused archived summary rows. All numerical and plotting dependencies are pinned in the archive. The manuscript is an unreviewed working draft.
+\clearpage
+\appendix
+\section{Additional landscape definitions}
+Let $(x,y)$ be the linearly scaled grid in $[-1,1]^2$ and
+\[
+u=\cos\theta(x-c_x)-\sin\theta(y-c_y),\quad
+v=\sin\theta(x-c_x)+\cos\theta(y-c_y).
+\]
+Table~\ref{tab:definitions} defines the additional instances. The true grid minimum for each instance is computed by enumeration solely for scoring.
+
+\begin{table}[!htbp]
+\centering\small
+\caption{Additional instance definitions. Intermediate variables $a,b$ are defined within rows.}
+\label{tab:definitions}
+\renewcommand{\arraystretch}{1.22}
+\begin{tabularx}{\linewidth}{@{}lrrrX@{}}
+\toprule
+ID&$\theta$&$c_x$&$c_y$&Loss formula\\
+\midrule
+H01&0.37&$-0.23$&0.21&$u^2+1000v^2$\\
+H02&$-0.71$&0.17&$-0.14$&$(a,b)=(1+2u,1+2v)$; $100(b-a^2)^2+(a-1)^2$\\
+H03&0.53&0.23&0.13&$(a,b)=(4u,4v)$; $20+a^2+b^2-10(\cos 2\pi a+\cos 2\pi b)$\\
+H04&$-0.41$&$-0.17$&0.27&$(a,b)=(5u,5v)$; $20+e-20e^{-0.2\sqrt{(a^2+b^2)/2}}-e^{(\cos2\pi a+\cos2\pi b)/2}$\\
+H05&0.63&0.12&$-0.19$&$(a,b)=(200u,200v)$; $1+(a^2+b^2)/4000-\cos a\cos(b/\sqrt2)$\\
+H06&0.84&$-0.26$&$-0.17$&$(a,b)=(1+2u,1+2v)$; $\sin^2(\pi a)+(a-1)^2[1+10\sin^2(\pi a+1)]+(b-1)^2[1+\sin^2(2\pi b)]$\\
+H07&$-0.52$&0.19&0.22&$(a,b)=(3+3u,0.5+2v)$; $(1.5-a+ab)^2+(2.25-a+ab^2)^2+(2.625-a+ab^3)^2$\\
+H08&0.28&$-0.11$&$-0.28$&$(a,b)=(1+6u,3+6v)$; $(a+2b-7)^2+(2a+b-5)^2$\\
+H09&$-0.91$&0.08&0.21&$(a,b)=(12u,12v)$; $0.5+\frac{\sin^2(a^2-b^2)-0.5}{[1+0.001(a^2+b^2)]^2}$\\
+H10&0&0&0&$(a,b)=(2.5+7.5x,7.5+7.5y)$; $[b-5.1a^2/(4\pi^2)+5a/\pi-6]^2+10(1-1/(8\pi))\cos a+10$\\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+\FloatBarrier
+\section{Stress-suite comparison}
+\begin{table}[!ht]
+\centering
+\caption{Macro-average hit rates and NMR on the five unique-optimum stress landscapes, excluding Step Bowl.}
+\label{tab:stress}
+\small\setlength{\tabcolsep}{3.1pt}
+\begin{tabular}{@{}lrrrrrrrr@{}}
+\toprule
+&\multicolumn{5}{c}{Exact optimum (\%)}&\multicolumn{2}{c}{Top (\%)}&NMR\\
+\cmidrule(lr){2-6}\cmidrule(lr){7-8}
+Method&25&50&100&200&500&100&500&500\\
+\midrule
+\input{table_stress.tex}
+\end{tabular}
+\end{table}
+\FloatBarrier
+\input{sections/new_definitions}
+\begin{thebibliography}{9}
+\bibitem{tan2010} Y. Tan and Y. Zhu. Fireworks algorithm for optimization. In \emph{Advances in Swarm Intelligence}, LNCS 6145, pp. 355--364, 2010. \href{https://doi.org/10.1007/978-3-642-13495-1_44}{doi:10.1007/978-3-642-13495-1\texttt{\char95}44}.
+\bibitem{li2017} J. Li, S. Zheng, and Y. Tan. The effect of information utilization: Introducing a novel guiding spark in the fireworks algorithm. \emph{IEEE Transactions on Evolutionary Computation}, 21(1):153--166, 2017. \href{https://doi.org/10.1109/TEVC.2016.2589821}{doi:10.1109/TEVC.2016.2589821}.
+\bibitem{kolda2003} T. G. Kolda, R. M. Lewis, and V. Torczon. Optimization by direct search: New perspectives on some classical and modern methods. \emph{SIAM Review}, 45(3):385--482, 2003. \href{https://doi.org/10.1137/S003614450242889}{doi:10.1137/S003614450242889}.
+\bibitem{kennedy1995} J. Kennedy and R. Eberhart. Particle swarm optimization. In \emph{Proceedings of ICNN'95}, pp. 1942--1948, 1995. \href{https://doi.org/10.1109/ICNN.1995.488968}{doi:10.1109/ICNN.1995.488968}.
+\bibitem{storn1997} R. Storn and K. Price. Differential evolution -- A simple and efficient heuristic for global optimization over continuous spaces. \emph{Journal of Global Optimization}, 11:341--359, 1997. \href{https://doi.org/10.1023/A:1008202821328}{doi:10.1023/A:1008202821328}.
+\bibitem{hansen2001} N. Hansen and A. Ostermeier. Completely derandomized self-adaptation in evolution strategies. \emph{Evolutionary Computation}, 9(2):159--195, 2001. \href{https://doi.org/10.1162/106365601750190398}{doi:10.1162/106365601750190398}.
+\bibitem{hansen2016} N. Hansen. The CMA evolution strategy: A tutorial. arXiv:1604.00772, 2016. \url{https://arxiv.org/abs/1604.00772}.
+\end{thebibliography}
+\end{document}
